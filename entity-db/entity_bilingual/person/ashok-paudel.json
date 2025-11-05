@@ -1,0 +1,70 @@
+{
+  "slug": "ashok-paudel",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Paudel",
+      "ne": "अशोक पौडेल"
+    }
+  ],
+  "attributes": {
+    "age": 50,
+    "dob_bs": "2028.10.07",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Morang",
+      "ne": "मोरङ्ग"
+    },
+    "district_code": 9,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Morang",
+      "ne": "मोरङ्ग"
+    },
+    "father_name": {
+      "en": "Shiv Nidhi Paudel",
+      "ne": "शिव निधि पौडेल"
+    },
+    "spouse_name": {
+      "en": "Geeta Devi Paudel",
+      "ne": "गीता देवी पौडेल"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी सर्टिफिकेट"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Morang, Biratnagar Metropolitan City, Kharji",
+      "ne": "मोरङ्ग विराटनगर महानगरपालिका खारजी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337949,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 69,
+    "symbol_name": {
+      "en": "Karuwa",
+      "ne": "करुवा"
+    },
+    "symbol_id": 86,
+    "serial_no": 256,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress (B.P.)",
+      "ne": "नेपाली कांग्रेस (बी.पी.)"
+    },
+    "political_party_slug": "nepaalii-kaangres-biipii",
+    "remarks": null
+  }
+}

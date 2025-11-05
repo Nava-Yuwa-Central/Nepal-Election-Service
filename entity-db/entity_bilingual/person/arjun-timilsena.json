@@ -1,0 +1,67 @@
+{
+  "slug": "arjun-timilsena",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Timilsena",
+      "ne": "अर्जुन तिमल्सेना"
+    }
+  ],
+  "attributes": {
+    "age": 33,
+    "dob_bs": "2045.08.01",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhading",
+      "ne": "धादिङ्ग"
+    },
+    "district_code": 24,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Dhading",
+      "ne": "धादिङ्ग"
+    },
+    "father_name": {
+      "en": "Kamal Bahadur Timilsena",
+      "ne": "कमल बहादुर तिमल्सेना"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dhading, Siddhalek Rural Municipality, Khanalgaun",
+      "ne": "धादिङ्ग सिद्धलेक गाउँपालिका खनालगाउ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336221,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 53,
+    "symbol_name": {
+      "en": "Helmet",
+      "ne": "हेलमेट"
+    },
+    "symbol_id": 1004,
+    "serial_no": 914,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

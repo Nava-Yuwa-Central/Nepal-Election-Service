@@ -1,0 +1,73 @@
+{
+  "slug": "anand-karki",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anand Karki",
+      "ne": "आनन्द कार्की"
+    }
+  ],
+  "attributes": {
+    "age": 38,
+    "dob_bs": "2041.01.26",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "district_code": 27,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "father_name": {
+      "en": "Krishna Bahadur Karki",
+      "ne": "कृष्ण बहादुर कार्की"
+    },
+    "spouse_name": {
+      "en": "Sarita Karki",
+      "ne": "सरिता कार्की"
+    },
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Waneswar Multipurpose Campus",
+      "ne": "वानेश्वर बहुमुखी क्याम्पस"
+    },
+    "address": {
+      "en": "Bhaktapur, Suryavinayak Municipality, Karki Tol",
+      "ne": "भक्तपुर सूर्यविनायक नगरपालिका कार्की टोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333393,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 82,
+    "symbol_name": {
+      "en": "Dozer",
+      "ne": "डोजर"
+    },
+    "symbol_id": 1009,
+    "serial_no": 1247,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

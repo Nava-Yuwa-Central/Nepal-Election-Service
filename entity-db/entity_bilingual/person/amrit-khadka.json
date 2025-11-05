@@ -1,0 +1,70 @@
+{
+  "slug": "amrit-khadka",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amrit Khadka",
+      "ne": "अमृत खड्का"
+    }
+  ],
+  "attributes": {
+    "age": 49,
+    "dob_bs": "2030.02.25",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Lalitpur",
+      "ne": "ललितपुर"
+    },
+    "district_code": 28,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Lalitpur",
+      "ne": "ललितपुर"
+    },
+    "father_name": {
+      "en": "Uttam Bahadur Khadka",
+      "ne": "उत्तम बहादुर खड्का"
+    },
+    "spouse_name": {
+      "en": "Kalpana Mahat",
+      "ne": "कल्पना  महत"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Lalitpur, Lalitpur Metropolitan City, Khadka Gaun",
+      "ne": "ललितपुर ललितपुर महानगरपालिका खड्कागाउ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335629,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 12963,
+    "symbol_name": {
+      "en": "Sun",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 1303,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": null
+  }
+}

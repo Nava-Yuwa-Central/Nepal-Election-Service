@@ -1,0 +1,70 @@
+{
+  "slug": "ambika-thapa",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ambika Thapa",
+      "ne": "अम्बिका थापा"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2037.11.09",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Dhading",
+      "ne": "धादिङ्ग"
+    },
+    "father_name": {
+      "en": "Chandra Bahadur Panth",
+      "ne": "चन्द्र बहादुर पन्थ"
+    },
+    "spouse_name": {
+      "en": "Veg Bahadur Thapa",
+      "ne": "वेग बहादुर थापा"
+    },
+    "qualification": {
+      "en": "Ph. D",
+      "ne": "Ph. D"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dhading, Nilkantha Municipality, Kuwapani",
+      "ne": "धादिङ्ग निलकण्ठ नगरपालिका कुवापानी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337126,
+    "sc_constituency_id": "9",
+    "center_constituency_id": null,
+    "votes_received": 23,
+    "symbol_name": {
+      "en": "Computer with keyboard",
+      "ne": "किबोर्ड सहितको कम्प्युटर"
+    },
+    "symbol_id": 2305,
+    "serial_no": 1199,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Maulik Jarokilo Party",
+      "ne": "मौलिक जरोकिलो पार्टी"
+    },
+    "political_party_slug": "maulik-jarokilo-party",
+    "remarks": null
+  }
+}

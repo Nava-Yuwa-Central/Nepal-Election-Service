@@ -1,0 +1,73 @@
+{
+  "slug": "ain-bahadur-shahi-thakuri",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ain Bahadur Shahi Thakuri",
+      "ne": "ऐन बहादुर शाही ठकुरी"
+    }
+  ],
+  "attributes": {
+    "age": 52,
+    "dob_bs": "2026.10.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Mugu",
+      "ne": "मुगु"
+    },
+    "district_code": 58,
+    "state": {
+      "en": "Karnali Province",
+      "ne": "कर्णाली प्रदेश"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "en": "Mugu",
+      "ne": "मुगु"
+    },
+    "father_name": {
+      "en": "Krishna Bahadur Shahi Thakuri",
+      "ne": "कृष्ण बहादुर शाही ठकुरी"
+    },
+    "spouse_name": {
+      "en": "Basuna Shahi Thakuri",
+      "ne": "बसुना  शाही ठकुरी"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Mugu Soru Rural Municipality, Jadepani",
+      "ne": "मुगु सोरु गाउँपालिका जडेपानी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339157,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 14706,
+    "symbol_name": {
+      "en": "Tree",
+      "ne": "रुख"
+    },
+    "symbol_id": 1,
+    "serial_no": 2123,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress",
+      "ne": "नेपाली काँग्रेस"
+    },
+    "political_party_slug": "nepali-congress",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

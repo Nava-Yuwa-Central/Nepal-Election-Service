@@ -1,0 +1,70 @@
+{
+  "slug": "arun-kumar-sah",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arun Kumar Sah",
+      "ne": "अरुण कुमार साह"
+    }
+  ],
+  "attributes": {
+    "age": 26,
+    "dob_bs": "2053.01.07",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Ram Bahadur Sah Teli",
+      "ne": "रामवहादुर् साह तेली"
+    },
+    "spouse_name": {
+      "en": "- -",
+      "ne": "-  -"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rautahat Rajpur Municipality Rajpur Farhadwa",
+      "ne": "रौतहट राजपुर नगरपालिका राजपुर फरहडवा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337319,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 57,
+    "symbol_name": {
+      "en": "Mauri",
+      "ne": "मौरी"
+    },
+    "symbol_id": 2455,
+    "serial_no": 1432,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

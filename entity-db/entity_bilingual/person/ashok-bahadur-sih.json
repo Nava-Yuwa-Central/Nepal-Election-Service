@@ -1,0 +1,67 @@
+{
+  "slug": "ashok-bahadur-sih",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Bahadur Sih",
+      "ne": "अशोक बहादुर सिह"
+    }
+  ],
+  "attributes": {
+    "age": 37,
+    "dob_bs": "2042.04.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kanchanpur",
+      "ne": "कन्चनपुर"
+    },
+    "district_code": 75,
+    "state": {
+      "en": "Sudurpashchim Province",
+      "ne": "सुदूरपश्चिम प्रदेश"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "en": "Darchula",
+      "ne": "दार्चुला"
+    },
+    "father_name": {
+      "en": "Jagat Bahadur Sih",
+      "ne": "जगत बहादुर सिह"
+    },
+    "spouse_name": {
+      "en": "Lakshmi Sih",
+      "ne": "लक्ष्मी सिह"
+    },
+    "qualification": null,
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kanchanpur, Krishnapur Municipality, Gulariya",
+      "ne": "कन्चनपुर कृष्णपुर नगरपालिका गुलरिया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335115,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 3515,
+    "symbol_name": {
+      "en": "Plough",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 2351,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": null
+  }
+}

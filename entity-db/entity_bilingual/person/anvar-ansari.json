@@ -1,0 +1,70 @@
+{
+  "slug": "anvar-ansari",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anvar Ansari",
+      "ne": "अनवर अंसारी"
+    }
+  ],
+  "attributes": {
+    "age": 51,
+    "dob_bs": "2028.03.21",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "district_code": 33,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Rafik Mia Ansari",
+      "ne": "रफिक मिया अंसारी"
+    },
+    "spouse_name": {
+      "en": "Najma Khatun",
+      "ne": "नाजमा खातुन"
+    },
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "SLC मुनिको"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Simraungadh Municipality, Simraungadh, Bara",
+      "ne": "बारा सिम्रौनगढ नगरपालिका सिम्रौन गढ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338163,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 90,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 1484,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

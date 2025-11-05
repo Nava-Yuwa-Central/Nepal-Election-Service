@@ -1,0 +1,70 @@
+{
+  "slug": "baburam-subedi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Baburam Subedi",
+      "ne": "बाबुराम सुबेदी"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2037.08.05",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "district_code": 10,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "father_name": {
+      "en": "Rudra Kumar Subedi",
+      "ne": "रुद्र कुमार सुबेदी"
+    },
+    "spouse_name": {
+      "en": "Januka Subedi",
+      "ne": "जानुका  सुबेदी"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी सर्टिफिकेट"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Sunsari, Itahari Sub-metropolitan City, Singhwahini Purwatol",
+      "ne": "सुनसरी ईटहरी उपमहानगरपालिका सिंहवाहिनी पूर्वटोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335045,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 23,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 335,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

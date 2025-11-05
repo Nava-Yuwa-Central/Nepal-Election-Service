@@ -1,0 +1,70 @@
+{
+  "slug": "babu-khan",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Babu Khan",
+      "ne": "बाबु खाँ"
+    }
+  ],
+  "attributes": {
+    "age": 61,
+    "dob_bs": "2018.04.29",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "district_code": 65,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "father_name": {
+      "en": "Intajam Khan",
+      "ne": "इन्ताजम  खाँ"
+    },
+    "spouse_name": {
+      "en": "Ashia Khatun",
+      "ne": "आशिया  खातुन"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी प्रमाणपत्र"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Banke, Nepalgunj Sub-Metropolitan City, Naharpurwa",
+      "ne": "बाँके नेपालगंज उपमहानगरपालिका नहरपूर्वा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338454,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 223,
+    "symbol_name": {
+      "en": "Loudspeaker",
+      "ne": "लाउड स्पिकर"
+    },
+    "symbol_id": 2289,
+    "serial_no": 2198,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Janamat Party",
+      "ne": "जनमत पार्टी"
+    },
+    "political_party_slug": "janamat-party",
+    "remarks": null
+  }
+}

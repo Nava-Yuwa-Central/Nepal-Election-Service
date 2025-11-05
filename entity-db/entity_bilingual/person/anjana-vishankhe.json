@@ -1,0 +1,67 @@
+{
+  "slug": "anjana-vishankhe",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anjana Vishankhe",
+      "ne": "अन्‍जना विशंखे"
+    }
+  ],
+  "attributes": {
+    "age": 48,
+    "dob_bs": "2031.03.28",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "father_name": {
+      "en": "Chandu Bahadur Vishankhe",
+      "ne": "चन्‍दु बहादुर विशंखे"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kathmandu, Chandragiri Municipality, Bosisgaun",
+      "ne": "काठमाडौं चन्द्रागिरी नगरपालिका बोसिगाऊँ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338509,
+    "sc_constituency_id": "10",
+    "center_constituency_id": null,
+    "votes_received": 5265,
+    "symbol_name": {
+      "en": "Hammer and Sickle in a circle",
+      "ne": "गोलाकारभित्र हँसिया हथौडा"
+    },
+    "symbol_id": 3,
+    "serial_no": 1205,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (Maoist Centre) (Single election symbol)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)"
+    },
+    "political_party_slug": "nepal-communist-party-maoist-centre",
+    "remarks": null
+  }
+}

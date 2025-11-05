@@ -1,0 +1,79 @@
+{
+  "slug": "ank-bahadur-khadka",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ank Bahadur Khadka",
+      "ne": "अंक बहादुर खड्का"
+    }
+  ],
+  "attributes": {
+    "age": 65,
+    "dob_bs": "2014.02.16",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Doti",
+      "ne": "डोटी"
+    },
+    "district_code": 70,
+    "state": {
+      "en": "Sudurpashchim Province",
+      "ne": "सुदूरपश्चिम प्रदेश"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "en": "Doti",
+      "ne": "डोटी"
+    },
+    "father_name": {
+      "en": "Lalbir Khadka",
+      "ne": "लालबिर खड्का"
+    },
+    "spouse_name": {
+      "en": "Tek Kumari Khadka",
+      "ne": "टेक कुमारी खड्का"
+    },
+    "qualification": {
+      "en": "SLC pass",
+      "ne": "एसएलसी पास"
+    },
+    "experience": {
+      "en": "Involved in political party",
+      "ne": "राजनीतिक पार्टीमा संलग्न"
+    },
+    "institute": {
+      "en": "Padma Public Ma Vi",
+      "ne": "पद्म पब्लिक मा वि"
+    },
+    "address": {
+      "en": "Doti Purvichauki Gaunpalika Parigada",
+      "ne": "डोटी पूर्वीचौकी गाउँपालिका परीगडा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336500,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 802,
+    "symbol_name": {
+      "en": "Halo",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 2259,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

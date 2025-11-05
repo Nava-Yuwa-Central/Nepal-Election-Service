@@ -1,0 +1,79 @@
+{
+  "slug": "amiri-sah-teli",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amiri Sah Teli",
+      "ne": "अमिरी साह तेली"
+    }
+  ],
+  "attributes": {
+    "age": 58,
+    "dob_bs": "2020.11.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "district_code": 33,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Tapsi Sah Teli",
+      "ne": "तपसी साह तेली"
+    },
+    "spouse_name": {
+      "en": "Radhika Devi Teli",
+      "ne": "राधिका देवी तेली"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": {
+      "en": "Political experience",
+      "ne": "राजनीतिक अनुभव"
+    },
+    "institute": {
+      "en": "Local Bijulpur Rampur School",
+      "ne": "स्थानीय बिजुलपुर रामपुर विद्यालय"
+    },
+    "address": {
+      "en": "Bara Kalaiya Sub-Metropolitan City, Bijulpur",
+      "ne": "बारा कलैया उपमहानगरपालिका बिजुलपुर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335993,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 193,
+    "symbol_name": {
+      "en": "Scale",
+      "ne": "तराजु"
+    },
+    "symbol_id": 42,
+    "serial_no": 1526,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Vivekshil Sajha Party",
+      "ne": "विवेकशील साझा पार्टी"
+    },
+    "political_party_slug": "vivekshil-sajha-party",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

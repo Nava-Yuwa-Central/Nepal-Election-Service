@@ -1,0 +1,70 @@
+{
+  "slug": "bal-kumar-rai",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Bal Kumar Rai",
+      "ne": "बाल कुमार राई"
+    }
+  ],
+  "attributes": {
+    "age": 30,
+    "dob_bs": "2048.11.02",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kaski",
+      "ne": "कास्की"
+    },
+    "district_code": 39,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Khotang",
+      "ne": "खोटाङ्ग"
+    },
+    "father_name": {
+      "en": "Hark Bahadur Rai",
+      "ne": "हर्क बहादुर राई"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "SLC",
+      "ne": "SLC"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Board Of Nepal",
+      "ne": "Board Of Nepal"
+    },
+    "address": {
+      "en": "Khotang Khotehang Gaunpalika Kaseri",
+      "ne": "खोटाङ्ग खोटेहाङ गाउँपालिका कसेरी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333753,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 33,
+    "symbol_name": {
+      "en": "Khukuri with Dap",
+      "ne": "दाप सहितको खुकुरी"
+    },
+    "symbol_id": 56,
+    "serial_no": 1721,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Sanghiya Loktantrik Rashtriya Manch",
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च"
+    },
+    "political_party_slug": "snghiiy-loktaantrik-raassttriy-mnyc",
+    "remarks": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "archan-shamsher-rana",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Archan Shamsher Rana",
+      "ne": "अर्चन शम्शेर राणा"
+    }
+  ],
+  "attributes": {
+    "age": 39,
+    "dob_bs": "2039.07.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "father_name": {
+      "en": "Machhendra Shamsher Rana",
+      "ne": "मछेन्द्र शम्शेर राणा"
+    },
+    "spouse_name": {
+      "en": "Rachana Rana",
+      "ne": "रचना  राणा"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Naxal, Kathmandu Metropolitan City, Kathmandu",
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका नक्साल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333953,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 1214,
+    "symbol_name": {
+      "en": "Lauro",
+      "ne": "लौरो"
+    },
+    "symbol_id": 2319,
+    "serial_no": 1051,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Hamro Nepali Party",
+      "ne": "हाम्रो नेपाली पार्टी"
+    },
+    "political_party_slug": "hamro-nepali-party",
+    "remarks": null
+  }
+}

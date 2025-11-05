@@ -1,0 +1,79 @@
+{
+  "slug": "anish-ansari",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anish Ansari",
+      "ne": "अनिश अंसारी"
+    }
+  ],
+  "attributes": {
+    "age": 68,
+    "dob_bs": "2010.10.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Saptari",
+      "ne": "सप्तरी"
+    },
+    "district_code": 15,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Saptari",
+      "ne": "सप्तरी"
+    },
+    "father_name": {
+      "en": "Samasulhak Ansari",
+      "ne": "समसुलहक  अंसारी"
+    },
+    "spouse_name": {
+      "en": "Bibi Sahjadi Khatun",
+      "ne": "बिबी सहजादी खातुन"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Saptari Rajbiraj Municipality Gorkhali",
+      "ne": "सप्तरी राजविराज नगरपालिका गोर्खाली"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337293,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 15114,
+    "symbol_name": {
+      "en": "Loudspeaker",
+      "ne": "लाउड स्पिकर"
+    },
+    "symbol_id": 2289,
+    "serial_no": 476,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Janamat Party",
+      "ne": "जनमत पार्टी"
+    },
+    "political_party_slug": "janamat-party",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

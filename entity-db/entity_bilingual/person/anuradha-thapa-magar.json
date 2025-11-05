@@ -1,0 +1,70 @@
+{
+  "slug": "anuradha-thapa-magar",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anuradha Thapa Magar",
+      "ne": "अनुराधा थापा मगर"
+    }
+  ],
+  "attributes": {
+    "age": 40,
+    "dob_bs": "2038.08.23",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "district_code": 27,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "father_name": {
+      "en": "Mitha Ram Thapa Magar",
+      "ne": "मिठा राम थापा मगर"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Tribhuvan University",
+      "ne": "त्रिभुवन विश्वविद्यालय"
+    },
+    "address": {
+      "en": "Bhaktapur Madhyapur Thimi Municipality, Magargaun",
+      "ne": "भक्तपुर मध्यपुर थिमी नगरपालिका मगरगाउँ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336775,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 7127,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 1235,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Majdoor Kisan Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-majdoor-kisan-party",
+    "remarks": null
+  }
+}

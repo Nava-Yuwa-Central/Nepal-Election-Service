@@ -1,0 +1,70 @@
+{
+  "slug": "avvu-harera-musalman",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Avvu Harera Musalman",
+      "ne": "अव्वु हरेरा मुसलमान"
+    }
+  ],
+  "attributes": {
+    "age": 56,
+    "dob_bs": "2023.06.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "district_code": 46,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "father_name": {
+      "en": "Safi Musalman",
+      "ne": "सफी  मुसलमान"
+    },
+    "spouse_name": {
+      "en": "Moviya Musalman",
+      "ne": "मोविया  मुसलमान"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rupandehi, Gaidahawa Rural Municipality, Ahirindih",
+      "ne": "रुपन्देही गैडहवा गाउँपालिका अहिरिन्डीह"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335251,
+    "sc_constituency_id": "5",
+    "center_constituency_id": null,
+    "votes_received": 26,
+    "symbol_name": {
+      "en": "Traffic Police",
+      "ne": "ट्राफिक प्रहरी"
+    },
+    "symbol_id": 2472,
+    "serial_no": 1960,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

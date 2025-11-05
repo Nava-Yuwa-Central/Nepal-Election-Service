@@ -1,0 +1,67 @@
+{
+  "slug": "ashok-kadel",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Kadel",
+      "ne": "अशोक कडेल"
+    }
+  ],
+  "attributes": {
+    "age": 29,
+    "dob_bs": "2049.11.26",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Dhananath Kadel",
+      "ne": "धननाथ  कडेल"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Parsa Sakhua Prasouni Gaunpalika",
+      "ne": "पर्सा सखुवा प्रसौनी गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337947,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 923,
+    "symbol_name": {
+      "en": "Golakar Bhitra Ghanti",
+      "ne": "गोलाकार भित्र घण्टी"
+    },
+    "symbol_id": 2445,
+    "serial_no": 1587,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Swatantra Party",
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी"
+    },
+    "political_party_slug": "raassttriy-svtntr-paarttii",
+    "remarks": null
+  }
+}

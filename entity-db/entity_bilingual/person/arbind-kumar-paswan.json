@@ -1,0 +1,79 @@
+{
+  "slug": "arbind-kumar-paswan",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arbind Kumar Paswan",
+      "ne": "अरबिन्द कुमार पासवान"
+    }
+  ],
+  "attributes": {
+    "age": 47,
+    "dob_bs": "2031.11.16",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "father_name": {
+      "en": "Ram Vriksh Paswan",
+      "ne": "राम वृक्ष पासवान"
+    },
+    "spouse_name": {
+      "en": "Nagina Kumari Paswan",
+      "ne": "नगिना कुमारी पासवान"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "S.L.C."
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Dhanusha Nagarain Municipality Akaura",
+      "ne": "धनुषा नगराइन नगरपालिका अकौरा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335618,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 18,
+    "symbol_name": {
+      "en": "Narival",
+      "ne": "नरिवल"
+    },
+    "symbol_id": 2473,
+    "serial_no": 722,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

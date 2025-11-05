@@ -1,0 +1,70 @@
+{
+  "slug": "ajay-thakur-hajam",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Thakur Hajam",
+      "ne": "अजय ठाकुर हजाम"
+    }
+  ],
+  "attributes": {
+    "age": 36,
+    "dob_bs": "2043.01.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "district_code": 35,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Jaleshwar Thakur",
+      "ne": "जलेश्‍वर  ठाकुर"
+    },
+    "spouse_name": {
+      "en": "Bibha Devi",
+      "ne": "बिभा  देवी"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Parsa Bahudarmai Municipality, Mauje",
+      "ne": "पर्सा बहुदरमाई नगरपालिका मौजे"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337279,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 123,
+    "symbol_name": {
+      "en": "Dhalgeko Chhata",
+      "ne": "ढल्केको छाता"
+    },
+    "symbol_id": 2278,
+    "serial_no": 1612,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Janata Samajbadi Party, Nepal",
+      "ne": "जनता समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "jntaa-smaajvaadii-paarttii-nepaal",
+    "remarks": null
+  }
+}

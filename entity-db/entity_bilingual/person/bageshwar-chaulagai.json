@@ -1,0 +1,67 @@
+{
+  "slug": "bageshwar-chaulagai",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Bageshwar Chaulagai",
+      "ne": "बागेश्‍वर चौलागाई"
+    }
+  ],
+  "attributes": {
+    "age": 33,
+    "dob_bs": "2045.08.02",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "district_code": 65,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "father_name": {
+      "en": "Mun Prasad Chaulagai",
+      "ne": "मुन प्रसाद चौलागाई"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Amar Nagar, Nepalgunj Sub-Metropolitan City, Banke",
+      "ne": "बाँके नेपालगंज उपमहानगरपालिका अमर नगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337033,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 26,
+    "symbol_name": {
+      "en": "Ghantaghar",
+      "ne": "घण्टाघर"
+    },
+    "symbol_id": 2321,
+    "serial_no": 2203,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

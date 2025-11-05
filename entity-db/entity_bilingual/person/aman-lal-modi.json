@@ -1,0 +1,70 @@
+{
+  "slug": "aman-lal-modi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aman Lal Modi",
+      "ne": "अमन लाल मोदी"
+    }
+  ],
+  "attributes": {
+    "age": 37,
+    "dob_bs": "2042.06.05",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Morang",
+      "ne": "मोरङ्ग"
+    },
+    "district_code": 9,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Morang",
+      "ne": "मोरङ्ग"
+    },
+    "father_name": {
+      "en": "Pawan Lal Modi",
+      "ne": "पवन लाल मोदी"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Morang Budhiganga Gaunpalika, Tilathe",
+      "ne": "मोरङ्ग बुढीगंगा गाउँपालिका तिलाठे"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334501,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 30612,
+    "symbol_name": {
+      "en": "Hammer and Sickle in circle",
+      "ne": "गोलाकारभित्र हँसिया हथौडा"
+    },
+    "symbol_id": 3,
+    "serial_no": 245,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (Maoist Centre) (single election symbol)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)"
+    },
+    "political_party_slug": "nepal-communist-party-maoist-centre",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "aarti-rajauriya-bhusal",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aarti Rajauriya Bhusal",
+      "ne": "आरती रजौरिया भुसाल"
+    }
+  ],
+  "attributes": {
+    "age": 38,
+    "dob_bs": "2040.11.09",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "district_code": 47,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "father_name": {
+      "en": "Laxmi Kant Bhusal",
+      "ne": "लक्ष्मी कान्त भुसाल"
+    },
+    "spouse_name": {
+      "en": "Deepak Rajauriya",
+      "ne": "दीपक  रजौरीया"
+    },
+    "qualification": {
+      "en": "10+2",
+      "ne": "१०+२"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Shivanagar, Krishnanagar Municipality, Kapilvastu",
+      "ne": "कपिलवस्तु कृष्णनगर नगरपालिका शिवानगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335529,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 22,
+    "symbol_name": {
+      "en": "Arna",
+      "ne": "अर्ना"
+    },
+    "symbol_id": 2344,
+    "serial_no": 2007,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "abdus-salaam-miya",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abdus Salam Miya",
+      "ne": "अब्दुस सलाम मिया"
+    }
+  ],
+  "attributes": {
+    "age": 29,
+    "dob_bs": "2050.06.26",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Gorkha",
+      "ne": "गोरखा"
+    },
+    "district_code": 36,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Gorkha",
+      "ne": "गोरखा"
+    },
+    "father_name": {
+      "en": "Ramjan Din Miya",
+      "ne": "रम्जान दिन मिया"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Social activist",
+      "ne": "सामाजिक अभियन्ता"
+    },
+    "institute": {
+      "en": "PU",
+      "ne": "PU"
+    },
+    "address": {
+      "en": "Gorkha Siranachok Gaunpalika Bayapani",
+      "ne": "गोरखा सिरानचोक गाउँपालिका वयापानी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333913,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 7395,
+    "symbol_name": {
+      "en": "Surya",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 1671,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": null
+  }
+}

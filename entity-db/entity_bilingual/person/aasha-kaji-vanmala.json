@@ -1,0 +1,76 @@
+{
+  "slug": "aasha-kaji-vanmala",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aasha Kaji Vanmala",
+      "ne": "आशा काजी वनमाला"
+    }
+  ],
+  "attributes": {
+    "age": 45,
+    "dob_bs": "2033.12.03",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "father_name": {
+      "en": "Asha Lal Vanmala",
+      "ne": "आशा लाल वनमाला"
+    },
+    "spouse_name": {
+      "en": "Bhawanishwari Vanmala",
+      "ne": "भवानीश्‍वरी  वनमाला"
+    },
+    "qualification": {
+      "en": "UNDER SLC",
+      "ne": "एसएलसी मुनि"
+    },
+    "experience": {
+      "en": "Politics; Business; Other",
+      "ne": "राजनितिक\nव्यापार\nअन्य"
+    },
+    "institute": {
+      "en": "Bageshwari Ma.Vi.Bh.Pu.",
+      "ne": "बागेश्वरी मा.वि.भ.पु."
+    },
+    "address": {
+      "en": "Bhaktapur, Bhaktapur Municipality, Inacho",
+      "ne": "भक्तपुर भक्तपुर नगरपालिका इनाचो"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334554,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 66,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 1590,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Majdur Kisan Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-majdur-kisan-party",
+    "remarks": null
+  }
+}

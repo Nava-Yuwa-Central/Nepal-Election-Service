@@ -1,0 +1,79 @@
+{
+  "slug": "ashok-kumar-mandal",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Kumar Mandal",
+      "ne": "अशोक कुमार मंडल"
+    }
+  ],
+  "attributes": {
+    "age": 45,
+    "dob_bs": "2033.10.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Saptari",
+      "ne": "सप्तरी"
+    },
+    "district_code": 15,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Saptari",
+      "ne": "सप्तरी"
+    },
+    "father_name": {
+      "en": "Satain Mandal",
+      "ne": "सातैन  मंडल"
+    },
+    "spouse_name": {
+      "en": "Umada Devi Dhanukain",
+      "ne": "उमदा देवी धनुकाइन"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Saptari, Tirahut Rural Municipality, Dhatatol",
+      "ne": "सप्तरी तिरहुत गाउँपालिका धताटोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337464,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 2345,
+    "symbol_name": {
+      "en": "Hand Pump",
+      "ne": "चापाकल"
+    },
+    "symbol_id": 2347,
+    "serial_no": 442,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

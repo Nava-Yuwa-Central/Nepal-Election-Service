@@ -1,0 +1,79 @@
+{
+  "slug": "anjani-rai",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anjani Rai",
+      "ne": "अन्जनी राई"
+    }
+  ],
+  "attributes": {
+    "age": 48,
+    "dob_bs": "2031.02.03",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Siraha",
+      "ne": "सिराहा"
+    },
+    "district_code": 16,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Siraha",
+      "ne": "सिराहा"
+    },
+    "father_name": {
+      "en": "Nir Bahadur Rai",
+      "ne": "निर बहादुर राई"
+    },
+    "spouse_name": {
+      "en": "Rita Chamling",
+      "ne": "रिता  चाम्लिङ्ग"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Social service",
+      "ne": "समाज सेवा"
+    },
+    "institute": {
+      "en": "TU",
+      "ne": "TU"
+    },
+    "address": {
+      "en": "Karjanha Municipality, Bastipur, Siraha",
+      "ne": "सिराहा कर्जन्हा नगरपालिका वस्तिपुर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335883,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 47,
+    "symbol_name": {
+      "en": "Mauri",
+      "ne": "मौरी"
+    },
+    "symbol_id": 2455,
+    "serial_no": 594,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

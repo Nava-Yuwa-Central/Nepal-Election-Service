@@ -1,0 +1,70 @@
+{
+  "slug": "ajay-kumar-mahato",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Mahato",
+      "ne": "अजय कुमार महतो"
+    }
+  ],
+  "attributes": {
+    "age": 31,
+    "dob_bs": "2048.04.21",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Mahottari",
+      "ne": "महोत्तरी"
+    },
+    "district_code": 21,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Mahottari",
+      "ne": "महोत्तरी"
+    },
+    "father_name": {
+      "en": "Utim Lal Mahato",
+      "ne": "उतिम लाल महतो"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Bachelor's",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Tribhuvan University",
+      "ne": "त्रिभुवन विश्विवद्यालय"
+    },
+    "address": {
+      "en": "Mahottari, Gaushala Municipality, Batauwa",
+      "ne": "महोत्तरी गौशाला नगरपालिका बटौवा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333464,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 45,
+    "symbol_name": {
+      "en": "Kharayo",
+      "ne": "खरायो"
+    },
+    "symbol_id": 2317,
+    "serial_no": 788,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "ashok-kumar-thapliya",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Kumar Thapliya",
+      "ne": "अशोक कुमार थपलिया"
+    }
+  ],
+  "attributes": {
+    "age": 58,
+    "dob_bs": "2020.08.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Siraha",
+      "ne": "सिराहा"
+    },
+    "district_code": 16,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Siraha",
+      "ne": "सिराहा"
+    },
+    "father_name": {
+      "en": "Krishna Prasad Barma",
+      "ne": "कृष्ण प्रसाद बर्मा"
+    },
+    "spouse_name": {
+      "en": "Sunita Basnet",
+      "ne": "सुनिता  वस्नेत"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "एस. एल. सी."
+    },
+    "experience": {
+      "en": "Social activist.",
+      "ne": "समाजिक अभियन्ता।"
+    },
+    "institute": {
+      "en": "Pashupati Secondary School, Lahan",
+      "ne": "पशुपति मा.वि. लहान।"
+    },
+    "address": {
+      "en": "Kumari Club Marg, Balkhu, Kathmandu Metropolitan City, Kathmandu",
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका कुमारी क्लव मार्ग बल्खु"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335490,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 61,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 520,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

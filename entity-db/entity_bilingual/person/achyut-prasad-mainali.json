@@ -1,0 +1,79 @@
+{
+  "slug": "achyut-prasad-mainali",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Achyut Prasad Mainali",
+      "ne": "अच्युत प्रसाद मैनाली"
+    }
+  ],
+  "attributes": {
+    "age": 57,
+    "dob_bs": "2022.03.19",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "district_code": 33,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Nandikeshar Mainali",
+      "ne": "नन्दीकेशर मैनाली"
+    },
+    "spouse_name": {
+      "en": "Tina Suvedi/Mainali",
+      "ne": "टिना सुवेदी/मैनाली"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "Tribhuvan University (Tri. Vi.)",
+      "ne": "त्रि.वि."
+    },
+    "address": {
+      "en": "Bara Kolhavi Municipality, Khaira",
+      "ne": "बारा कोल्हवी नगरपालिका खैरा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337631,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 39195,
+    "symbol_name": {
+      "en": "Sun",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 1475,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

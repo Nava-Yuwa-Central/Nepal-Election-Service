@@ -1,0 +1,79 @@
+{
+  "slug": "ajay-kumar-dwivedi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Dwivedi",
+      "ne": "अजय कुमार द्विवेदी"
+    }
+  ],
+  "attributes": {
+    "age": 59,
+    "dob_bs": "2020.06.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Rajeshwar Dubey",
+      "ne": "राजेश्‍वर  दुबे"
+    },
+    "spouse_name": {
+      "en": "Shushma Tiwari",
+      "ne": "शुषमा  तिवारी"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Parsa, Birgunj Metropolitan City, Chapkaiya",
+      "ne": "पर्सा बिरगंज महानगरपालिका छपकैया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336371,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 20917,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 1552,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

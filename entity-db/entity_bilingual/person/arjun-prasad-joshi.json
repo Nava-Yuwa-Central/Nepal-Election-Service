@@ -1,0 +1,73 @@
+{
+  "slug": "arjun-prasad-joshi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Prasad Joshi",
+      "ne": "अर्जुन प्रसाद जोशी"
+    }
+  ],
+  "attributes": {
+    "age": 66,
+    "dob_bs": "2013.03.13",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parbat",
+      "ne": "पर्वत"
+    },
+    "district_code": 51,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Parbat",
+      "ne": "पर्वत"
+    },
+    "father_name": {
+      "en": "Amrit Prasad Joshi",
+      "ne": "अमृत प्रसाद जोशी"
+    },
+    "spouse_name": {
+      "en": "Dipa Joshi",
+      "ne": "दिपा जोशी"
+    },
+    "qualification": {
+      "en": "Postgraduate",
+      "ne": "स्नाकोत्तर"
+    },
+    "experience": {
+      "en": "Member of House of Representatives 2056 BS; Constituent Assembly member 2064 BS; Constituent Assembly member 2070 BS",
+      "ne": "प्रतिनिधि सभा सदस्य 2056,\nसंविधान सभा सदस्य 2064,\nसंविधान सभा सदस्य 2070,"
+    },
+    "institute": null,
+    "address": {
+      "en": "Parbat Kushma Municipality, Shantitol",
+      "ne": "पर्वत कुश्मा नगरपालिका शान्तीटोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335099,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 27609,
+    "symbol_name": {
+      "en": "Tree",
+      "ne": "रुख"
+    },
+    "symbol_id": 1,
+    "serial_no": 2039,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress",
+      "ne": "नेपाली काँग्रेस"
+    },
+    "political_party_slug": "nepali-congress",
+    "remarks": null
+  }
+}

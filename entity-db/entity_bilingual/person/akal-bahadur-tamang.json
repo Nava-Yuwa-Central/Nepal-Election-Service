@@ -1,0 +1,76 @@
+{
+  "slug": "akal-bahadur-tamang",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Akal Bahadur Tamang",
+      "ne": "अकल बहादुर तामाङ्ग"
+    }
+  ],
+  "attributes": {
+    "age": 52,
+    "dob_bs": "2027.06.09",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Jhapa",
+      "ne": "झापा"
+    },
+    "district_code": 4,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Jhapa",
+      "ne": "झापा"
+    },
+    "father_name": {
+      "en": "Man Bahadur Tamang",
+      "ne": "मान बहादुर तामाङ्ग"
+    },
+    "spouse_name": {
+      "en": "Buddhimaya Tamang",
+      "ne": "बुद्धिमाया  तामाङ्ग"
+    },
+    "qualification": {
+      "en": "Class 10",
+      "ne": "कक्षा १०"
+    },
+    "experience": {
+      "en": "Worked in social organizations",
+      "ne": "सामाजिक संघसंस्थामा आबद्ध रही काम गरेको"
+    },
+    "institute": {
+      "en": "Dhulabari Ma Vi",
+      "ne": "धुलाबारी मा वि"
+    },
+    "address": {
+      "en": "Jhapa, Mechi Nagar Municipality, Magurmadi",
+      "ne": "झापा मेची नगर नगरपालिका मागुरमाडी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333387,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 684,
+    "symbol_name": {
+      "en": "Rooster",
+      "ne": "कुखुराको भाले"
+    },
+    "symbol_id": 35,
+    "serial_no": 72,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Mongol National Organization",
+      "ne": "मंगोल नेशनल अर्गनाइजेसन"
+    },
+    "political_party_slug": "mongol-national-organization",
+    "remarks": null
+  }
+}

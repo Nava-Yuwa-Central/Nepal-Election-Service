@@ -1,0 +1,79 @@
+{
+  "slug": "omprakash",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Omprakash",
+      "ne": "ओमप्रकाश"
+    }
+  ],
+  "attributes": {
+    "age": 49,
+    "dob_bs": "2030.03.04",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Ramshre Sah Kalwar",
+      "ne": "रामश्रे साह कलवार"
+    },
+    "spouse_name": {
+      "en": "Rita Devi",
+      "ne": "रिता  देवी"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्‍नातक"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Katahariya Municipality, Dumariya, Rautahat",
+      "ne": "रौतहट कटहरिया नगरपालिका डुमरिया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337164,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 25200,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 1439,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

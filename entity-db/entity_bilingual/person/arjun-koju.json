@@ -1,0 +1,67 @@
+{
+  "slug": "arjun-koju",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Koju",
+      "ne": "अर्जुन कोजू"
+    }
+  ],
+  "attributes": {
+    "age": 31,
+    "dob_bs": "2048.03.03",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "district_code": 27,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "father_name": {
+      "en": "Gopal Koju",
+      "ne": "गोपाल कोजू"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "एसएलसी मुनिको"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Bhaktapur, Bhaktapur Municipality, Byasi",
+      "ne": "भक्तपुर भक्तपुर नगरपालिका ब्यासी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337119,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 78,
+    "symbol_name": {
+      "en": "Helmet",
+      "ne": "हेलमेट"
+    },
+    "symbol_id": 1004,
+    "serial_no": 1230,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

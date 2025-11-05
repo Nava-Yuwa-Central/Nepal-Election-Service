@@ -1,0 +1,70 @@
+{
+  "slug": "amar-bahadur-karki",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amar Bahadur Karki",
+      "ne": "अमर बहादुर कार्की"
+    }
+  ],
+  "attributes": {
+    "age": 26,
+    "dob_bs": "2052.07.12",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Gulmi",
+      "ne": "गुल्मी"
+    },
+    "district_code": 42,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Gulmi",
+      "ne": "गुल्मी"
+    },
+    "father_name": {
+      "en": "Khadak Bahadur Karki",
+      "ne": "खड्क बहादुर कार्की"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "+2",
+      "ne": "+2"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Devisthan U Ma Vi",
+      "ne": "देविस्थान उ मा वि"
+    },
+    "address": {
+      "en": "Gulmi Malika Gaunpalika Eklepata",
+      "ne": "गुल्मी मालिका गाउँपालिका एक्लेपाटा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337505,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 135,
+    "symbol_name": {
+      "en": "Sunflower",
+      "ne": "सूर्यमुखी फूल"
+    },
+    "symbol_id": 2482,
+    "serial_no": 1806,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

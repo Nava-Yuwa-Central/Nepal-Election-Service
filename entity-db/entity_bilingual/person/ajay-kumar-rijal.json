@@ -1,0 +1,79 @@
+{
+  "slug": "ajay-kumar-rijal",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Rijal",
+      "ne": "अजय कुमार रिजाल"
+    }
+  ],
+  "attributes": {
+    "age": 55,
+    "dob_bs": "2024.05.04",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Keshar Nath Rijal",
+      "ne": "केशर नाथ रिजाल"
+    },
+    "spouse_name": {
+      "en": "Poonam Subedi",
+      "ne": "पुनम  सुबेदी"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी सर्टिफिकेट"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Parsa Birgunj Metropolitan City",
+      "ne": "पर्सा बिरगंज महानगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337842,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 140,
+    "symbol_name": {
+      "en": "Mother holding a child in her arms",
+      "ne": "बच्चा काखमा लिएकी आमा"
+    },
+    "symbol_id": 85,
+    "serial_no": 1558,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Sushasan Party (Single election symbol)",
+      "ne": "नेपाल सुशासन पार्टी(एकल चुनाव चिन्ह)"
+    },
+    "political_party_slug": "nepaal-sushaasn-paarttiiekl-cunaav-cinh",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

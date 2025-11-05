@@ -1,0 +1,79 @@
+{
+  "slug": "anirudhya-arya",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anirudhya Arya",
+      "ne": "अनिरुध्या आर्य"
+    }
+  ],
+  "attributes": {
+    "age": 44,
+    "dob_bs": "2035.06.20",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bardiya",
+      "ne": "बर्दिया"
+    },
+    "district_code": 66,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Bardiya",
+      "ne": "बर्दिया"
+    },
+    "father_name": {
+      "en": "Malik Ram Vaishya",
+      "ne": "मालिक राम वैश्‍य"
+    },
+    "spouse_name": {
+      "en": "Durgesh Kumari Vaishya (Gupta)",
+      "ne": "दुर्गेश कुमारी वैश्य (गुप्‍ता)"
+    },
+    "qualification": {
+      "en": "+12",
+      "ne": "+१२"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "ICH KTM",
+      "ne": "ICH KTM"
+    },
+    "address": {
+      "en": "Bardiya Rajapur Municipality Bazaar",
+      "ne": "बर्दिया राजापुर नगरपालिका बजार"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339003,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 368,
+    "symbol_name": {
+      "en": "Cycle",
+      "ne": "साइकल"
+    },
+    "symbol_id": 92,
+    "serial_no": 2230,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Loktantrik Samajbadi Party, Nepal",
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "loktaantrik-smaajvaadii-paarttii-nepaal",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

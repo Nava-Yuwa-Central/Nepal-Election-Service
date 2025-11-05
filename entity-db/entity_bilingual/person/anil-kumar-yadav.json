@@ -1,0 +1,70 @@
+{
+  "slug": "anil-kumar-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Kumar Yadav",
+      "ne": "अनिल कुमार यादव"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2037.07.07",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "father_name": {
+      "en": "Devendra Yadav",
+      "ne": "देवेन्द्र यादव"
+    },
+    "spouse_name": {
+      "en": "Usha Devi Yadav",
+      "ne": "उषा देवी यादव"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "एस.एल.सी."
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dhanusha, Mukhyapatti Musaharmiya Gaunpalika",
+      "ne": "धनुषा मुखियापट्टी मुसहरमिया गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337895,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 21,
+    "symbol_name": {
+      "en": "Helmet",
+      "ne": "हेलमेट"
+    },
+    "symbol_id": 1004,
+    "serial_no": 721,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

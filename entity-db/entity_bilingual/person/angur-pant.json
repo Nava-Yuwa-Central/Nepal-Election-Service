@@ -1,0 +1,76 @@
+{
+  "slug": "angur-pant",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Angur Pant",
+      "ne": "अंगुर पन्त"
+    }
+  ],
+  "attributes": {
+    "age": 43,
+    "dob_bs": "2035.07.23",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "district_code": 35,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "father_name": {
+      "en": "Yadav Raj Pant",
+      "ne": "यादव राज पन्त"
+    },
+    "spouse_name": {
+      "en": "Chitra Rekha Silwal",
+      "ne": "चित्र रेखा सिलवाल"
+    },
+    "qualification": {
+      "en": "Bachelor's",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Social and political activism; work related to information technology.",
+      "ne": "सामाजीक राजनितिक रुपमा क्रियासिल\nसूचना प्रविधि सम्वन्धी कार्य"
+    },
+    "institute": {
+      "en": "University of Delhi",
+      "ne": "दिल्ली विश्वविद्यालय"
+    },
+    "address": {
+      "en": "Pragatitol Marg, Kathmandu Metropolitan City, Kathmandu",
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका प्रगतिटोल मार्ग"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333443,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 46,
+    "symbol_name": {
+      "en": "Bunch of grapes",
+      "ne": "अङ्गुरको झुप्पा"
+    },
+    "symbol_id": 2460,
+    "serial_no": 1634,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

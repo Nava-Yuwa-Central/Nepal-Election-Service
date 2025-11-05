@@ -1,0 +1,70 @@
+{
+  "slug": "ajay-kumar-thakur",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Thakur",
+      "ne": "अजय कुमार ठाकुर"
+    }
+  ],
+  "attributes": {
+    "age": 43,
+    "dob_bs": "2036.06.05",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "father_name": {
+      "en": "Shri Narayan Thakur",
+      "ne": "श्री नारायण ठाकुर"
+    },
+    "spouse_name": {
+      "en": "Bina Devi Thakur",
+      "ne": "विणा देवी ठाकुर"
+    },
+    "qualification": {
+      "en": "Under S.L.C.",
+      "ne": "एस.एल.सी.भन्दा कम"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dhanusha Dhanushadham Municipality Sarsa",
+      "ne": "धनुषा धनुषाधाम नगरपालिका सरसा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339096,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 317,
+    "symbol_name": {
+      "en": "Sunflower",
+      "ne": "सूर्यमुखी फूल"
+    },
+    "symbol_id": 2482,
+    "serial_no": 664,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

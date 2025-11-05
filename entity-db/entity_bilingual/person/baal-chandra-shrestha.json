@@ -1,0 +1,70 @@
+{
+  "slug": "baal-chandra-shrestha",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Baal Chandra Shrestha",
+      "ne": "बाल चन्द्र श्रेष्‍ठ"
+    }
+  ],
+  "attributes": {
+    "age": 70,
+    "dob_bs": "2008.09.07",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Lamjung",
+      "ne": "लमजुंग"
+    },
+    "district_code": 38,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Lamjung",
+      "ne": "लमजुंग"
+    },
+    "father_name": {
+      "en": "Narayan Prasad Shrestha",
+      "ne": "नारायण प्रसाद श्रेष्‍ठ"
+    },
+    "spouse_name": {
+      "en": "Saraswati Shrestha",
+      "ne": "सरस्वती  श्रेष्‍ठ"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "एस.एल.सी."
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Lamjung Besisahar Municipality Campus Road",
+      "ne": "लमजुंग बेसीशहर नगरपालिका क्याम्पस रोड"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337837,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 1234,
+    "symbol_name": {
+      "en": "Plough",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 1687,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": null
+  }
+}

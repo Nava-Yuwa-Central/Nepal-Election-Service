@@ -1,0 +1,73 @@
+{
+  "slug": "arun-paudel",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arun Paudel",
+      "ne": "अरुण पौडेल"
+    }
+  ],
+  "attributes": {
+    "age": 46,
+    "dob_bs": "2033.06.20",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parbat",
+      "ne": "पर्वत"
+    },
+    "district_code": 51,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Parbat",
+      "ne": "पर्वत"
+    },
+    "father_name": {
+      "en": "Vishnu Sharma Paudel",
+      "ne": "विष्णु  शर्मा पौडेल"
+    },
+    "spouse_name": {
+      "en": "Rita Paudel",
+      "ne": "रीता  पौडेल"
+    },
+    "qualification": {
+      "en": "Postgraduate",
+      "ne": "स्नाकोत्तर"
+    },
+    "experience": {
+      "en": "Wonkwang University, South Korea",
+      "ne": "वोनक्वाङ विश्वविद्यालय, दक्षिण कोरिया"
+    },
+    "institute": null,
+    "address": {
+      "en": "Parbat Kushma Municipality, Sahuthar",
+      "ne": "पर्वत कुश्मा नगरपालिका साहुथर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336671,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 271,
+    "symbol_name": {
+      "en": "Cross Khukuri",
+      "ne": "क्रस खुकुरी"
+    },
+    "symbol_id": 2462,
+    "serial_no": 2042,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

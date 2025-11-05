@@ -1,0 +1,70 @@
+{
+  "slug": "anand-kumar-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anand Kumar Yadav",
+      "ne": "आनन्द कुमार यादव"
+    }
+  ],
+  "attributes": {
+    "age": 49,
+    "dob_bs": "2030.04.16",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Siraha",
+      "ne": "सिराहा"
+    },
+    "district_code": 16,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Siraha",
+      "ne": "सिराहा"
+    },
+    "father_name": {
+      "en": "Taarani Prasad Yadav",
+      "ne": "तारणी प्रसाद यादव"
+    },
+    "spouse_name": {
+      "en": "Bhutni (Indu) Devi Yadav",
+      "ne": "भुटनी (ईन्दु) देवी यादव"
+    },
+    "qualification": {
+      "en": "SLC",
+      "ne": "SLC"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Siraha Navarajpur Gaunpalika Jhajhapatti",
+      "ne": "सिराहा नवराजपुर गाउँपालिका झाँझपट्टी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338313,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 57,
+    "symbol_name": {
+      "en": "Water filter",
+      "ne": "पानीको फिल्टर"
+    },
+    "symbol_id": 2062,
+    "serial_no": 543,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

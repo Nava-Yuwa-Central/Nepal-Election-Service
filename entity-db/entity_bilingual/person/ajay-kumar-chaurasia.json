@@ -1,0 +1,73 @@
+{
+  "slug": "ajay-kumar-chaurasia",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Chaurasiya",
+      "ne": "अजय कुमार चौरसिया"
+    }
+  ],
+  "attributes": {
+    "age": 57,
+    "dob_bs": "2021.10.21",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Dr. Hari Kishor Chaurasiya",
+      "ne": "डा. हरी किशोर चौरसिया"
+    },
+    "spouse_name": {
+      "en": "Anita Devi Chaurasiya",
+      "ne": "अनिता देवी चौरसिया"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Parsa Bindabasini Rural Municipality, Amarpatti",
+      "ne": "पर्सा बिन्दबासिनी गाउँपालिका अमरपट्टि"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336455,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 28451,
+    "symbol_name": {
+      "en": "Tree",
+      "ne": "रुख"
+    },
+    "symbol_id": 1,
+    "serial_no": 1572,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress",
+      "ne": "नेपाली काँग्रेस"
+    },
+    "political_party_slug": "nepali-congress",
+    "remarks": {
+      "en": "Elected",
+      "ne": "विजयी"
+    }
+  }
+}

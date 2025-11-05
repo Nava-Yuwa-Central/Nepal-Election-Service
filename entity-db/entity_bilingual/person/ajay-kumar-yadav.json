@@ -1,0 +1,76 @@
+{
+  "slug": "ajay-kumar-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Yadav",
+      "ne": "अजय कुमार यादव"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2038.03.06",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Shiv Shakar Yadav",
+      "ne": "शिव शकर यादव"
+    },
+    "spouse_name": {
+      "en": "Pramila Gupta Yadav",
+      "ne": "प्रमिला गुप्ता यादव"
+    },
+    "qualification": {
+      "en": "MBBS, MS, FCSS",
+      "ne": "MBBS, MS, FCSS"
+    },
+    "experience": {
+      "en": "17 years of medical experience",
+      "ne": "17 वर्षको मेडिकल अनुभव"
+    },
+    "institute": {
+      "en": "Japan",
+      "ne": "जापान"
+    },
+    "address": {
+      "en": "Parwanipur Rural Municipality, Bara",
+      "ne": "बारा परवानीपुर गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338896,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 941,
+    "symbol_name": {
+      "en": "Loudspeaker",
+      "ne": "लाउड स्पिकर"
+    },
+    "symbol_id": 2289,
+    "serial_no": 1597,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Janamat Party",
+      "ne": "जनमत पार्टी"
+    },
+    "political_party_slug": "janamat-party",
+    "remarks": null
+  }
+}

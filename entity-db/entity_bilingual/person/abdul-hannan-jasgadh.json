@@ -1,0 +1,79 @@
+{
+  "slug": "abdul-hannan-jasgadh",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abdul Hannan Jasgadh",
+      "ne": "अव्दुल हन्नान जसगढ"
+    }
+  ],
+  "attributes": {
+    "age": 42,
+    "dob_bs": "2037.01.06",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "district_code": 65,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "father_name": {
+      "en": "Fakire Jasgadh",
+      "ne": "फकिरे  जसगढ"
+    },
+    "spouse_name": {
+      "en": "Anisa Bano Jasgadh",
+      "ne": "अनिसा बानो जसगढ"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "S.L.C."
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Banke Nepalgunj Sub-Metropolitan City Jaispur",
+      "ne": "बाँके नेपालगंज उपमहानगरपालिका जैसपुर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337344,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 512,
+    "symbol_name": {
+      "en": "Cycle",
+      "ne": "साइकल"
+    },
+    "symbol_id": 92,
+    "serial_no": 2197,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Loktantrik Samajbadi Party, Nepal",
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "loktaantrik-smaajvaadii-paarttii-nepaal",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

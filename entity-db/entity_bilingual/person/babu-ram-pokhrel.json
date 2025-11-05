@@ -1,0 +1,73 @@
+{
+  "slug": "babu-ram-pokhrel",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Babu Ram Pokhrel",
+      "ne": "बाबु राम पोखरेल"
+    }
+  ],
+  "attributes": {
+    "age": 45,
+    "dob_bs": "2034.04.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Gulmi",
+      "ne": "गुल्मी"
+    },
+    "father_name": {
+      "en": "Dadhiram Pokhrel",
+      "ne": "दधिराम पोखरेल"
+    },
+    "spouse_name": {
+      "en": "Kamala Panthi",
+      "ne": "कमला पन्थी"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Tribhuvan University (TU)",
+      "ne": "त्रिभुवन विश्वविद्यालय (TU)"
+    },
+    "address": {
+      "en": "Sundarvasti, Dhurkot Rural Municipality, Gulmi",
+      "ne": "गुल्मी धुर्कोट गाउँपालिका सुन्दरवस्ती"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336357,
+    "sc_constituency_id": "5",
+    "center_constituency_id": null,
+    "votes_received": 12,
+    "symbol_name": {
+      "en": "Butterfly",
+      "ne": "पुतली"
+    },
+    "symbol_id": 2316,
+    "serial_no": 1103,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

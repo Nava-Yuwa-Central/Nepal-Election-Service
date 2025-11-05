@@ -1,0 +1,73 @@
+{
+  "slug": "arjun-narsingh-kc",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Narsingh K.C.",
+      "ne": "अर्जुन नरसिंह के.सी."
+    }
+  ],
+  "attributes": {
+    "age": 75,
+    "dob_bs": "2004.06.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Nuwakot",
+      "ne": "नुवाकोट"
+    },
+    "district_code": 25,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Nuwakot",
+      "ne": "नुवाकोट"
+    },
+    "father_name": {
+      "en": "Bhagawan Singh K.C.",
+      "ne": "भगवान सिंह के.सी."
+    },
+    "spouse_name": {
+      "en": "Pratima K.C.",
+      "ne": "प्रतिमा के.सी."
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Nuwakot, Bidur Municipality, Gaudeshwor",
+      "ne": "नुवाकोट विदुर नगरपालिका गौडेश्‍वर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336024,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 28107,
+    "symbol_name": {
+      "en": "Tree",
+      "ne": "रुख"
+    },
+    "symbol_id": 1,
+    "serial_no": 951,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress",
+      "ne": "नेपाली काँग्रेस"
+    },
+    "political_party_slug": "nepali-congress",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

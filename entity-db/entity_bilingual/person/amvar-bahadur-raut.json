@@ -1,0 +1,70 @@
+{
+  "slug": "amvar-bahadur-raut",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amvar Bahadur Raut",
+      "ne": "अम्वर वहादुर राउत"
+    }
+  ],
+  "attributes": {
+    "age": 37,
+    "dob_bs": "2042.06.03",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "district_code": 10,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "father_name": {
+      "en": "Mohan Bahadur Raut",
+      "ne": "मोहन वहादुर राउत"
+    },
+    "spouse_name": {
+      "en": "Tulasa Devi Ghimire",
+      "ne": "तुलसा देवी घीमीरे"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "एस. एल. सी."
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Sunsari Itahari Upamahagarpalika Manakamana",
+      "ne": "सुनसरी ईटहरी उपमहानगरपालिका मनकामना"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336677,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 90,
+    "symbol_name": {
+      "en": "Karuwa",
+      "ne": "करुवा"
+    },
+    "symbol_id": 86,
+    "serial_no": 349,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress (B.P.)",
+      "ne": "नेपाली कांग्रेस (बी.पी.)"
+    },
+    "political_party_slug": "nepaalii-kaangres-biipii",
+    "remarks": null
+  }
+}

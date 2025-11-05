@@ -1,0 +1,70 @@
+{
+  "slug": "arjun-praja",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Praja",
+      "ne": "अर्जुन प्रजा"
+    }
+  ],
+  "attributes": {
+    "age": 26,
+    "dob_bs": "2053.04.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "district_code": 35,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "father_name": {
+      "en": "Bijram Praja",
+      "ne": "विजराम प्रजा"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "12 (Grade 12)",
+      "ne": "१२"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Balkumari College, Narayangadh",
+      "ne": "बालकुमारी कलेज नारायणगढ"
+    },
+    "address": {
+      "en": "Rapti Municipality, Chapleti, Chitwan",
+      "ne": "चितवन राप्ती नगरपालिका चप्लेटी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336032,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 71,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 1615,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Workers and Peasants Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-workers-peasants-party",
+    "remarks": null
+  }
+}

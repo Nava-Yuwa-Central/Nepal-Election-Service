@@ -1,0 +1,70 @@
+{
+  "slug": "balakrishna-ghimire",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Balakrishna Ghimire",
+      "ne": "बालकृष्ण घिमिरे"
+    }
+  ],
+  "attributes": {
+    "age": 57,
+    "dob_bs": "2022.01.17",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Lalitpur",
+      "ne": "ललितपुर"
+    },
+    "district_code": 28,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Lalitpur",
+      "ne": "ललितपुर"
+    },
+    "father_name": {
+      "en": "Huddharaj Ghimire",
+      "ne": "हुद्धराज  घिमिरे"
+    },
+    "spouse_name": {
+      "en": "Pavitra Ghimire",
+      "ne": "पवित्रा  घिमिरे"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Lalitpur, Bagmati Gaupalika, Maindanda",
+      "ne": "ललितपुर बाग्मती गाउँपालिका मैनडाँडा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334123,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 8,
+    "symbol_name": {
+      "en": "House",
+      "ne": "घर"
+    },
+    "symbol_id": 13,
+    "serial_no": 1274,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Janmukti Party",
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी"
+    },
+    "political_party_slug": "rastriya-janmukti-party",
+    "remarks": null
+  }
+}

@@ -1,6 +1,12 @@
-"""LLM-based entity scraping module."""
+try:
+    from .google_cloud import GoogleCloudEntityScraper  # optional
+except Exception:
+    GoogleCloudEntityScraper = None
 
-from .base import LLMEntityScraper
-from .google_cloud import GoogleCloudEntityScraper
-
-__all__ = ["LLMEntityScraper", "GoogleCloudEntityScraper"]
+from .llm_entity_translator import (
+    OpenAIBilingualPerson,
+    PersonBilingual,
+    BText,
+    NameBi,
+)
+__all__ = ["GoogleCloudEntityScraper", "OpenAIBilingualPerson", "PersonBilingual", "BText", "NameBi"]

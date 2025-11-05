@@ -1,0 +1,79 @@
+{
+  "slug": "agni-prasad-kharel",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Agni Prasad Kharel",
+      "ne": "अग्नि प्रसाद खरेल"
+    }
+  ],
+  "attributes": {
+    "age": 61,
+    "dob_bs": "2017.10.12",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Jhapa",
+      "ne": "झापा"
+    },
+    "district_code": 4,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Jhapa",
+      "ne": "झापा"
+    },
+    "father_name": {
+      "en": "Rup Narayan Kharel",
+      "ne": "रुप नारायण खरेल"
+    },
+    "spouse_name": {
+      "en": "Sumitra Kharel",
+      "ne": "सुमित्रा  खरेल"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Worked 1 year at Nepal Law Campus; Senior Advocate, Supreme Court",
+      "ne": "नेपाल ल क्याम्पसमा रही १ वर्ष काम गरेको\nवरिष्ठ अधिवक्ता सर्वोच्च अदालत"
+    },
+    "institute": {
+      "en": "Tribhuvan University, Nepal Law Campus",
+      "ne": "त्रि वि वि नेपाल ल क्याम्पस"
+    },
+    "address": {
+      "en": "Jhapa, Birtamod Municipality, Subidha Marg",
+      "ne": "झापा विर्तामोड नगरपालिका सुबिधामार्ग"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334333,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 25349,
+    "symbol_name": {
+      "en": "Sun",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 53,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

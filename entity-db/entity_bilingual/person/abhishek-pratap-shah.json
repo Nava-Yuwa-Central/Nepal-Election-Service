@@ -1,0 +1,73 @@
+{
+  "slug": "abhishek-pratap-shah",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abhishek Pratap Shah",
+      "ne": "अभिषेक प्रताप शाह"
+    }
+  ],
+  "attributes": {
+    "age": 40,
+    "dob_bs": "2039.06.19",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "district_code": 47,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "father_name": {
+      "en": "Sw. Ajay Pratap Shah",
+      "ne": "स्व.अजय प्रताप शाह"
+    },
+    "spouse_name": {
+      "en": "...",
+      "ne": ". . ."
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Aagrah University, India",
+      "ne": "आग्राह विश्वविद्यालय भारत"
+    },
+    "address": {
+      "en": "Krishnanagar Municipality, Krishnanagar, Kapilvastu",
+      "ne": "कपिलवस्तु कृष्णनगर नगरपालिका कृष्णनगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335735,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 18983,
+    "symbol_name": {
+      "en": "Tree",
+      "ne": "रुख"
+    },
+    "symbol_id": 1,
+    "serial_no": 1995,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress",
+      "ne": "नेपाली काँग्रेस"
+    },
+    "political_party_slug": "nepaalii-kaangres",
+    "remarks": null
+  }
+}

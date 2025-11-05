@@ -1,0 +1,79 @@
+{
+  "slug": "anil-kumar-lal-das",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Kumar Lal Das",
+      "ne": "अनिल कुमार लाल दास"
+    }
+  ],
+  "attributes": {
+    "age": 50,
+    "dob_bs": "2028.10.25",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Surendra Lal Das",
+      "ne": "सुरेन्द्र लाल दास"
+    },
+    "spouse_name": {
+      "en": "Sunita Devi",
+      "ne": "सुनिता देवी"
+    },
+    "qualification": {
+      "en": "SLC, +2",
+      "ne": "एस.एल.सी., +2"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "Ju.Ma.Vi. Gaur / Bihar Intermediate Council, India",
+      "ne": "जु.मा.वि.गौर/विहार इन्टरमेडिएट कोन्सिल भारत"
+    },
+    "address": {
+      "en": "Gaur Municipality, Gaur, Rautahat",
+      "ne": "रौतहट गौर नगरपालिका गौर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338965,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 28,
+    "symbol_name": {
+      "en": "Tire",
+      "ne": "टायर"
+    },
+    "symbol_id": 2221,
+    "serial_no": 1421,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

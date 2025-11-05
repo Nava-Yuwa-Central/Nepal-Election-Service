@@ -1,0 +1,79 @@
+{
+  "slug": "angad-thakur",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Angad Thakur",
+      "ne": "अंगद ठाकुर"
+    }
+  ],
+  "attributes": {
+    "age": 51,
+    "dob_bs": "2028.02.01",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Ramraj Thakur",
+      "ne": "रामराज  ठाकुर"
+    },
+    "spouse_name": {
+      "en": "Sarita Devi Thakur",
+      "ne": "सरिता देवी ठाकुर"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Parsa Bindabasini Gaunpalika Gardaul",
+      "ne": "पर्सा बिन्दबासिनी गाउँपालिका गर्दौल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336421,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 1458,
+    "symbol_name": {
+      "en": "Plough",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 1586,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

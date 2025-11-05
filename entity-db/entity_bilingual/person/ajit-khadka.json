@@ -1,0 +1,70 @@
+{
+  "slug": "ajit-khadka",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajit Khadka",
+      "ne": "अजित खड्का"
+    }
+  ],
+  "attributes": {
+    "age": 58,
+    "dob_bs": "2020.11.07",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "father_name": {
+      "en": "Kuver Singh Khadka",
+      "ne": "कुवेर शिंह खड्का"
+    },
+    "spouse_name": {
+      "en": "Manju K.C. [Khadka]",
+      "ne": "मञ्‍जु  के.सी [खड्का]"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kathmandu, Tarkeshwor Municipality, Devisthan",
+      "ne": "काठमाडौं तारकेश्वर नगरपालिका देविस्‍थान"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335738,
+    "sc_constituency_id": "6",
+    "center_constituency_id": null,
+    "votes_received": 63,
+    "symbol_name": {
+      "en": "Scale",
+      "ne": "तराजु"
+    },
+    "symbol_id": 42,
+    "serial_no": 1121,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Vivekshil Sajha Party",
+      "ne": "विवेकशील साझा पार्टी"
+    },
+    "political_party_slug": "vivekshiil-saajhaa-paarttii",
+    "remarks": null
+  }
+}

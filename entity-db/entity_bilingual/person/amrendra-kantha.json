@@ -1,0 +1,67 @@
+{
+  "slug": "amrendra-kantha",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amrendra Kantha",
+      "ne": "अमरेन्द्र कण्‍ठ"
+    }
+  ],
+  "attributes": {
+    "age": 40,
+    "dob_bs": "2038.11.29",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "father_name": {
+      "en": "Shivchandra Kantha",
+      "ne": "शिवचन्द्र  कण्‍ठ"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Lalitpur Lalitpur Metropolitan City Gusingal",
+      "ne": "ललितपुर ललितपुर महानगरपालिका गुसिंगाल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336644,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 78,
+    "symbol_name": {
+      "en": "Sunflower",
+      "ne": "सूर्यमुखी फूल"
+    },
+    "symbol_id": 2482,
+    "serial_no": 711,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

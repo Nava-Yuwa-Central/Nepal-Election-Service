@@ -1,0 +1,67 @@
+{
+  "slug": "anwari-khan",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anwari Khan",
+      "ne": "अनवरी खाँ"
+    }
+  ],
+  "attributes": {
+    "age": 49,
+    "dob_bs": "2030.01.10",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Jameer Khan",
+      "ne": "जमीर  खाँ"
+    },
+    "spouse_name": {
+      "en": "Lalbabu Khan",
+      "ne": "लालबाबु  खाँ"
+    },
+    "qualification": null,
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rautahat Chandrapur Municipality, Bazar Tol",
+      "ne": "रौतहट चन्द्रपुर नगरपालिका बजार टोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334839,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 950,
+    "symbol_name": {
+      "en": "Hasiya ra Tara",
+      "ne": "हँसिया र तारा"
+    },
+    "symbol_id": 9,
+    "serial_no": 1462,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (Marxist-Leninist)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)"
+    },
+    "political_party_slug": "nepal-communist-party-marxist-leninist",
+    "remarks": null
+  }
+}

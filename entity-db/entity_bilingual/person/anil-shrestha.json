@@ -1,0 +1,70 @@
+{
+  "slug": "anil-shrestha",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Shrestha",
+      "ne": "अनिल श्रेष्ठ"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2037.09.07",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "father_name": {
+      "en": "Hari Shrestha",
+      "ne": "हरि श्रेष्ठ"
+    },
+    "spouse_name": {
+      "en": "Sanju Shrestha",
+      "ne": "सञ्जु श्रेष्ठ"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "एस.एल.सी."
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kathmandu, Kageshwari Manohara Municipality, Thali",
+      "ne": "काठमाडौं कागेश्वरी मनोहरा नगरपालिका थली"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335591,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 236,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 1001,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Workers and Peasants Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-majdur-kisan-party",
+    "remarks": null
+  }
+}

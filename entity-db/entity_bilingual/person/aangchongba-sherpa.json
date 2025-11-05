@@ -1,0 +1,79 @@
+{
+  "slug": "aangchongba-sherpa",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aangchongba Sherpa",
+      "ne": "आङछोङबा शेर्पा"
+    }
+  ],
+  "attributes": {
+    "age": 45,
+    "dob_bs": "2034.06.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Ramechhap",
+      "ne": "रामेछाप"
+    },
+    "district_code": 18,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Ramechhap",
+      "ne": "रामेछाप"
+    },
+    "father_name": {
+      "en": "Palde Sherpa",
+      "ne": "पल्‍दे  शेर्पा"
+    },
+    "spouse_name": {
+      "en": "Chiring Puti Sherpa",
+      "ne": "छिरिङ पुटी शेर्पा"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": {
+      "en": "Basic literacy",
+      "ne": "सामन्य साक्षरता"
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Ramechhap, Umakunda Rural Municipality, Gachepte",
+      "ne": "रामेछाप उमाकुण्ड गाउँपालिका गचेप्‍टे"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335293,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 13,
+    "symbol_name": {
+      "en": "T Table",
+      "ne": "टि टेबुल"
+    },
+    "symbol_id": 2124,
+    "serial_no": 636,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

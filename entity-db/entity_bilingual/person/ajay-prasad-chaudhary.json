@@ -1,0 +1,70 @@
+{
+  "slug": "ajay-prasad-chaudhary",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Prasad Chaudhary",
+      "ne": "अजय प्रसाद चौधरी"
+    }
+  ],
+  "attributes": {
+    "age": 54,
+    "dob_bs": "2025.05.01",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "district_code": 33,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Sukh Prasad Chaudhary",
+      "ne": "सुख प्रसाद चौधरी"
+    },
+    "spouse_name": {
+      "en": "Nirmala Chaudhary",
+      "ne": "निर्मला चौधरी"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Bara Karaiyamai Gaunpalika Karaiya",
+      "ne": "बारा करैयामाई गाउँपालिका करैया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333285,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 574,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 1500,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

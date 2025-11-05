@@ -1,0 +1,78 @@
+{
+  "slug": "anil-kumar-shresh",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Kumar Shresh",
+      "ne": "अनिल कुमार श्रेष"
+    },
+    {
+      "kind": "ALIAS",
+      "en": "Anil Kumaar Shress",
+      "ne": "अनिल कुमार श्रेष"
+    }
+  ],
+  "attributes": {
+    "age": 50,
+    "dob_bs": "2028.12.27",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Udayapur",
+      "ne": "उदयपुर"
+    },
+    "district_code": 14,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Udayapur",
+      "ne": "उदयपुर"
+    },
+    "father_name": {
+      "en": "Narayanlal Shrestha",
+      "ne": "नारायणलाल  श्रेष्ट"
+    },
+    "spouse_name": {
+      "en": "Kalpana Baskota",
+      "ne": "कल्पना  बास्कोटा"
+    },
+    "qualification": {
+      "en": "Diploma in Hotel Management",
+      "ne": "होटेल व्यवस्थापनमा डिप्लोमा"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Natham College",
+      "ne": "Natham कलेज"
+    },
+    "address": {
+      "en": "Udayapur, Katari Municipality",
+      "ne": "उदयपुर कटारी  नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333773,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 910,
+    "symbol_name": {
+      "en": "Circular with bell inside",
+      "ne": "गोलाकार भित्र घण्टी"
+    },
+    "symbol_id": 2445,
+    "serial_no": 430,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Swatantra Party",
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-swatantra-party",
+    "remarks": null
+  }
+}

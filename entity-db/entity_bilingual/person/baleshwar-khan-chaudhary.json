@@ -1,0 +1,67 @@
+{
+  "slug": "baleshwar-khan-chaudhary",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Baleshwar Khan Chaudhary",
+      "ne": "बालेश्‍वर खाँ चौधरी"
+    }
+  ],
+  "attributes": {
+    "age": 38,
+    "dob_bs": "2040.09.27",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Nandlal Khan Chaudhary",
+      "ne": "नन्दलाल खाँ चौधरी"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Parsa Birgunj Metropolitan City Solakhpur",
+      "ne": "पर्सा बिरगंज महानगरपालिका सोलखपुर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337623,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 17,
+    "symbol_name": {
+      "en": "Mouri",
+      "ne": "मौरी"
+    },
+    "symbol_id": 2455,
+    "serial_no": 1570,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "aravin-shah",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arvin Shah",
+      "ne": "अरविन शाह"
+    }
+  ],
+  "attributes": {
+    "age": 30,
+    "dob_bs": "2048.08.24",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Morang",
+      "ne": "मोरङ्ग"
+    },
+    "district_code": 9,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Morang",
+      "ne": "मोरङ्ग"
+    },
+    "father_name": {
+      "en": "Kashi Prasad Shah",
+      "ne": "काशी प्रसाद शाह"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "SLC",
+      "ne": "एसएलसी"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Morang, Pathari Shanishchare Municipality, Jatemod",
+      "ne": "मोरङ्ग पथरी शनिश्चरे नगरपालिका जातेमोड"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335132,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 10,
+    "symbol_name": {
+      "en": "Helmet",
+      "ne": "हेलमेट"
+    },
+    "symbol_id": 1004,
+    "serial_no": 234,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

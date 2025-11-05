@@ -1,0 +1,76 @@
+{
+  "slug": "avadhesh-kumar-thakur",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Avadhesh Kumar Thakur",
+      "ne": "अवधेश कुमार ठाकुर"
+    }
+  ],
+  "attributes": {
+    "age": 64,
+    "dob_bs": "2015.03.24",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Lochan Thakur",
+      "ne": "लोचन ठाकुर"
+    },
+    "spouse_name": {
+      "en": "Kavita Kumari Thakur",
+      "ne": "कविता कुमारी ठाकुर"
+    },
+    "qualification": {
+      "en": "Ph.D.",
+      "ne": "Ph. D"
+    },
+    "experience": {
+      "en": "Professor, Tribhuvan University",
+      "ne": "श्री त्रि.वि. वि. प्रधायापक"
+    },
+    "institute": {
+      "en": "L.N. Mithila University",
+      "ne": "एल. एन. मिथिला विश्वविद्यालय"
+    },
+    "address": {
+      "en": "Durga Bhagwati Rural Municipality, Rautahat",
+      "ne": "रौतहट दुर्गा भगवती गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337388,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 181,
+    "symbol_name": {
+      "en": "Sunflower",
+      "ne": "सूर्यमुखी फूल"
+    },
+    "symbol_id": 2482,
+    "serial_no": 1415,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

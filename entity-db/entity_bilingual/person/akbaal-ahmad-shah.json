@@ -1,0 +1,79 @@
+{
+  "slug": "akbaal-ahmad-shah",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Akbaal Ahmad Shah",
+      "ne": "अकबाल अहमद शाह"
+    }
+  ],
+  "attributes": {
+    "age": 62,
+    "dob_bs": "2016.10.17",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "district_code": 47,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "father_name": {
+      "en": "Abdulla Salam Shah",
+      "ne": "अब्दुला सलाम शाह"
+    },
+    "spouse_name": {
+      "en": "Nafis Jahan Shah",
+      "ne": "नफिस जहाँ शाह"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Practiced law at the Supreme Court\nServed twice as a Constituent Assembly member\nHeld the post of Minister of Agriculture and Cooperatives\nMade multiple foreign visits",
+      "ne": "सर्वोच्च अदालतमा वकालत गरेको\nदुई पटक संविधान सभा सदस्य भएको\nकृषि तथा सहकारी मन्त्री पद धारण गरेको\nपटक पटक विदेश भ्रमण गरेको"
+    },
+    "institute": {
+      "en": "Lucknow University",
+      "ne": "लखनउ विश्व विद्यालय"
+    },
+    "address": {
+      "en": "Krishnanagar Municipality, Jhande Nagar, Kapilvastu",
+      "ne": "कपिलवस्तु कृष्णनगर नगरपालिका झन्डे नगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336416,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 1123,
+    "symbol_name": {
+      "en": "Cycle",
+      "ne": "साइकल"
+    },
+    "symbol_id": 92,
+    "serial_no": 1986,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Democratic Socialist Party, Nepal",
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "loktantrik-samajbadi-party-nepal",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

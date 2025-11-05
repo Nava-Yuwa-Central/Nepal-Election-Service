@@ -1,0 +1,79 @@
+{
+  "slug": "arun-kumar-upreti",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arun Kumar Upreti",
+      "ne": "अरुण कुमार उप्रेती"
+    }
+  ],
+  "attributes": {
+    "age": 40,
+    "dob_bs": "2038.10.18",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "district_code": 35,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "father_name": {
+      "en": "Chet Raj Upreti",
+      "ne": "चेत राज उप्रेती"
+    },
+    "spouse_name": {
+      "en": "Basanti Ranabhat Upreti",
+      "ne": "बसन्ती  रानाभाट उप्रेती"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "Masters"
+    },
+    "experience": {
+      "en": "Has been active in political and social fields for 26 years, holding positional responsibilities.",
+      "ne": "विगत २६ वर्षदेखि राजनैतिक सामाजिक क्षेत्रमा रहेर पदिय जिम्मेारी वहन गरेको ।"
+    },
+    "institute": {
+      "en": "Shahid Smriti Bahumukhi Campus",
+      "ne": "शहिद स्मृति बहुमुखी क्याम्पस"
+    },
+    "address": {
+      "en": "Chitwan Khairahani Municipality, Parsa",
+      "ne": "चितवन खैरहनी नगरपालिका पर्सा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334659,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 18,
+    "symbol_name": {
+      "en": "Bhangera",
+      "ne": "भङ्गेरा"
+    },
+    "symbol_id": 2036,
+    "serial_no": 1619,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

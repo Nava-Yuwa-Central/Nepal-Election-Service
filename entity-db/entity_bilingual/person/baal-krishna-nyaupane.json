@@ -1,0 +1,70 @@
+{
+  "slug": "baal-krishna-nyaupane",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Baal Krishna Nyaupane",
+      "ne": "बाल कृष्ण न्यौपाने"
+    }
+  ],
+  "attributes": {
+    "age": 65,
+    "dob_bs": "2013.11.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Jhapa",
+      "ne": "झापा"
+    },
+    "father_name": {
+      "en": "Durga Prasad Nyaupane",
+      "ne": "दुर्गा प्रसाद न्यौपाने"
+    },
+    "spouse_name": {
+      "en": "Sangita Nyaupane",
+      "ne": "संगिता  न्यौपाने"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kathmandu, Kathmandu Metropolitan City, New Plaza Galli",
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका न्युप्लाजा गल्ली"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333680,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 590,
+    "symbol_name": {
+      "en": "Conch inside a circle",
+      "ne": "गोलाकार भित्र शंख"
+    },
+    "symbol_id": 2329,
+    "serial_no": 967,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Party for Nepal",
+      "ne": "नेपालका लागि नेपाली पार्टी"
+    },
+    "political_party_slug": "nepaalkaa-laagi-nepaalii-paarttii",
+    "remarks": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "balaji-chaudhari-kurmi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Balaji Chaudhari Kurmi",
+      "ne": "बालाजी चौधरी कुर्मी"
+    }
+  ],
+  "attributes": {
+    "age": 55,
+    "dob_bs": "2024.02.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "district_code": 47,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Kapilvastu",
+      "ne": "कपिलवस्तु"
+    },
+    "father_name": {
+      "en": "Ram Kishor Chaudhari",
+      "ne": "राम किशोर चौधरी"
+    },
+    "spouse_name": {
+      "en": "Savitri Chaudhari",
+      "ne": "सावित्री चौधरी"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "S.L.C."
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kapilvastu, Vijayanagar Gaunpalika, Parsohiya",
+      "ne": "कपिलवस्तु विजयनगर गाउँपालिका पर्सोहिया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334781,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 26,
+    "symbol_name": {
+      "en": "Television",
+      "ne": "टेलिभिजन"
+    },
+    "symbol_id": 1021,
+    "serial_no": 2006,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

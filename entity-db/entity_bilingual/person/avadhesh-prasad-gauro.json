@@ -1,0 +1,76 @@
+{
+  "slug": "avadhesh-prasad-gauro",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Avadhesh Prasad Gauro",
+      "ne": "अवधेश प्रसाद गौरो"
+    }
+  ],
+  "attributes": {
+    "age": 65,
+    "dob_bs": "2014.06.02",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "district_code": 34,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Parsa",
+      "ne": "पर्सा"
+    },
+    "father_name": {
+      "en": "Babu Lal Gauro",
+      "ne": "बावु लाल गौरो"
+    },
+    "spouse_name": {
+      "en": "Saraswati Devi Tharuni",
+      "ne": "सरस्वती देवी थरुनी"
+    },
+    "qualification": {
+      "en": "I.A",
+      "ne": "I.A"
+    },
+    "experience": {
+      "en": "Political experience since 2043 BS",
+      "ne": "2043 साल देखिको राजनितिक अनुभव"
+    },
+    "institute": {
+      "en": "Motihari, India",
+      "ne": "भारत मोतिहारी"
+    },
+    "address": {
+      "en": "Jirabhawani Rural Municipality, Haraiya, Parsa",
+      "ne": "पर्सा जिराभवानी गाउँपालिका हरैया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338502,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 1283,
+    "symbol_name": {
+      "en": "Plough",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 1596,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": null
+  }
+}

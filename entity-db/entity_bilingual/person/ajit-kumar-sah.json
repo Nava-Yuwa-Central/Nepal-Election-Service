@@ -1,0 +1,73 @@
+{
+  "slug": "ajit-kumar-sah",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajit Kumar Sah",
+      "ne": "अजित कुमार साह"
+    }
+  ],
+  "attributes": {
+    "age": 28,
+    "dob_bs": "2050.07.20",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "district_code": 22,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "father_name": {
+      "en": "Ram Ayodhya Sah",
+      "ne": "रामअयोध्या  साह"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी सर्टिफिकेट"
+    },
+    "experience": {
+      "en": "2 years at a showroom in Chandigadh",
+      "ne": "चँढीगढमा शोरुममा २ वर्ष"
+    },
+    "institute": {
+      "en": "Janata U Ma Vi Gadhaiya",
+      "ne": "जनता उ मा वी गडहिया"
+    },
+    "address": {
+      "en": "Sarlahi Godaita Municipality",
+      "ne": "सर्लाही गोडैटा  नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335859,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 147,
+    "symbol_name": {
+      "en": "Lauro",
+      "ne": "लौरो"
+    },
+    "symbol_id": 2319,
+    "serial_no": 886,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Hamro Nepali Party",
+      "ne": "हाम्रो नेपाली पार्टी"
+    },
+    "political_party_slug": "hamro-nepali-party",
+    "remarks": null
+  }
+}

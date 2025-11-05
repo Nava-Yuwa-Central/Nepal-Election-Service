@@ -1,0 +1,70 @@
+{
+  "slug": "abhishek-prasad-sah",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abhishek Prasad Sah",
+      "ne": "अभिषेक  प्रसाद  साह"
+    }
+  ],
+  "attributes": {
+    "age": 26,
+    "dob_bs": "2052.09.26",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "district_code": 22,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Ramvavu Prasad Sah",
+      "ne": "रामवावु  प्रसाद  साह"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "B.Tech",
+      "ne": "बी.टेक"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Kerala University",
+      "ne": "केरेला युनिभर्सिटि"
+    },
+    "address": {
+      "en": "Barahathwa Municipality, Sarlahi",
+      "ne": "सर्लाही बरहथवा नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338993,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 18,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 875,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

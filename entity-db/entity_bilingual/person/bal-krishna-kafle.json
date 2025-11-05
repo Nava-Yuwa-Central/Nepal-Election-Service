@@ -1,0 +1,73 @@
+{
+  "slug": "bal-krishna-kafle",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Bal Krishna Kafle",
+      "ne": "बाल कृष्ण काफ्ले"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2037.08.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Panchthar",
+      "ne": "पाँचथर"
+    },
+    "district_code": 2,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Panchthar",
+      "ne": "पाँचथर"
+    },
+    "father_name": {
+      "en": "Avi Narayan Kafle",
+      "ne": "अवि नारायण काफ्ले"
+    },
+    "spouse_name": {
+      "en": "Pavitra Kafle",
+      "ne": "पवित्रा  काफ्ले"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "S.L.C."
+    },
+    "experience": null,
+    "institute": {
+      "en": "Siddha Devi Ma.Vi. Nangin",
+      "ne": "सिद्ध देवी मा.वि. नांगिन"
+    },
+    "address": {
+      "en": "Panchthar, Phidim Municipality, Pipalpote",
+      "ne": "पाँचथर फिदिम नगरपालिका पिपलवोटे"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334442,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 17,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 26,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

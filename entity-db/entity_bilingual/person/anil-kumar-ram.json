@@ -1,0 +1,67 @@
+{
+  "slug": "anil-kumar-ram",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Kumar Ram",
+      "ne": "अनिल कुमार राम"
+    }
+  ],
+  "attributes": {
+    "age": 29,
+    "dob_bs": "2050.06.17",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Jagalal Ram",
+      "ne": "जगलाल राम"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "+2",
+      "ne": "+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rautahat Garuda Municipality",
+      "ne": "रौतहट गरुडा नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338879,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 85,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 1469,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Majdoor Kisan Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-majdoor-kisan-party",
+    "remarks": null
+  }
+}

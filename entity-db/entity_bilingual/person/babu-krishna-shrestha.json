@@ -1,0 +1,70 @@
+{
+  "slug": "babu-krishna-shrestha",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Babu Krishna Shrestha",
+      "ne": "बाबु कृष्ण श्रेष्‍ठ"
+    }
+  ],
+  "attributes": {
+    "age": 61,
+    "dob_bs": "2017.08.29",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhading",
+      "ne": "धादिङ्ग"
+    },
+    "district_code": 24,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Dhading",
+      "ne": "धादिङ्ग"
+    },
+    "father_name": {
+      "en": "Moti Lal Shrestha",
+      "ne": "मोति लाल श्रेष्‍ठ"
+    },
+    "spouse_name": {
+      "en": "Bal Kumari Shrestha",
+      "ne": "बाल कुमारी श्रेष्‍ठ"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dhading Tripurasundari Gaunpalika Majhgaun",
+      "ne": "धादिङ्ग त्रिपुरासुन्दरी गाउँपालिका माझगाउँ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337960,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 8,
+    "symbol_name": {
+      "en": "Mauri (Bee)",
+      "ne": "मौरी"
+    },
+    "symbol_id": 2455,
+    "serial_no": 933,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

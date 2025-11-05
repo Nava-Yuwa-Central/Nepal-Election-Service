@@ -1,0 +1,76 @@
+{
+  "slug": "amresh-kumar-sih",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amresh Kumar Sih",
+      "ne": "अमरेश कुमार सिह"
+    }
+  ],
+  "attributes": {
+    "age": 52,
+    "dob_bs": "2027.05.20",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "district_code": 22,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "father_name": {
+      "en": "Ram Sagar Sih",
+      "ne": "राम सागर सिह"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Ph. D",
+      "ne": "Ph. D"
+    },
+    "experience": {
+      "en": "Nominated federal MP in 2063 BS; federal MP candidate in 2064 BS; federal MP from 2070 to 2074 BS; federal MP from 2074 to present.",
+      "ne": "संघिय सासंद मनोनित 2063 मा , संघिय सासंद उम्मेदवार 2064 मा संघिय सासंद 2070 देखि 2074 सम्म, संघिय सासंद 2074 देखि हालसम्म"
+    },
+    "institute": {
+      "en": "Jawaharlal Nehru University, Delhi, India",
+      "ne": "जवाहरलाल नेहरु विश्व विद्यालय भारत दिल्ली"
+    },
+    "address": {
+      "en": "Balara Municipality, Balara Goth, Sarlahi",
+      "ne": "सर्लाही बलरा नगरपालिका बलरा गोट"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335596,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 20017,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 876,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

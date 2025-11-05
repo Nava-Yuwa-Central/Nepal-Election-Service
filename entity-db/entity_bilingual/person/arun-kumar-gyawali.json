@@ -1,0 +1,70 @@
+{
+  "slug": "arun-kumar-gyawali",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arun Kumar Gyawali",
+      "ne": "अरुण कुमार ज्ञवाली"
+    }
+  ],
+  "attributes": {
+    "age": 50,
+    "dob_bs": "2029.04.25",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "district_code": 33,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Narayan Prasad Gyawali",
+      "ne": "नारायण प्रसाद ज्ञवाली"
+    },
+    "spouse_name": {
+      "en": "Priya Acharya Gyawali",
+      "ne": "प्रिया आचार्य ज्ञवाली"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Mahagadhimai Municipality, Bara",
+      "ne": "बारा महागढीमाई नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335494,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 7698,
+    "symbol_name": {
+      "en": "Chapakal",
+      "ne": "चापाकल"
+    },
+    "symbol_id": 2347,
+    "serial_no": 1496,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

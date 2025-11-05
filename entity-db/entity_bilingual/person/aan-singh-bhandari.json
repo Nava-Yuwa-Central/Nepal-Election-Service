@@ -1,0 +1,70 @@
+{
+  "slug": "aan-singh-bhandari",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aan Singh Bhandari",
+      "ne": "आन सिंह भण्डारी"
+    }
+  ],
+  "attributes": {
+    "age": 55,
+    "dob_bs": "2024.01.19",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Baitadi",
+      "ne": "बैतडी"
+    },
+    "district_code": 73,
+    "state": {
+      "en": "Sudurpashchim Province",
+      "ne": "सुदूरपश्चिम प्रदेश"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "en": "Baitadi",
+      "ne": "बैतडी"
+    },
+    "father_name": {
+      "en": "Chandra Singh Bhandari",
+      "ne": "चन्द्र सिंह भण्डारी"
+    },
+    "spouse_name": {
+      "en": "Radha Bhandari",
+      "ne": "राधा भण्डारी"
+    },
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "एसएलसी मुनि"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Baitadi Dasharathchand Municipality Gajari",
+      "ne": "बैतडी दशरथचन्द नगरपालिका गाजरी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335434,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 139,
+    "symbol_name": {
+      "en": "Dhaleko Chhata",
+      "ne": "ढल्केको छाता"
+    },
+    "symbol_id": 2278,
+    "serial_no": 2327,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Janata Samajbadi Party, Nepal",
+      "ne": "जनता समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "janata-samajbadi-party-nepal",
+    "remarks": null
+  }
+}

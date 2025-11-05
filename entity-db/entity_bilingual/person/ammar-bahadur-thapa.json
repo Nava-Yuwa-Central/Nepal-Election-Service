@@ -1,0 +1,73 @@
+{
+  "slug": "ammar-bahadur-thapa",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ammar Bahadur Thapa",
+      "ne": "अम्मर बहादुर थापा"
+    }
+  ],
+  "attributes": {
+    "age": 66,
+    "dob_bs": "2012.10.11",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dailekh",
+      "ne": "दैलेख"
+    },
+    "district_code": 63,
+    "state": {
+      "en": "Karnali Province",
+      "ne": "कर्णाली प्रदेश"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "en": "Dailekh",
+      "ne": "दैलेख"
+    },
+    "father_name": {
+      "en": "Pathe Thapa",
+      "ne": "पठे  थापा"
+    },
+    "spouse_name": {
+      "en": "Pana Thapa",
+      "ne": "पाना  थापा"
+    },
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "एसएलसी मुनिको"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dailekh, Bhagawatimai Rural Municipality, Pagnath",
+      "ne": "दैलेख भगवतीमाई गाउँपालिका पगनाथ"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334495,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 18297,
+    "symbol_name": {
+      "en": "Pen",
+      "ne": "कलम"
+    },
+    "symbol_id": 1020,
+    "serial_no": 2149,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (Unified Socialist)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एकिकृत समाजबादी)"
+    },
+    "political_party_slug": "nepal-communist-party-unified-socialist",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

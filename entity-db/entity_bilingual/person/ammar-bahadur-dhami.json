@@ -1,0 +1,73 @@
+{
+  "slug": "ammar-bahadur-dhami",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ammar Bahadur Dhami",
+      "ne": "अम्‍मर बहादुर धामी"
+    }
+  ],
+  "attributes": {
+    "age": 47,
+    "dob_bs": "2032.06.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Nawalparasi (Bardaghat Susta Purva)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)"
+    },
+    "district_code": 45,
+    "state": {
+      "en": "Gandaki Pradesh",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Nawalparasi (Bardaghat Susta Purva)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)"
+    },
+    "father_name": {
+      "en": "Ek Bahadur Dhami",
+      "ne": "एक बहादुर धामी"
+    },
+    "spouse_name": {
+      "en": "Vishnu Dhami",
+      "ne": "विष्णु धामी"
+    },
+    "qualification": {
+      "en": "S L C",
+      "ne": "एस एल सी"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Harishchandra International College U P",
+      "ne": "हरिशचन्द्र इन्टरनेसनल कलेज यु पि"
+    },
+    "address": {
+      "en": "Nawalparasi (Bardaghat Susta Purva), Kawasoti Municipality, Amaltari",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) कावासोती नगरपालिका अमलटारी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337329,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 48,
+    "symbol_name": {
+      "en": "Dui Hat Jodeko Namaskar",
+      "ne": "दुई हात जोडेको नमस्कार"
+    },
+    "symbol_id": 6,
+    "serial_no": 1870,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Loktantrik Party",
+      "ne": "नेपाल लोकतान्त्रिक पार्टी"
+    },
+    "political_party_slug": "nepaal-loktaantrik-paarttii",
+    "remarks": null
+  }
+}

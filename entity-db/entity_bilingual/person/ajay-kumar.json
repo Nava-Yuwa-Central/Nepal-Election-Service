@@ -1,0 +1,73 @@
+{
+  "slug": "ajay-kumar",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar",
+      "ne": "अजय कुमार"
+    }
+  ],
+  "attributes": {
+    "age": 60,
+    "dob_bs": "2018.09.17",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Sitaram Sah Kalwar",
+      "ne": "सीताराम साह कलवार"
+    },
+    "spouse_name": {
+      "en": "Shobha Devi",
+      "ne": "शोभा देवी"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी प्रमाणपत्र"
+    },
+    "experience": null,
+    "institute": {
+      "en": "CTEVT",
+      "ne": "सि.टी.ई.भि.टी."
+    },
+    "address": {
+      "en": "Rautahat, Chandrapur Municipality, Bazar Tol",
+      "ne": "रौतहट चन्द्रपुर नगरपालिका बजार टोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334534,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 2268,
+    "symbol_name": {
+      "en": "Chapakal",
+      "ne": "चापाकल"
+    },
+    "symbol_id": 2347,
+    "serial_no": 1460,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

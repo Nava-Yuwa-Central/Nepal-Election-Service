@@ -1,0 +1,70 @@
+{
+  "slug": "amva-datt-tiwari",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amwa Datt Tiwari",
+      "ne": "अम्वा दत्त तिवारी"
+    }
+  ],
+  "attributes": {
+    "age": 36,
+    "dob_bs": "2042.09.18",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kanchanpur",
+      "ne": "कन्चनपुर"
+    },
+    "district_code": 75,
+    "state": {
+      "en": "Sudurpashchim Province",
+      "ne": "सुदूरपश्चिम प्रदेश"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "en": "Kanchanpur",
+      "ne": "कन्चनपुर"
+    },
+    "father_name": {
+      "en": "Kamala Pati Tiwari",
+      "ne": "कमला पती तिवारी"
+    },
+    "spouse_name": {
+      "en": "Bimala Devi Tiwari",
+      "ne": "विमला देवी तिवारी"
+    },
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kanchanpur, Bhimdatta Municipality, Saraswati",
+      "ne": "कन्चनपुर भीमदत्त नगरपालिका सरस्वती"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339216,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 91,
+    "symbol_name": {
+      "en": "Cycle",
+      "ne": "साइकल"
+    },
+    "symbol_id": 92,
+    "serial_no": 2369,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Loktantrik Samajbadi Party, Nepal",
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "loktaantrik-smaajvaadii-paarttii-nepaal",
+    "remarks": null
+  }
+}

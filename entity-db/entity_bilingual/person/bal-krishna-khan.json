@@ -1,0 +1,73 @@
+{
+  "slug": "bal-krishna-khan",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Bal Krishna Khan",
+      "ne": "बाल कृष्ण खाँण"
+    }
+  ],
+  "attributes": {
+    "age": 62,
+    "dob_bs": "2017.03.18",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "district_code": 46,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "father_name": {
+      "en": "Noindra Bahadur Khan",
+      "ne": "नोइन्द्र बहादुर खाँण"
+    },
+    "spouse_name": {
+      "en": "Dil Maya Khan",
+      "ne": "दिल माया खाँण"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Tribhuvan University",
+      "ne": "त्रिभुवन विश्वबिद्यालय"
+    },
+    "address": {
+      "en": "Rupandehi, Tilottama Municipality Ward No. 4",
+      "ne": "रुपन्देही तिलोत्तमा नगरपालिका ४ नं"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334767,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 34036,
+    "symbol_name": {
+      "en": "Tree",
+      "ne": "रुख"
+    },
+    "symbol_id": 1,
+    "serial_no": 1911,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress",
+      "ne": "नेपाली काँग्रेस"
+    },
+    "political_party_slug": "nepali-congress",
+    "remarks": null
+  }
+}

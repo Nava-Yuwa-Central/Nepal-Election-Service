@@ -1,0 +1,76 @@
+{
+  "slug": "amrit-bahadur-budha-kshetri",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amrit Bahadur Budha Kshetri",
+      "ne": "अमृत बहादुर बुढा क्षेत्री"
+    }
+  ],
+  "attributes": {
+    "age": 63,
+    "dob_bs": "2016.04.21",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Surkhet",
+      "ne": "सुर्खेत"
+    },
+    "district_code": 64,
+    "state": {
+      "en": "Karnali Province",
+      "ne": "कर्णाली प्रदेश"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "en": "Dailekh",
+      "ne": "दैलेख"
+    },
+    "father_name": {
+      "en": "Jhup Bahadur Budha Kshetri",
+      "ne": "झुप बहादुर बुढा क्षेत्री"
+    },
+    "spouse_name": {
+      "en": "Hima Devi B.C.",
+      "ne": "हिमा देवी बि.सी."
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Surkhet, Birendranagar Municipality, Ghusra",
+      "ne": "सुर्खेत बीरेन्द्रनगर नगरपालिका घुस्रा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334020,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 29558,
+    "symbol_name": {
+      "en": "Sun",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 2171,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": null
+  }
+}

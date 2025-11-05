@@ -1,0 +1,73 @@
+{
+  "slug": "bal-govind-chaudhary",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Bal Govind Chaudhary",
+      "ne": "बाल गोविन्द चौधरी"
+    }
+  ],
+  "attributes": {
+    "age": 35,
+    "dob_bs": "2044.06.25",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Nawalparasi (Bardaghat Susta West)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)"
+    },
+    "district_code": 77,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Nawalparasi (Bardaghat Susta West)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)"
+    },
+    "father_name": {
+      "en": "Rohit Tharu",
+      "ne": "रोहित  थारु"
+    },
+    "spouse_name": {
+      "en": "Sima Kumari Tharu",
+      "ne": "सिमा कुमारी थारु"
+    },
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Everest College Butwal",
+      "ne": "एभरस कलेज बुटवल"
+    },
+    "address": {
+      "en": "Sarawal Rural Municipality, Nawalparasi (Bardaghat Susta West)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम) सरावल गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336917,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 4612,
+    "symbol_name": {
+      "en": "Loud Speaker",
+      "ne": "लाउड स्पिकर"
+    },
+    "symbol_id": 2289,
+    "serial_no": 2392,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Janamat Party",
+      "ne": "जनमत पार्टी"
+    },
+    "political_party_slug": "jnmt-paarttii",
+    "remarks": null
+  }
+}

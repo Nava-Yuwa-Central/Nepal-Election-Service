@@ -1,0 +1,70 @@
+{
+  "slug": "abdul-juber-musalman",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abdul Juber Musalman",
+      "ne": "अब्दुल जुबेर मुसलमान"
+    }
+  ],
+  "attributes": {
+    "age": 69,
+    "dob_bs": "2009.10.02",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "district_code": 46,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "father_name": {
+      "en": "Samidulla Musalman",
+      "ne": "समिदुल्ला  मुसलमान"
+    },
+    "spouse_name": {
+      "en": "Tahera Khatun Musalman",
+      "ne": "ताहेरा खातुन मुसलमान"
+    },
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rupandehi Summarimai Gaupalika, Bhaisagahan",
+      "ne": "रुपन्देही सम्मरीमाई गाउँपालिका भैसागाहन"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335940,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 62,
+    "symbol_name": {
+      "en": "Pani ko Tumlet",
+      "ne": "पानीको तुमलेट"
+    },
+    "symbol_id": 2488,
+    "serial_no": 1942,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

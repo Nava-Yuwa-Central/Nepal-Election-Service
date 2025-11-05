@@ -1,0 +1,67 @@
+{
+  "slug": "anita-bhurtyal",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anita Bhurtyal",
+      "ne": "अनिता भुर्त्याल"
+    }
+  ],
+  "attributes": {
+    "age": 36,
+    "dob_bs": "2043.02.11",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Kaski",
+      "ne": "कास्की"
+    },
+    "district_code": 39,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Kaski",
+      "ne": "कास्की"
+    },
+    "father_name": {
+      "en": "Raj Bikram Bhurtyal",
+      "ne": "राज विक्रम भुर्त्याल"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kaski, Pokhara Metropolitan City, Prasyang",
+      "ne": "कास्की पोखरा महानगरपालिका प्रस्याङ्ग"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334638,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 238,
+    "symbol_name": {
+      "en": "Gas Cylinder",
+      "ne": "ग्यास सिलिन्डर"
+    },
+    "symbol_id": 1011,
+    "serial_no": 1734,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

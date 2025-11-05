@@ -1,0 +1,70 @@
+{
+  "slug": "ashok-khadka",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Khadka",
+      "ne": "अशोक खड्का"
+    }
+  ],
+  "attributes": {
+    "age": 44,
+    "dob_bs": "2035.06.12",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dang",
+      "ne": "दाङ"
+    },
+    "district_code": 56,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Pyuthan",
+      "ne": "प्यूठान"
+    },
+    "father_name": {
+      "en": "Ram Bahadur Khadka",
+      "ne": "राम बहादुर खड्का"
+    },
+    "spouse_name": {
+      "en": "Prakriti Banjade",
+      "ne": "प्रकृति  बन्जाडे"
+    },
+    "qualification": {
+      "en": "S.L.C.",
+      "ne": "एस.एल.सी."
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Lamahi Municipality, Madhyanagar, Dang",
+      "ne": "दाङ लमही नगरपालिका मध्यनगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336268,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 199,
+    "symbol_name": {
+      "en": "Karuwa",
+      "ne": "करुवा"
+    },
+    "symbol_id": 86,
+    "serial_no": 2083,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Congress (B.P.)",
+      "ne": "नेपाली कांग्रेस (बी.पी.)"
+    },
+    "political_party_slug": "nepaalii-kaangres-biipii",
+    "remarks": null
+  }
+}

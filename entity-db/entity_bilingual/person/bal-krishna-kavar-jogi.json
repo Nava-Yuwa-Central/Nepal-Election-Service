@@ -1,0 +1,79 @@
+{
+  "slug": "bal-krishna-kavar-jogi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Bal Krishna Kavar Jogi",
+      "ne": "बाल कृष्ण कवर जोगी"
+    }
+  ],
+  "attributes": {
+    "age": 44,
+    "dob_bs": "2035.05.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Nawalparasi (Bardaghat Susta Purba)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)"
+    },
+    "district_code": 45,
+    "state": {
+      "en": "Gandaki Province",
+      "ne": "गण्डकी प्रदेश"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "en": "Nawalparasi (Bardaghat Susta Purba)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)"
+    },
+    "father_name": {
+      "en": "Nagendra Nath Kavar",
+      "ne": "नगेन्द्र नाथ कवर"
+    },
+    "spouse_name": {
+      "en": "Indra Hahir Yadav",
+      "ne": "इन्द्रा हहिर यादव"
+    },
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "एसएलसी मुनि"
+    },
+    "experience": {
+      "en": "Employment",
+      "ne": "नोकरी"
+    },
+    "institute": {
+      "en": "Janata Ma. Vi. Arunkhola",
+      "ne": "जनता मा. वि. अरुणखोला"
+    },
+    "address": {
+      "en": "Nawalparasi (Bardaghat Susta Purba) Madhyabindu Municipality",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) मध्यविन्दु नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333887,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 46,
+    "symbol_name": {
+      "en": "Sunflower",
+      "ne": "सूर्यमुखी फूल"
+    },
+    "symbol_id": 2482,
+    "serial_no": 1871,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

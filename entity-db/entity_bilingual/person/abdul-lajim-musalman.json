@@ -1,0 +1,70 @@
+{
+  "slug": "abdul-lajim-musalman",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abdul Lajim Musalman",
+      "ne": "अब्दुल लजीम मुसलमान"
+    }
+  ],
+  "attributes": {
+    "age": 55,
+    "dob_bs": "2024.02.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "district_code": 46,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Rupandehi",
+      "ne": "रुपन्देही"
+    },
+    "father_name": {
+      "en": "Abdul Wahab Musalman",
+      "ne": "अब्दुल वहाब मुसलमान"
+    },
+    "spouse_name": {
+      "en": "Hasrunnisa Musalman",
+      "ne": "हसरुन्नीसा  मुसलमान"
+    },
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "एसएलसी मुनि"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rupandehi, Lumbini Sanskritik Municipality, Mohasad",
+      "ne": "रुपन्देही लुम्बिनी सांस्कृतिक नगरपालिका मोहसड"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333829,
+    "sc_constituency_id": "5",
+    "center_constituency_id": null,
+    "votes_received": 99,
+    "symbol_name": {
+      "en": "Chapakal",
+      "ne": "चापाकल"
+    },
+    "symbol_id": 2347,
+    "serial_no": 1956,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

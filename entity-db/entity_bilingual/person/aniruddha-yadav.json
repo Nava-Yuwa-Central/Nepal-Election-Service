@@ -1,0 +1,73 @@
+{
+  "slug": "aniruddha-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aniruddha Yadav",
+      "ne": "अनिरुद्ध यादव"
+    }
+  ],
+  "attributes": {
+    "age": 59,
+    "dob_bs": "2020.04.32",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "father_name": {
+      "en": "Basudev Yadav",
+      "ne": "बासुदेव यादव"
+    },
+    "spouse_name": {
+      "en": "Mithlesh Devi",
+      "ne": "मिथलेश देवी"
+    },
+    "qualification": {
+      "en": "SLC",
+      "ne": "SLC"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Nauwahi",
+      "ne": "नौवाही"
+    },
+    "address": {
+      "en": "Dhanusha Janakpurdham Sub-Metropolitan City",
+      "ne": "धनुषा जनकपुरधाम उपमहानगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334522,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 837,
+    "symbol_name": {
+      "en": "Plough",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 736,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": null
+  }
+}

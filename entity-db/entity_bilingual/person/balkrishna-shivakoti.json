@@ -1,0 +1,76 @@
+{
+  "slug": "balkrishna-shivakoti",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Balkrishna Shivakoti",
+      "ne": "बालकृष्ण शिवाकोटी"
+    }
+  ],
+  "attributes": {
+    "age": 53,
+    "dob_bs": "2026.04.29",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dolakha",
+      "ne": "दोलखा"
+    },
+    "district_code": 17,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Dolakha",
+      "ne": "दोलखा"
+    },
+    "father_name": {
+      "en": "Vishnu Raj Shivakoti",
+      "ne": "विष्णु राज शिवाकोटी"
+    },
+    "spouse_name": {
+      "en": "Deepa Shivakoti",
+      "ne": "दीपा शिवाकोटी"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Social sector / Business sector and CPN-UML provincial committee member",
+      "ne": "सामाजिक क्षेत्र/ व्यवसायिक क्षेत्र र नेकपा (एमाले) प्रदेश कमिटि सदस्य"
+    },
+    "institute": {
+      "en": "Tribhuvan University",
+      "ne": "त्रिभुवन विश्वविद्यालय"
+    },
+    "address": {
+      "en": "Dolakha, Kalinchok Rural Municipality",
+      "ne": "दोलखा कालिन्चोक गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333409,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 36505,
+    "symbol_name": {
+      "en": "Sun",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 596,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": null
+  }
+}

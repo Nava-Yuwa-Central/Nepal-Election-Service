@@ -1,0 +1,73 @@
+{
+  "slug": "achamma-lama",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Achamma Lama",
+      "ne": "अचम्म लामा"
+    }
+  ],
+  "attributes": {
+    "age": 28,
+    "dob_bs": "2051.01.26",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kavrepalanchok",
+      "ne": "काभ्रेपलाञ्चोक"
+    },
+    "district_code": 29,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Kavrepalanchok",
+      "ne": "काभ्रेपलाञ्चोक"
+    },
+    "father_name": {
+      "en": "Maan Bahadur Tamang",
+      "ne": "मान बहादुर तामाङ"
+    },
+    "spouse_name": {
+      "en": "Manisha Tamang",
+      "ne": "मनिशा   तामाङ"
+    },
+    "qualification": {
+      "en": "SLC",
+      "ne": "SLC"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Shree Dedithumka Ma. Vi.",
+      "ne": "श्री डेडीथुम्का मा.वि."
+    },
+    "address": {
+      "en": "Mandandeupur Municipality, Kavrepalanchok",
+      "ne": "काभ्रेपलाञ्चोक मण्डनदेउपुर नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333681,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 92,
+    "symbol_name": {
+      "en": "Rooster",
+      "ne": "कुखुराको भाले"
+    },
+    "symbol_id": 35,
+    "serial_no": 1350,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Mongol National Organization",
+      "ne": "मंगोल नेशनल अर्गनाइजेसन"
+    },
+    "political_party_slug": "mngol-neshnl-argnaaijesn",
+    "remarks": null
+  }
+}

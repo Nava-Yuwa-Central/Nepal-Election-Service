@@ -1,0 +1,79 @@
+{
+  "slug": "ashok-kumar-rai",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Kumar Rai",
+      "ne": "अशोक कुमार राई"
+    }
+  ],
+  "attributes": {
+    "age": 61,
+    "dob_bs": "2018.05.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "district_code": 10,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Khotang",
+      "ne": "खोटाङ्ग"
+    },
+    "father_name": {
+      "en": "Mohan Bahadur Rai",
+      "ne": "मोहन बहादुर राई"
+    },
+    "spouse_name": {
+      "en": "Sapana Limbu Rai",
+      "ne": "सपना  लिम्वु राई"
+    },
+    "qualification": {
+      "en": "Postgraduate",
+      "ne": "स्नाकोत्तर"
+    },
+    "experience": {
+      "en": "Worked in the teaching profession and engaged in social service",
+      "ne": "शिक्षण पेसामा आबद्ध रही सेवा गरेको, समाज सेवामा सेवा गर्दै गरेको"
+    },
+    "institute": {
+      "en": "Tribhuvan University",
+      "ne": "त्रिभुवन विश्वविद्यालय"
+    },
+    "address": {
+      "en": "Sunsari Dharan Sub-Metropolitan City",
+      "ne": "सुनसरी धरान उपमहानगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336592,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 7884,
+    "symbol_name": {
+      "en": "Plough",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 295,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-prajatantra-party",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

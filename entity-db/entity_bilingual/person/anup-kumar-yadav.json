@@ -1,0 +1,70 @@
+{
+  "slug": "anup-kumar-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anup Kumar Yadav",
+      "ne": "अनूप कुमार यादव"
+    }
+  ],
+  "attributes": {
+    "age": 38,
+    "dob_bs": "2040.07.16",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rupandehi",
+      "ne": "रूपन्देही"
+    },
+    "district_code": 46,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Rupandehi",
+      "ne": "रूपन्देही"
+    },
+    "father_name": {
+      "en": "Ramanand Yadav",
+      "ne": "रामानन्द  यादव"
+    },
+    "spouse_name": {
+      "en": "Sushila Yadav",
+      "ne": "सुशीला  यादव"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसियनसी सर्टिफिकेट"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Marchwari Rural Municipality, Semra, Rupandehi",
+      "ne": "रुपन्देही मर्चवारी गाउँपालिका सेमरा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334158,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 70,
+    "symbol_name": {
+      "en": "Dozer",
+      "ne": "डोजर"
+    },
+    "symbol_id": 1009,
+    "serial_no": 1940,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

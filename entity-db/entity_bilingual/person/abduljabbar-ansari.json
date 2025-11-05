@@ -1,0 +1,70 @@
+{
+  "slug": "abduljabbar-ansari",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abduljabbar Ansari",
+      "ne": "अब्दुलजब्बार अंसारी"
+    }
+  ],
+  "attributes": {
+    "age": 42,
+    "dob_bs": "2036.12.05",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "district_code": 10,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "father_name": {
+      "en": "Ahmad Ansari",
+      "ne": "अहमद अंसारी"
+    },
+    "spouse_name": {
+      "en": "Afsana Khatun",
+      "ne": "अफसाना खातुन"
+    },
+    "qualification": {
+      "en": "Under SLC",
+      "ne": "एसएलसी मुनि"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Sunsari Harinagar Gaunpalika, Ramnagar",
+      "ne": "सुनसरी हरिनगर गाउँपालिका रामनगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336236,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 9,
+    "symbol_name": {
+      "en": "Arna",
+      "ne": "अर्ना"
+    },
+    "symbol_id": 2344,
+    "serial_no": 383,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

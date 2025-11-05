@@ -1,0 +1,70 @@
+{
+  "slug": "ain-bahadur-mahar",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ain Bahadur Mahar",
+      "ne": "ऐन बहादुर महर"
+    }
+  ],
+  "attributes": {
+    "age": 38,
+    "dob_bs": "2040.12.02",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bajhang",
+      "ne": "बझाङ्ग"
+    },
+    "district_code": 69,
+    "state": {
+      "en": "Sudurpashchim Province",
+      "ne": "सुदूरपश्चिम प्रदेश"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "en": "Bajhang",
+      "ne": "बझाङ्ग"
+    },
+    "father_name": {
+      "en": "Ram Dhwaj",
+      "ne": "राम ध्‍वज"
+    },
+    "spouse_name": {
+      "en": "Sanuja Mahar",
+      "ne": "सनुजा महर"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Bajhang, Jayaprithvi Municipality, Chhayala",
+      "ne": "बझाङ्ग जयपृथ्वी नगरपालिका छयाला"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334997,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 27412,
+    "symbol_name": {
+      "en": "Surya",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 2250,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepal-communist-party-uml",
+    "remarks": null
+  }
+}

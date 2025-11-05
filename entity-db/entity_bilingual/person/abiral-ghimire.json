@@ -1,0 +1,79 @@
+{
+  "slug": "abiral-ghimire",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Abiral Ghimire",
+      "ne": "अबिरल घिमिरे"
+    }
+  ],
+  "attributes": {
+    "age": 26,
+    "dob_bs": "2053.03.01",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Pradesh",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Girendra Prasad Ghimire",
+      "ne": "गिरेन्द्र प्रसाद घिमिरे"
+    },
+    "spouse_name": {
+      "en": "",
+      "ne": ""
+    },
+    "qualification": {
+      "en": "Sadharan lekh padh",
+      "ne": "सधारण लेख पढ"
+    },
+    "experience": {
+      "en": "Samaj Sewa",
+      "ne": "समाज सेवा"
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Rautahat Chandrapur Nagarpalika Chetanagar",
+      "ne": "रौतहट चन्द्रपुर नगरपालिका चेतनगर"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334234,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 62,
+    "symbol_name": {
+      "en": "Ti Table",
+      "ne": "टि टेबुल"
+    },
+    "symbol_id": 2124,
+    "serial_no": 1471,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Swatantra",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

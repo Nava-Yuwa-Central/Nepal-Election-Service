@@ -1,0 +1,67 @@
+{
+  "slug": "babu-ram-tamang",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Babu Ram Tamang",
+      "ne": "बाबु राम तामाङग"
+    }
+  ],
+  "attributes": {
+    "age": 38,
+    "dob_bs": "2041.02.23",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Ramechhap",
+      "ne": "रामेछाप"
+    },
+    "district_code": 18,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Ramechhap",
+      "ne": "रामेछाप"
+    },
+    "father_name": {
+      "en": "Lal Bahadur Tamang",
+      "ne": "लाल बहादुर तामाङग"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Ramechhap, Likhu Tamakoshi Rural Municipality, Suwullo",
+      "ne": "रामेछाप लिखु तामाकोशी गाउँपालिका सुउल्लो"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339088,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 235,
+    "symbol_name": {
+      "en": "Ox cart wheel (Paangro)",
+      "ne": "गोरु गाडाको चक्का (पाङ्‌ग्रो)"
+    },
+    "symbol_id": 17,
+    "serial_no": 624,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepali Janata Dal",
+      "ne": "नेपाली जनता दल"
+    },
+    "political_party_slug": "nepali-janata-dal",
+    "remarks": null
+  }
+}

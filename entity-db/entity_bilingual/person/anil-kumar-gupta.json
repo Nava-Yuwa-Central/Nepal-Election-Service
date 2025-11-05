@@ -1,0 +1,79 @@
+{
+  "slug": "anil-kumar-gupta",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Kumar Gupta",
+      "ne": "अनिल कुमार गुप्‍ता"
+    }
+  ],
+  "attributes": {
+    "age": 39,
+    "dob_bs": "2040.04.20",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "district_code": 33,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Bara",
+      "ne": "बारा"
+    },
+    "father_name": {
+      "en": "Shankar Prasad Sah Kanu",
+      "ne": "शंकरप्रसाद साह कानु"
+    },
+    "spouse_name": {
+      "en": "Kiran Kumari",
+      "ne": "किरण  कुमारी"
+    },
+    "qualification": {
+      "en": "B.Ed",
+      "ne": "बि एड"
+    },
+    "experience": {
+      "en": "Social service and journalism",
+      "ne": "सामाज सेवा, पत्रकारिता समेत"
+    },
+    "institute": {
+      "en": "Thakuram Bahu Mukhi Campus, Birgunj",
+      "ne": "ठाकुराम बहु मुखि क्याम्पस बीरगंज"
+    },
+    "address": {
+      "en": "Bara Adarsha Kotwal Rural Municipality, Paterwa",
+      "ne": "बारा आदर्श कोटवाल गाउँपालिका पटेर्वा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334784,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 1133,
+    "symbol_name": {
+      "en": "Chapakal",
+      "ne": "चापाकल"
+    },
+    "symbol_id": 2347,
+    "serial_no": 1479,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

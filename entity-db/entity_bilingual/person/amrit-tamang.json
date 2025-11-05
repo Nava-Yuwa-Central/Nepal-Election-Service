@@ -1,0 +1,73 @@
+{
+  "slug": "amrit-tamang",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Amrit Tamang",
+      "ne": "अमृत तामाङ्ग"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2038.01.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Chitwan",
+      "ne": "चितवन"
+    },
+    "district_code": 35,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Sindhupalchok",
+      "ne": "सिन्धुपाल्चोक"
+    },
+    "father_name": {
+      "en": "Purna Bahadur Tamang",
+      "ne": "पुर्ण बहादुर तामाङ्ग"
+    },
+    "spouse_name": {
+      "en": "Anju Tamang",
+      "ne": "अन्जु  तामाङ्ग"
+    },
+    "qualification": {
+      "en": "Basic",
+      "ne": "साधारण"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Naya Kiran Ma Vi, Bhojad",
+      "ne": "नयाँ किरण मा वि भोजाड"
+    },
+    "address": {
+      "en": "Bharatpur Metropolitan City, Bhojad, Chitwan",
+      "ne": "चितवन भरतपुर महानगरपालिका भोजाड"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337735,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 149,
+    "symbol_name": {
+      "en": "Lauro",
+      "ne": "लौरो"
+    },
+    "symbol_id": 2319,
+    "serial_no": 1628,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Hamro Nepali Party",
+      "ne": "हाम्रो नेपाली पार्टी"
+    },
+    "political_party_slug": "haamro-nepaalii-paarttii",
+    "remarks": null
+  }
+}

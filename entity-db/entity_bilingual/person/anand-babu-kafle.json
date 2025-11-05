@@ -1,0 +1,79 @@
+{
+  "slug": "anand-babu-kafle",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anand Babu Kafle",
+      "ne": "आनन्द बाबु काफ्ले"
+    }
+  ],
+  "attributes": {
+    "age": 42,
+    "dob_bs": "2036.08.08",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "district_code": 65,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Banke",
+      "ne": "बाँके"
+    },
+    "father_name": {
+      "en": "Wal Ram Upadhyay",
+      "ne": "वल राम उपाध्याय"
+    },
+    "spouse_name": {
+      "en": "Juna Sharma Kafle",
+      "ne": "जुना शर्मा काफ्ले"
+    },
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "",
+      "ne": ""
+    },
+    "address": {
+      "en": "Kohalpur Municipality, Bazaar area, Banke",
+      "ne": "बाँके कोहलपुर नगरपालिका वजार क्षेत्र"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338413,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 10071,
+    "symbol_name": {
+      "en": "Bell in circle",
+      "ne": "गोलाकार भित्र घण्टी"
+    },
+    "symbol_id": 2445,
+    "serial_no": 2182,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Swatantra Party",
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-swatantra-party",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "aaram-kumar-limbu",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aaram Kumar Limbu",
+      "ne": "आराम कुमार लिम्बु"
+    }
+  ],
+  "attributes": {
+    "age": 35,
+    "dob_bs": "2043.11.23",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhankuta",
+      "ne": "धनकुटा"
+    },
+    "district_code": 8,
+    "state": {
+      "en": "Province No. 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Dhankuta",
+      "ne": "धनकुटा"
+    },
+    "father_name": {
+      "en": "Shukar Dhwaj Limbu",
+      "ne": "शुकर ध्वज लिम्बु"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Education N/A",
+      "ne": "शिक्षा उपलब्ध छैन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dhankuta Chauvise Rural Municipality, Deurali",
+      "ne": "धनकुटा चौविसे गाउँपालिका देउराली"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338606,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 625,
+    "symbol_name": {
+      "en": "Khukuri with Daap",
+      "ne": "दाप सहितको खुकुरी"
+    },
+    "symbol_id": 56,
+    "serial_no": 184,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Sanghiya Loktantrik Rashtriya Manch",
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च"
+    },
+    "political_party_slug": "sanghiya-loktantrik-rashtriya-manch",
+    "remarks": null
+  }
+}

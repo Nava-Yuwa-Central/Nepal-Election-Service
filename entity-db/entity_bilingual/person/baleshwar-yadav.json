@@ -1,0 +1,67 @@
+{
+  "slug": "baleshwar-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Baleshwar Yadav",
+      "ne": "बालेश्‍वर यादव"
+    }
+  ],
+  "attributes": {
+    "age": 32,
+    "dob_bs": "2047.06.12",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "district_code": 10,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "father_name": {
+      "en": "Bindeshwar Yadav",
+      "ne": "बिन्देश्वर यादव"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Bhokraha Narsingh Rural Municipality, Sunsari",
+      "ne": "सुनसरी भोक्राहा नरसिंह गाउँपालिका यादव"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333460,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 11,
+    "symbol_name": {
+      "en": "Butterfly",
+      "ne": "पुतली"
+    },
+    "symbol_id": 2316,
+    "serial_no": 382,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

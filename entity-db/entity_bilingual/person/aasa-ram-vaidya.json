@@ -1,0 +1,70 @@
+{
+  "slug": "aasa-ram-vaidya",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aasa Ram Vaidya",
+      "ne": "आसा राम वैद्य"
+    }
+  ],
+  "attributes": {
+    "age": 55,
+    "dob_bs": "2023.07.09",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dang",
+      "ne": "दाङ"
+    },
+    "district_code": 56,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "father_name": {
+      "en": "Tulsi Bhakta Vaidya",
+      "ne": "तुल्सी भक्त वैद्य"
+    },
+    "spouse_name": {
+      "en": "Ram Keshari Vaidya",
+      "ne": "राम केशरी वैद्य"
+    },
+    "qualification": {
+      "en": "Proficiency Certificate",
+      "ne": "प्रोफिसिएन्सी सर्टिफिकेट"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Bhaktapur, Bhaktapur Municipality, Tekhacho",
+      "ne": "भक्तपुर भक्तपुर नगरपालिका तेखाचो"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333271,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 24,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 2100,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Workers and Peasants Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-majdoor-kisan-party",
+    "remarks": null
+  }
+}

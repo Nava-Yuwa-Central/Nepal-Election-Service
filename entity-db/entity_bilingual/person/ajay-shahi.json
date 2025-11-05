@@ -1,0 +1,70 @@
+{
+  "slug": "ajay-shahi",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Shahi",
+      "ne": "अजय शाही"
+    }
+  ],
+  "attributes": {
+    "age": 46,
+    "dob_bs": "2032.12.22",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Nawalparasi (Bardaghat Susta West)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)"
+    },
+    "district_code": 77,
+    "state": {
+      "en": "Lumbini Province",
+      "ne": "लुम्बिनी प्रदेश"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "en": "Nawalparasi (Bardaghat Susta West)",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)"
+    },
+    "father_name": {
+      "en": "Jaya Bahadur Shahi",
+      "ne": "जय बहादुर शाही"
+    },
+    "spouse_name": {
+      "en": "Sama Pandey Shahi",
+      "ne": "समा पाण्‍डे शाही"
+    },
+    "qualification": {
+      "en": "Ph. D",
+      "ne": "Ph. D"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Nawalparasi (Bardaghat Susta West), Pratappur Rural Municipality, Belatari",
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम) प्रतापपुर गाउँपालिका वेलाटारी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336815,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 1106,
+    "symbol_name": {
+      "en": "Fish",
+      "ne": "माछा"
+    },
+    "symbol_id": 54,
+    "serial_no": 2376,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

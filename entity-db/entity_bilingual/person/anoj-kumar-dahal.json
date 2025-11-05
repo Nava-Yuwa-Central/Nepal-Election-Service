@@ -1,0 +1,67 @@
+{
+  "slug": "anoj-kumar-dahal",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anoj Kumar Dahal",
+      "ne": "अनोज कुमार दाहाल"
+    }
+  ],
+  "attributes": {
+    "age": 29,
+    "dob_bs": "2050.06.21",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sindhuli",
+      "ne": "सिन्धुली"
+    },
+    "district_code": 19,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Sindhuli",
+      "ne": "सिन्धुली"
+    },
+    "father_name": {
+      "en": "Krishna Kumar Dahal",
+      "ne": "कृष्ण कुमार दाहाल"
+    },
+    "spouse_name": null,
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Sindhuli Sunkoshi Gaunpalika Dumja Mane",
+      "ne": "सिन्धुली सुनकोशी गाउँपालिका दुम्जा माने"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338033,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 1553,
+    "symbol_name": {
+      "en": "Golakar Bhitra Ghanti",
+      "ne": "गोलाकार भित्र घण्टी"
+    },
+    "symbol_id": 2445,
+    "serial_no": 652,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Swatantra Party",
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी"
+    },
+    "political_party_slug": "rastriya-swatantra-party",
+    "remarks": null
+  }
+}

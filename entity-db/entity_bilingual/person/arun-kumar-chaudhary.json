@@ -1,0 +1,76 @@
+{
+  "slug": "arun-kumar-chaudhary",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arun Kumar Chaudhary",
+      "ne": "अरुन कुमार चौधरी"
+    }
+  ],
+  "attributes": {
+    "age": 37,
+    "dob_bs": "2042.01.01",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kailali",
+      "ne": "कैलाली"
+    },
+    "district_code": 71,
+    "state": {
+      "en": "Sudurpashchim Province",
+      "ne": "सुदूरपश्चिम प्रदेश"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "en": "Kailali",
+      "ne": "कैलाली"
+    },
+    "father_name": {
+      "en": "Karinga Chaudhary",
+      "ne": "करिंगा  चौधरी"
+    },
+    "spouse_name": {
+      "en": "Saraswati Devi Chaudhary",
+      "ne": "सरस्‍वती देवी चौधरी"
+    },
+    "qualification": {
+      "en": "SLC",
+      "ne": "एसएलसी"
+    },
+    "experience": null,
+    "institute": {
+      "en": "SLC Board Nepal",
+      "ne": "SLC बोर्ड नेपाल"
+    },
+    "address": {
+      "en": "Kailali, Lamki Chuha Municipality, Gidhiniya",
+      "ne": "कैलाली लम्की चुहा नगरपालिका गिधिनिया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335285,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 21871,
+    "symbol_name": {
+      "en": "Pidhan Bhayeko Sada Dhakiya",
+      "ne": "पिधँ भएको सादा ढकिया"
+    },
+    "symbol_id": 2306,
+    "serial_no": 2273,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nagrik Unmukti Party",
+      "ne": "नागरिक उन्मुक्ति पार्टी"
+    },
+    "political_party_slug": "nagrik-unmukti-party",
+    "remarks": {
+      "en": "Elected",
+      "ne": "निर्वाचित"
+    }
+  }
+}

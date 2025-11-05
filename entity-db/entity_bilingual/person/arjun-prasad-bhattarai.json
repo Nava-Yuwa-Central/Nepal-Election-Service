@@ -1,0 +1,70 @@
+{
+  "slug": "arjun-prasad-bhattarai",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Prasad Bhattarai",
+      "ne": "अर्जुन प्रसाद भट्टराई"
+    }
+  ],
+  "attributes": {
+    "age": 41,
+    "dob_bs": "2037.09.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "district_code": 10,
+    "state": {
+      "en": "Province 1",
+      "ne": "प्रदेश १"
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "en": "Terhathum",
+      "ne": "तेर्हथुम"
+    },
+    "father_name": {
+      "en": "Kamala Pati Bhattarai",
+      "ne": "कमला पती भट्टराई"
+    },
+    "spouse_name": {
+      "en": "Goma Bhattarai",
+      "ne": "गोमा  भट्टराई"
+    },
+    "qualification": {
+      "en": "10+2",
+      "ne": "10+2"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Itahari Sub-Metropolitan City, Sunsari",
+      "ne": "सुनसरी ईटहरी उपमहानगरपालिका ईटहरी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338404,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 21,
+    "symbol_name": {
+      "en": "Madal",
+      "ne": "मादल"
+    },
+    "symbol_id": 12,
+    "serial_no": 378,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Majdoor Kisan Party",
+      "ne": "नेपाल मजदुर किसान पार्टी"
+    },
+    "political_party_slug": "nepal-majdoor-kisan-party",
+    "remarks": null
+  }
+}

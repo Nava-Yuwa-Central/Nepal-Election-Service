@@ -1,0 +1,76 @@
+{
+  "slug": "arjun-prasad-nepal",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Prasad Nepal",
+      "ne": "अर्जुन प्रसाद नेपाल"
+    }
+  ],
+  "attributes": {
+    "age": 59,
+    "dob_bs": "2019.11.14",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "district_code": 27,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Bhaktapur",
+      "ne": "भक्तपुर"
+    },
+    "father_name": {
+      "en": "Nand Lal Nepal",
+      "ne": "नन्द लाल नेपाल"
+    },
+    "spouse_name": {
+      "en": "Bhakti Nepal",
+      "ne": "भक्ति नेपाल"
+    },
+    "qualification": {
+      "en": "SLC Pass",
+      "ne": "SLC PASS"
+    },
+    "experience": {
+      "en": "Knowledge of agriculture and office administration",
+      "ne": "कृषि सम्बन्धि ज्ञान, कार्यालय सम्बन्धी ज्ञान"
+    },
+    "institute": {
+      "en": "Saraswati Secondary School, Thakalmath, Bhaktapur",
+      "ne": "सरस्वती मा.वि. थाकलमाठ भक्तपुर"
+    },
+    "address": {
+      "en": "Tharitol, Changunarayan Municipality, Bhaktapur",
+      "ne": "भक्तपुर चाँगुनारायण नगरपालिका थरिटोल"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333177,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 240,
+    "symbol_name": {
+      "en": "Conch within a circle",
+      "ne": "गोलाकार भित्र शंख"
+    },
+    "symbol_id": 2329,
+    "serial_no": 1228,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepalkaa Laagi Nepalii Party",
+      "ne": "नेपालका लागि नेपाली पार्टी"
+    },
+    "political_party_slug": "nepaalkaa-laagi-nepaalii-paarttii",
+    "remarks": null
+  }
+}

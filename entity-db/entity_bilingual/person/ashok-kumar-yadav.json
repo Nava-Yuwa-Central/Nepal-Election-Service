@@ -1,0 +1,73 @@
+{
+  "slug": "ashok-kumar-yadav",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ashok Kumar Yadav",
+      "ne": "अशोक कुमार यादव"
+    }
+  ],
+  "attributes": {
+    "age": 48,
+    "dob_bs": "2030.11.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "father_name": {
+      "en": "Gauri Narayan Yadav",
+      "ne": "गौरी नरायण यादव"
+    },
+    "spouse_name": {
+      "en": "Sima Kumari Yadav",
+      "ne": "सिमा कुमारि यादव"
+    },
+    "qualification": {
+      "en": "M.Sc. Statistics",
+      "ne": "M.Sc. Statistics"
+    },
+    "experience": null,
+    "institute": {
+      "en": "University Campus, TU, Kirtipur",
+      "ne": "University Campus, TU, Kirtipur"
+    },
+    "address": {
+      "en": "Dhanusha Mithila Bihari Nagarpalika Kachuri",
+      "ne": "धनुषा मिथिला बिहारी नगरपालिका कचुरी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333897,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 91,
+    "symbol_name": {
+      "en": "Chapakal",
+      "ne": "चापाकल"
+    },
+    "symbol_id": 2347,
+    "serial_no": 666,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

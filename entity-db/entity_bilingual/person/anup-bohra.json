@@ -1,0 +1,79 @@
+{
+  "slug": "anup-bohra",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anup Bohra",
+      "ne": "अनुप बोहरा"
+    }
+  ],
+  "attributes": {
+    "age": 30,
+    "dob_bs": "2048.10.10",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "father_name": {
+      "en": "Sundar Bohra",
+      "ne": "सुन्दर  बोहरा"
+    },
+    "spouse_name": {
+      "en": "",
+      "ne": ""
+    },
+    "qualification": {
+      "en": "Bachelor in International Business (IB)",
+      "ne": "स्‍नातक अन्तराष्ट्रिय विजनेसमा (IB)"
+    },
+    "experience": {
+      "en": "1. Concerned about the country's political situation since 2007 and seeking change.\n2. Submitted candidacy believing capable youth should lead the country.\n3. Worked in the IT sector for 5 years.\n4. Youth entrepreneur; worked in e-commerce, industry, real estate, and the share market.",
+      "ne": "1. 2007 साल देखि देशको राजनीतिक अवस्थाबाट चिन्तित भएर परिवर्तनको लागि\n2. अब सक्षम युवाले देशको नेतृत्व गर्नुपर्छ भनैर उम्मेदवारी दिएको छु\n3. IT sector मा ५ वर्ष काम गरेको \n4. युवा उद्यमी, Ecommerce, Industry, real estate, share Market मा काम गरेको"
+    },
+    "institute": {
+      "en": "London Metropolitan University (Islington College)",
+      "ne": "लन्डन मेट्रो पोलिटेन युनिभरसिटी (Islingtan College)"
+    },
+    "address": {
+      "en": "Kathmandu, Kageshwari Manohara Municipality, Kadaghari",
+      "ne": "काठमाडौं कागेश्वरी मनोहरा नगरपालिका काडाघारी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333240,
+    "sc_constituency_id": "2",
+    "center_constituency_id": null,
+    "votes_received": 242,
+    "symbol_name": {
+      "en": "Cross Khukuri",
+      "ne": "क्रस खुकुरी"
+    },
+    "symbol_id": 2462,
+    "serial_no": 1000,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

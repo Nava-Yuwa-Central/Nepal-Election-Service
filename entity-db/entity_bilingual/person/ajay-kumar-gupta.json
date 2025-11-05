@@ -1,0 +1,73 @@
+{
+  "slug": "ajay-kumar-gupta",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Ajay Kumar Gupta",
+      "ne": "अजय कुमार गुप्‍ता"
+    }
+  ],
+  "attributes": {
+    "age": 48,
+    "dob_bs": "2031.04.06",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "district_code": 32,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Babulal Prasad Gupta",
+      "ne": "बाबुलाल प्रसाद गुप्‍ता"
+    },
+    "spouse_name": {
+      "en": "Vimal Gupta",
+      "ne": "विमल  गुप्‍ता"
+    },
+    "qualification": {
+      "en": "SLC Pass",
+      "ne": "SLC पास"
+    },
+    "experience": null,
+    "institute": {
+      "en": "Judha Ma. Bi.",
+      "ne": "Judha ma. bi."
+    },
+    "address": {
+      "en": "Gaur Municipality, Dostiya, Rautahat",
+      "ne": "रौतहट गौर नगरपालिका दोस्तीया"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337542,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 26922,
+    "symbol_name": {
+      "en": "Sun",
+      "ne": "सूर्य"
+    },
+    "symbol_id": 2,
+    "serial_no": 1409,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Nepal Communist Party (UML)",
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)"
+    },
+    "political_party_slug": "nepaal-kmyunisstt-paarttii-emaale",
+    "remarks": null
+  }
+}

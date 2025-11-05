@@ -1,0 +1,70 @@
+{
+  "slug": "angad-kumar-budha",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Angad Kumar Budha",
+      "ne": "अंगद कुमार बुढा"
+    }
+  ],
+  "attributes": {
+    "age": 50,
+    "dob_bs": "2029.04.04",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dolpa",
+      "ne": "डोल्पा"
+    },
+    "district_code": 57,
+    "state": {
+      "en": "Karnali Province",
+      "ne": "कर्णाली प्रदेश"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "en": "Dolpa",
+      "ne": "डोल्पा"
+    },
+    "father_name": {
+      "en": "Takla Budha",
+      "ne": "ताक्ला  बुढा"
+    },
+    "spouse_name": {
+      "en": "Jun Kumari Budha",
+      "ne": "जुन कुमारी बुढा"
+    },
+    "qualification": {
+      "en": "S.L.C. (Isc. study)",
+      "ne": "S.L.C. (Isc. अध्ययन"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Dolpa Kaike Gaunpalika Shahartara",
+      "ne": "डोल्पा काईके गाउँपालिका शहरतारा"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339147,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 661,
+    "symbol_name": {
+      "en": "halo",
+      "ne": "हलो"
+    },
+    "symbol_id": 2279,
+    "serial_no": 2120,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Rastriya Prajatantra Party",
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी"
+    },
+    "political_party_slug": "raassttriy-prjaatntr-paarttii",
+    "remarks": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "aravind-kumar-thakur",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aravind Kumar Thakur",
+      "ne": "अरविन्द कुमार ठाकुर"
+    }
+  ],
+  "attributes": {
+    "age": 44,
+    "dob_bs": "2034.10.20",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "district_code": 22,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "father_name": {
+      "en": "Surendra Narayan Thakur",
+      "ne": "सुरेन्द्र नारायण ठाकुर"
+    },
+    "spouse_name": {
+      "en": "Ruvi Devi",
+      "ne": "रुवी  देवी"
+    },
+    "qualification": {
+      "en": "Bachelor",
+      "ne": "स्नातक"
+    },
+    "experience": {
+      "en": "Involved in social service for 20 years",
+      "ne": "२० वर्ष देखि समाज सेवामा आवद्ध"
+    },
+    "institute": {
+      "en": "Bihar Intermediate Council, Patna",
+      "ne": "विहार इन्टरमिडियट कउन्सिल पटना"
+    },
+    "address": {
+      "en": "Godaita Municipality, Sarlahi",
+      "ne": "सर्लाही गोडैटा  नगरपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334216,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 54,
+    "symbol_name": {
+      "en": "Camera",
+      "ne": "क्यामेरा"
+    },
+    "symbol_id": 1006,
+    "serial_no": 890,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}

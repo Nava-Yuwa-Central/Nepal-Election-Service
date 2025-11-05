@@ -1,0 +1,70 @@
+{
+  "slug": "arjun-kumar-prasai",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Arjun Kumar Prasai",
+      "ne": "अर्जुन कुमार प्रसाई"
+    }
+  ],
+  "attributes": {
+    "age": 58,
+    "dob_bs": "2020.07.25",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Kathmandu",
+      "ne": "काठमाडौं"
+    },
+    "district_code": 26,
+    "state": {
+      "en": "Bagmati Province",
+      "ne": "बागमती प्रदेश"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "en": "Sunsari",
+      "ne": "सुनसरी"
+    },
+    "father_name": {
+      "en": "Devendra Prasai",
+      "ne": "देवेन्द्र  प्रसाई"
+    },
+    "spouse_name": {
+      "en": "Meen Prasai",
+      "ne": "मीन  प्रसाई"
+    },
+    "qualification": {
+      "en": "Masters",
+      "ne": "स्नातकोत्तर"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Kathmandu Metropolitan City, Kalyakari Marg",
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका कल्याकारी मार्ग"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333375,
+    "sc_constituency_id": "4",
+    "center_constituency_id": null,
+    "votes_received": 2308,
+    "symbol_name": {
+      "en": "Cross Khukuri",
+      "ne": "क्रस खुकुरी"
+    },
+    "symbol_id": 2462,
+    "serial_no": 1050,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": null
+  }
+}

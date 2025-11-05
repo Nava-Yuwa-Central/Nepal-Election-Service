@@ -1,0 +1,70 @@
+{
+  "slug": "anil-kumar-jha",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Anil Kumar Jha",
+      "ne": "अनिल कुमार झा"
+    }
+  ],
+  "attributes": {
+    "age": 55,
+    "dob_bs": "2024.06.15",
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "district": {
+      "en": "Dhanusha",
+      "ne": "धनुषा"
+    },
+    "district_code": 20,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Rautahat",
+      "ne": "रौतहट"
+    },
+    "father_name": {
+      "en": "Prem Narayan Jha",
+      "ne": "प्रेम नारायण झा"
+    },
+    "spouse_name": {
+      "en": "Dimpal Kumari Jha",
+      "ne": "डिम्पल कुमारी झा"
+    },
+    "qualification": {
+      "en": "LEKHAPADH SADHARAN",
+      "ne": "लेखापढ साधारण"
+    },
+    "experience": null,
+    "institute": null,
+    "address": {
+      "en": "Rautahat Durga Bhagwati Rural Municipality, Matsari",
+      "ne": "रौतहट दुर्गा भगवती गाउँपालिका मत्सरी"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334982,
+    "sc_constituency_id": "3",
+    "center_constituency_id": null,
+    "votes_received": 23686,
+    "symbol_name": {
+      "en": "Cycle",
+      "ne": "साइकल"
+    },
+    "symbol_id": 92,
+    "serial_no": 701,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Loktantrik Samajbadi Party, Nepal",
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल"
+    },
+    "political_party_slug": "loktaantrik-smaajvaadii-paarttii-nepaal",
+    "remarks": null
+  }
+}

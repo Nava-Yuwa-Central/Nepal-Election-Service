@@ -1,0 +1,79 @@
+{
+  "slug": "aakash-wati-danuwar",
+  "names": [
+    {
+      "kind": "DEFAULT",
+      "en": "Aakash Wati Danuwar",
+      "ne": "आकाश वती दनुवार"
+    }
+  ],
+  "attributes": {
+    "age": 65,
+    "dob_bs": "2013.12.10",
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "district_code": 22,
+    "state": {
+      "en": "Madhesh Province",
+      "ne": "मधेश प्रदेश"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "en": "Sarlahi",
+      "ne": "सर्लाही"
+    },
+    "father_name": {
+      "en": "Vabhunandan Singh Danuwar",
+      "ne": "वभुनन्दन सिंह दनुवार"
+    },
+    "spouse_name": {
+      "en": "Rajendra Thakur Singh Danuwar",
+      "ne": "राजेन्द्र ठाकुर सिंह दनुवार"
+    },
+    "qualification": {
+      "en": "Literate",
+      "ne": "साक्षर"
+    },
+    "experience": {
+      "en": "",
+      "ne": ""
+    },
+    "institute": {
+      "en": "Shree Janata Primary School, Chandranagar",
+      "ne": "श्री जनता प्रा.वि. चन्द्र नगर"
+    },
+    "address": {
+      "en": "Sarlahi Chandranagar Rural Municipality",
+      "ne": "सर्लाही चन्द्रनगर गाउँपालिका"
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335207,
+    "sc_constituency_id": "1",
+    "center_constituency_id": null,
+    "votes_received": 38,
+    "symbol_name": {
+      "en": "Helmet",
+      "ne": "हेलमेट"
+    },
+    "symbol_id": 1004,
+    "serial_no": 843,
+    "election_year": 2079,
+    "rank": "1",
+    "political_party": {
+      "en": "Independent",
+      "ne": "स्वतन्त्र"
+    },
+    "political_party_slug": "independent",
+    "remarks": {
+      "en": "",
+      "ne": ""
+    }
+  }
+}
