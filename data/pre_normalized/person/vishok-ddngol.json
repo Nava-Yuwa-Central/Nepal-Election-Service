@@ -1,0 +1,82 @@
+{
+  "slug": "vishok-ddngol",
+  "names": [
+    {
+      "ne": "विशोक डंगोल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 37,
+    "dob_bs": "2042.02.02",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "आसा मदु डंगोल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं टोखा नगरपालिका टोखा/यलाग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334102,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 1034,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 87
+  }
+}

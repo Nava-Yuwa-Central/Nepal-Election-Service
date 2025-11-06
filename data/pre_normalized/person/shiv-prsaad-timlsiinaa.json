@@ -1,0 +1,84 @@
+{
+  "slug": "shiv-prsaad-timlsiinaa",
+  "names": [
+    {
+      "ne": "शिव प्रसाद तिमल्सीना",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 58,
+    "dob_bs": "2020.07.13",
+    "district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "district_code": 33,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "चर्तुभुज  तिमल्सीना",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विष्णुमाया  तिमल्सीना",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "दश पास",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनितिक",
+      "en": ""
+    },
+    "institute": {
+      "ne": "गौरीशंकर उ.मा.वि निजगढ",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा निजगढ नगरपालिका शहीद चौक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335621,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 1482,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 170
+  }
+}

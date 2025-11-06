@@ -1,0 +1,82 @@
+{
+  "slug": "sury-prsaad-saapkottaa",
+  "names": [
+    {
+      "ne": "सुर्य प्रसाद सापकोटा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 38,
+    "dob_bs": "2040.08.15",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "district_code": 45,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "लक्ष्मी प्रसाद सापकोटा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "ज्ञानु  गौतम",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) कावासोती नगरपालिका सभपति चोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337080,
+    "party_id": 0,
+    "symbol_id": 2321,
+    "serial_no": 1857,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घण्टाघर",
+      "en": ""
+    },
+    "votes_received": 106
+  }
+}

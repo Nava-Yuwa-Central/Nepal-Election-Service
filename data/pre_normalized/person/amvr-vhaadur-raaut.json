@@ -1,0 +1,84 @@
+{
+  "slug": "amvr-vhaadur-raaut",
+  "names": [
+    {
+      "ne": "अम्वर वहादुर राउत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 37,
+    "dob_bs": "2042.06.03",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "father_name": {
+      "ne": "मोहन वहादुर राउत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "तुलसा देवी घीमीरे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी ईटहरी उपमहानगरपालिका मनकामना",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336677,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 349,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 90
+  }
+}

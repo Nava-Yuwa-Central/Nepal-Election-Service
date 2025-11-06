@@ -1,0 +1,84 @@
+{
+  "slug": "nrendr-bhaadur-kunvr",
+  "names": [
+    {
+      "ne": "नरेन्द्र बहादुर कुंवर",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 50,
+    "dob_bs": "2028.09.13",
+    "district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "district_code": 73,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "father_name": {
+      "ne": "हर्ष बहादुर कुंवर",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "देउमती कुंवर",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बैतडी पुर्चौडी नगरपालिका कुवाकोट",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336190,
+    "party_id": 0,
+    "symbol_id": 3,
+    "serial_no": 2320,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकारभित्र हँसिया हथौडा",
+      "en": ""
+    },
+    "votes_received": 32080
+  }
+}

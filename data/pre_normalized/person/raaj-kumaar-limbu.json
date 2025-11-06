@@ -1,0 +1,84 @@
+{
+  "slug": "raaj-kumaar-limbu",
+  "names": [
+    {
+      "ne": "राज कुमार लिम्बु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 35,
+    "dob_bs": "2043.10.10",
+    "district": {
+      "ne": "संखुवासभा",
+      "en": "Sankhuwasabha",
+      "slug": "sankhuwasabha"
+    },
+    "district_code": 5,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "संखुवासभा",
+      "en": "Sankhuwasabha",
+      "slug": "sankhuwasabha"
+    },
+    "father_name": {
+      "ne": "मीन बहादुर लिम्बु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "पशुपति बहुमुखी क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "संखुवासभा चैनपुर नगरपालिका सिङजोङग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336925,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 154,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 139
+  }
+}

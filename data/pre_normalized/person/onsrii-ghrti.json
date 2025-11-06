@@ -1,0 +1,83 @@
+{
+  "slug": "onsrii-ghrti",
+  "names": [
+    {
+      "ne": "ओनसरी घर्ति",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 44,
+    "dob_bs": "2034.07.28",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "रोल्पा",
+      "en": "Rolpa",
+      "slug": "rolpa"
+    },
+    "father_name": {
+      "ne": "प्रसाद  घर्तिमगर",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "वर्षमान  पुन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "प्रविणता प्रमाणपत्र तह (+2)",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. मन्त्री युवा तथा खेलकुद 2067\n२. उपाध्यक्ष (संविधान सभा) 2070\n३. सभामुख (व्यवस्थापिका संसद) 2072\n४. प्रतिनिधि सभा सदस्य 2074",
+      "en": ""
+    },
+    "institute": {
+      "ne": "पिनाकन एकेडेमी",
+      "en": ""
+    },
+    "address": {
+      "ne": "रोल्पा रोल्पा नगरपालिका माडीचौर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337132,
+    "party_id": 0,
+    "symbol_id": 3,
+    "serial_no": 997,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकारभित्र हँसिया हथौडा",
+      "en": ""
+    },
+    "votes_received": 9459
+  }
+}

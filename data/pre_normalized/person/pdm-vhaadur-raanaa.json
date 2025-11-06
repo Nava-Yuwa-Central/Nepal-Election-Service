@@ -1,0 +1,83 @@
+{
+  "slug": "pdm-vhaadur-raanaa",
+  "names": [
+    {
+      "ne": "पदम वहादुर राना",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 66,
+    "dob_bs": "2012.11.15",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "वुधन लाल राना",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पूर्णिमा  राना",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सप्तरी कञ्चनरुप नगरपालिका वेङ्गरी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335489,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 453,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 47
+  }
+}

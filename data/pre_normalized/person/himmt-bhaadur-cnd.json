@@ -1,0 +1,84 @@
+{
+  "slug": "himmt-bhaadur-cnd",
+  "names": [
+    {
+      "ne": "हिम्मत बहादुर चन्द",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 38,
+    "dob_bs": "2041.05.17",
+    "district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "district_code": 73,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "father_name": {
+      "ne": "राम बहादुर चन्द",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बैतडी सिगास गाउँपालिका बगाली",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333894,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 2326,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 171
+  }
+}

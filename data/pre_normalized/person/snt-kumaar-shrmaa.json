@@ -1,0 +1,84 @@
+{
+  "slug": "snt-kumaar-shrmaa",
+  "names": [
+    {
+      "ne": "सन्त कुमार शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.07.10",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "राम प्रसाद बडही",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "शिक्षण सेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा कल्याणपुर नगरपालिका प्रसाही",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338880,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 585,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 250
+  }
+}

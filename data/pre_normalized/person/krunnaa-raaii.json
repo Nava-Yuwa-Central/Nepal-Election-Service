@@ -1,0 +1,84 @@
+{
+  "slug": "krunnaa-raaii",
+  "names": [
+    {
+      "ne": "करुणा राई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 44,
+    "dob_bs": "2035.05.15",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "father_name": {
+      "ne": "देश बहादुर राई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सूवर्ण समसेर राई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी धरान उपमहानगरपालिका भगवती मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337720,
+    "party_id": 0,
+    "symbol_id": 2062,
+    "serial_no": 307,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पानीको फिल्टर",
+      "en": ""
+    },
+    "votes_received": 177
+  }
+}

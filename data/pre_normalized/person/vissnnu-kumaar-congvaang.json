@@ -1,0 +1,82 @@
+{
+  "slug": "vissnnu-kumaar-congvaang",
+  "names": [
+    {
+      "ne": "विष्णु कुमार चोङवाङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 31,
+    "dob_bs": "2047.09.12",
+    "district": {
+      "ne": "तेर्हथुम",
+      "en": ""
+    },
+    "district_code": 6,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "तेर्हथुम",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "पदम बहादुर लिम्बू",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "कि.या.चु. तेह्रथुमको अध्यक्ष, पोक्लाबाङ यक माङेना लङुघुङ थामङको अध्यक्ष",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्‍वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "तेर्हथुम फेदाप  गाउँपालिका गैरीटोल",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333767,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 160,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 725
+  }
+}

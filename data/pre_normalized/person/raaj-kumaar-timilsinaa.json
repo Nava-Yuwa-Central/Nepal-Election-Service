@@ -1,0 +1,84 @@
+{
+  "slug": "raaj-kumaar-timilsinaa",
+  "names": [
+    {
+      "ne": "राज कुमार तिमिल्सिना",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2029.07.15",
+    "district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "district_code": 28,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "father_name": {
+      "ne": "राम प्रसाद तिमिल्सिना",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बिमला  सञ्जेल तिमिल्सिना",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ललितपुर बाग्मती गाउँपालिका थली भञ्ज्याङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333365,
+    "party_id": 0,
+    "symbol_id": 1009,
+    "serial_no": 1279,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "डोजर",
+      "en": ""
+    },
+    "votes_received": 3
+  }
+}

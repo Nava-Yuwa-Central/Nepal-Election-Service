@@ -1,0 +1,84 @@
+{
+  "slug": "viny-kumaar-yaadv",
+  "names": [
+    {
+      "ne": "विनय कुमार यादव",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2034.06.25",
+    "district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "district_code": 21,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "father_name": {
+      "ne": "दामोदर  यादव",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गोली देवी यादव",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "महोत्तरी पिपरा गाउँपालिका सहोडवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336711,
+    "party_id": 0,
+    "symbol_id": 2473,
+    "serial_no": 811,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "नरिवल",
+      "en": ""
+    },
+    "votes_received": 24
+  }
+}

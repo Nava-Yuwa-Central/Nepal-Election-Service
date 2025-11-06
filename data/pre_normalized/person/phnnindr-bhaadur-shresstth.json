@@ -1,0 +1,84 @@
+{
+  "slug": "phnnindr-bhaadur-shresstth",
+  "names": [
+    {
+      "ne": "फणिन्‍द्र बहादुर श्रेष्‍ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2030.09.11",
+    "district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "district_code": 19,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "father_name": {
+      "ne": "रावु लाल श्रेष्‍ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मैया देवी श्रेष्‍ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "नेपाल प्रहरीमा २६ वर्ष सेवा गरी निवृत भरण प्राप्त, कृषि समाज सेवा ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भिमज्योति उ.मा.वि. खुर्कोट",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुली गोलन्जोर गाउँपालिका खुरकोट",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336684,
+    "party_id": 0,
+    "symbol_id": 2281,
+    "serial_no": 642,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "एकीकृत शक्ति नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "त्रिशुल",
+      "en": ""
+    },
+    "votes_received": 321
+  }
+}

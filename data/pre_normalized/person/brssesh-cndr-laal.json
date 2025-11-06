@@ -1,0 +1,84 @@
+{
+  "slug": "brssesh-cndr-laal",
+  "names": [
+    {
+      "ne": "बृषेश चन्द्र लाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 67,
+    "dob_bs": "2011.09.23",
+    "district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "district_code": 21,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "father_name": {
+      "ne": "उदित नारायण लाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विजया  लाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा जनकपुरधाम उपमहानगरपालिका किशोरी नगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336146,
+    "party_id": 0,
+    "symbol_id": 2325,
+    "serial_no": 797,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "तराइ-मधेश लोकतान्त्रिक पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लोककला कोरिएको गाग्रोमा आँपको कलश र त्यस माथि नरिवल",
+      "en": ""
+    },
+    "votes_received": 1083
+  }
+}

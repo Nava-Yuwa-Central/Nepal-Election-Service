@@ -1,0 +1,84 @@
+{
+  "slug": "mhaadev-gurung",
+  "names": [
+    {
+      "ne": "महादेव गुरुङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 66,
+    "dob_bs": "2013.01.23",
+    "district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "district_code": 39,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "father_name": {
+      "ne": "श्रीभक्त  गुरुङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पार्बती  गुरुङ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "कास्की पोखरा महानगरपालिका कुद्बबिडाँडा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337167,
+    "party_id": 0,
+    "symbol_id": 2316,
+    "serial_no": 1713,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पुतली",
+      "en": ""
+    },
+    "votes_received": 1340
+  }
+}

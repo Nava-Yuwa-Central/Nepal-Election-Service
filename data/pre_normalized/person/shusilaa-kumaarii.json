@@ -1,0 +1,84 @@
+{
+  "slug": "shusilaa-kumaarii",
+  "names": [
+    {
+      "ne": "शुसिला  कुमारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 33,
+    "dob_bs": "2045.11.12",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "राम  लखन  राय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "नबल  किशोर  यादव",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही विष्णु गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336655,
+    "party_id": 0,
+    "symbol_id": 2221,
+    "serial_no": 858,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "टायर",
+      "en": ""
+    },
+    "votes_received": 45
+  }
+}

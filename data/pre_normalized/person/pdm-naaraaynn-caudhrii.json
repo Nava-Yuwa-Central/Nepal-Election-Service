@@ -1,0 +1,84 @@
+{
+  "slug": "pdm-naaraaynn-caudhrii",
+  "names": [
+    {
+      "ne": "पदम नारायण चौधरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 74,
+    "dob_bs": "2004.08.06",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "छविलाल  चौधरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "हरि देवी चौधरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "M Phil",
+      "en": ""
+    },
+    "experience": {
+      "ne": "नेपाल नेत्र ज्योति संघ।\nविराटनगर आखा अस्पतालको अध्यक्ष।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "tu",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा लहान नगरपालिका मटियर्वा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337229,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 509,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 27379
+  }
+}

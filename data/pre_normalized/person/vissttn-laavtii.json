@@ -1,0 +1,82 @@
+{
+  "slug": "vissttn-laavtii",
+  "names": [
+    {
+      "ne": "विष्टन लावती",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 32,
+    "dob_bs": "2047.06.17",
+    "district": {
+      "ne": "पाँचथर",
+      "en": ""
+    },
+    "district_code": 2,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "पाँचथर",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "डिल्ली राम लावती",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पाँचथर मिक्लाजुङ गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334768,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 25,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 35
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "phiroj-kumaar-saah",
+  "names": [
+    {
+      "ne": "फिरोज कुमार साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 39,
+    "dob_bs": "2039.08.12",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "रामेश्वर प्रसाद साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रन कुमारी साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग विराटनगर महानगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334048,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 268,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 794
+  }
+}

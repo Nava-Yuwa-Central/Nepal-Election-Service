@@ -1,0 +1,84 @@
+{
+  "slug": "sekhrnaath-seddaaii",
+  "names": [
+    {
+      "ne": "सेखरनाथ सेडाई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2033.11.08",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "कमल प्रसाद सेडाई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रिता  सेडाई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "पार्टीको सक्रिय कार्यकर्ता\nपार्टीको संचार संयोजक",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्‍वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा कमल गाउँपालिका ठुलो बाह्रघरे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334166,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 139,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 51
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "deu-kumaar-theve",
+  "names": [
+    {
+      "ne": "देउ कुमार थेवे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 57,
+    "dob_bs": "2021.08.29",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "कृतिमान  थेवे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "डम्वर कुमारी थेवे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "-२०४९ साल देखि दुई कार्य काल कुमरखोद गा वि स को अध्यक्ष भई काम गरेको ।\n-डिल्लीराज मा वि संचालक  समितिको अध्यक्ष\n-हेटौडा सिमेन्ट उद्योगको २०५७ देखि २०५९ संचालक समिति सदस्य\n-राजको शाहीकालमा २ महिना ११ दिन झापा कारागारमा जेल जिवनयापन",
+      "en": ""
+    },
+    "institute": {
+      "ne": "सिनाम मा वि सिनाम ताप्लेजुङ्ग",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा झापा गाउँपालिका सितुमारी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333585,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 104,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 22448
+  }
+}

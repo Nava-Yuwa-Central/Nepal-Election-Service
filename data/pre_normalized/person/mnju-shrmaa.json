@@ -1,0 +1,84 @@
+{
+  "slug": "mnju-shrmaa",
+  "names": [
+    {
+      "ne": "मन्जु शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 48,
+    "dob_bs": "2030.08.22",
+    "district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "district_code": 50,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "पर्वत",
+      "en": "Parwat",
+      "slug": "parwat"
+    },
+    "father_name": {
+      "ne": "लोक राज शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "डा. टंक प्रसाद चालिसे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बागलुङ गल्कोट नगरपालिका हटिया बजार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337435,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 2032,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 20193
+  }
+}

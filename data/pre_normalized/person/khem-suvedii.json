@@ -1,0 +1,82 @@
+{
+  "slug": "khem-suvedii",
+  "names": [
+    {
+      "ne": "खेम सुवेदी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 66,
+    "dob_bs": "2013.01.03",
+    "district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "district_code": 75,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "लमजुंग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "अग्नी धर सुवेदी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "निर्मला  सुवेदी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कन्चनपुर बेलौरी नगरपालिका पचुई",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336042,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 2344,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 530
+  }
+}

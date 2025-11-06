@@ -1,0 +1,83 @@
+{
+  "slug": "mnoj-aacaary",
+  "names": [
+    {
+      "ne": "मनोज आचार्य",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2037.07.04",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "father_name": {
+      "ne": "मदन राज शर्मा आचार्य",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शर्मिला  थापा मगर",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "तनहुँ व्यास नगरपालिका पाटन",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338308,
+    "party_id": 0,
+    "symbol_id": 2278,
+    "serial_no": 1115,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "6",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ढल्केको छाता",
+      "en": ""
+    },
+    "votes_received": 184
+  }
+}

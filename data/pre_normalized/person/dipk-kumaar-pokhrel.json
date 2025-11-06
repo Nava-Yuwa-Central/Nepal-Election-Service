@@ -1,0 +1,83 @@
+{
+  "slug": "dipk-kumaar-pokhrel",
+  "names": [
+    {
+      "ne": "दिपक कुमार पोखरेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2033.08.04",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ओखलढुंगा",
+      "en": "Okhaldhunga",
+      "slug": "okhaldhunga"
+    },
+    "father_name": {
+      "ne": "रत्‍न प्रसाद पोखरेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "तारा  बराल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ओखलढुंगा चिशंखुगढी गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333192,
+    "party_id": 0,
+    "symbol_id": 2329,
+    "serial_no": 1056,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपालका लागि नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र शंख",
+      "en": ""
+    },
+    "votes_received": 115
+  }
+}

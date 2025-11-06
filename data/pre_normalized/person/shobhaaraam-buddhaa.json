@@ -1,0 +1,84 @@
+{
+  "slug": "shobhaaraam-buddhaa",
+  "names": [
+    {
+      "ne": "शोभाराम बुढा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 70,
+    "dob_bs": "2009.03.28",
+    "district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "district_code": 56,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "father_name": {
+      "ne": "केश राम बुढा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुमा  बुढा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दाङ राप्ती गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335265,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 2081,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 583
+  }
+}

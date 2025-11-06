@@ -1,0 +1,84 @@
+{
+  "slug": "lilii-vuddhaathokii",
+  "names": [
+    {
+      "ne": "लिली वुढाथोकी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 49,
+    "dob_bs": "2029.10.26",
+    "district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "district_code": 56,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "father_name": {
+      "ne": "अशोक कुमार दाहाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मेघराज  वुढाथोकी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दाङ लमही नगरपालिका लमही",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337307,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2079,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 1439
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "raamshrey-prsaad-kushvaahaa",
+  "names": [
+    {
+      "ne": "रामश्रेय प्रसाद कुश्‍वाहा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 38,
+    "dob_bs": "2041.05.22",
+    "district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "district_code": 33,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "रामबहादुर  महतो",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पुनम कुमारी कुश्‍वाहा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा प्रसौनी गाउँपालिक बेलहिया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338656,
+    "party_id": 0,
+    "symbol_id": 2455,
+    "serial_no": 1550,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मौरी",
+      "en": ""
+    },
+    "votes_received": 9
+  }
+}

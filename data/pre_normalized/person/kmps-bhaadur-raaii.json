@@ -1,0 +1,84 @@
+{
+  "slug": "kmps-bhaadur-raaii",
+  "names": [
+    {
+      "ne": "कम्पस बहादुर राई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2033.07.28",
+    "district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "district_code": 14,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "कृष्ण कुमार राई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रेखा  राई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा शिवसताक्षि नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335279,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 425,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 13
+  }
+}

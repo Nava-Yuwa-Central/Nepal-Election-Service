@@ -1,0 +1,84 @@
+{
+  "slug": "sresh-nepaal",
+  "names": [
+    {
+      "ne": "सरेश नेपाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 61,
+    "dob_bs": "2017.10.01",
+    "district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "district_code": 30,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "father_name": {
+      "ne": "भक्त बहादुर नेपाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कल्याणी  नेपाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुपाल्चोक सुनकोशी गाउँपालिका स्वाँरा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334600,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 1356,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 27066
+  }
+}

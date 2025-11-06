@@ -1,0 +1,84 @@
+{
+  "slug": "prshuraam-kumaar-yaadb",
+  "names": [
+    {
+      "ne": "प्रशुराम कुमार यादब",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 29,
+    "dob_bs": "2050.02.27",
+    "district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "district_code": 20,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "father_name": {
+      "ne": "तेतर  यादब",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor Level",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "पुर्वाञ्चल युनिभर्सिटी",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा लक्ष्मीनिया गाउँपालिका बनिगामा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335289,
+    "party_id": 0,
+    "symbol_id": 2083,
+    "serial_no": 758,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "चेसबोर्ड",
+      "en": ""
+    },
+    "votes_received": 1
+  }
+}

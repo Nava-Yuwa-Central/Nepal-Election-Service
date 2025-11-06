@@ -1,0 +1,84 @@
+{
+  "slug": "sritaa-girii",
+  "names": [
+    {
+      "ne": "सरिता गिरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 60,
+    "dob_bs": "2018.09.12",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "विजय बहादुर गिरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लक्ष्मण  गिरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सविधान सभा सदस्य 2065 देखि सकृय",
+      "en": ""
+    },
+    "institute": {
+      "ne": "tu",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा लहान नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333743,
+    "party_id": 0,
+    "symbol_id": 75,
+    "serial_no": 511,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "महिला",
+      "en": ""
+    },
+    "votes_received": 502
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "shiveshvr-rjk",
+  "names": [
+    {
+      "ne": "शिवेश्‍वर रजक",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2016.09.07",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "father_name": {
+      "ne": "वुच्ची  रजक",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सीता कुमारी रजक",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सप्तरी विष्णुपुर गाउँपालिका कनकट्टा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336072,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 486,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 87
+  }
+}

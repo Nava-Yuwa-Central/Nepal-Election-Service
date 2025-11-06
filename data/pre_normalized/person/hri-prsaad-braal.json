@@ -1,0 +1,84 @@
+{
+  "slug": "hri-prsaad-braal",
+  "names": [
+    {
+      "ne": "हरि प्रसाद बराल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 69,
+    "dob_bs": "2010.01.09",
+    "district": {
+      "ne": "ताप्लेजुंग",
+      "en": "Taplejung",
+      "slug": "taplejung"
+    },
+    "district_code": 1,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "ताप्लेजुंग",
+      "en": "Taplejung",
+      "slug": "taplejung"
+    },
+    "father_name": {
+      "ne": "माहा रुद्र बराल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दिपा  बराल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "निजामति सेवा स्थायी नियुक्ति भई विभिन्न जिल्लामा/लेखा परिक्षणको कार्य गरेको/आध्यात्मिक संस्थाहरूमा प्रवक्ता दिने गरेको",
+      "en": ""
+    },
+    "institute": {
+      "ne": "वासु सं. मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "ताप्लेजुंग फुङलिङ नगरपालिका मेदिवुङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335454,
+    "party_id": 0,
+    "symbol_id": 2467,
+    "serial_no": 11,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "जुँगा सहितको अनुहार",
+      "en": ""
+    },
+    "votes_received": 29
+  }
+}

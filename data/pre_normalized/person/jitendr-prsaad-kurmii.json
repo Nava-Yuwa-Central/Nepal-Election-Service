@@ -1,0 +1,84 @@
+{
+  "slug": "jitendr-prsaad-kurmii",
+  "names": [
+    {
+      "ne": "जितेन्‍द्र प्रसाद कुर्मी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 35,
+    "dob_bs": "2044.02.16",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "भरत प्रसाद कुर्मी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विजान्‍ती  देवी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा बिरगंज महानगरपालिका पिपरा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337072,
+    "party_id": 0,
+    "symbol_id": 2329,
+    "serial_no": 1559,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपालका लागि नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र शंख",
+      "en": ""
+    },
+    "votes_received": 94
+  }
+}

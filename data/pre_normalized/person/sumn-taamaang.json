@@ -1,0 +1,82 @@
+{
+  "slug": "sumn-taamaang",
+  "names": [
+    {
+      "ne": "सुमन तामाङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 29,
+    "dob_bs": "2049.12.13",
+    "district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "district_code": 24,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "आइतमान  तामाङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धादिङ्ग धुनीबेंशी नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337773,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 909,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 882
+  }
+}

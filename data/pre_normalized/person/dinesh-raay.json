@@ -1,0 +1,84 @@
+{
+  "slug": "dinesh-raay",
+  "names": [
+    {
+      "ne": "दिनेश  राय",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 27,
+    "dob_bs": "2051.11.03",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "लालवावु   राय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही बरहथवा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338878,
+    "party_id": 0,
+    "symbol_id": 30,
+    "serial_no": 892,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "गान्धीवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "भेडा",
+      "en": ""
+    },
+    "votes_received": 16
+  }
+}

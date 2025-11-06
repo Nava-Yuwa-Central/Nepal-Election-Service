@@ -1,0 +1,84 @@
+{
+  "slug": "raam-naath-saah",
+  "names": [
+    {
+      "ne": "राम नाथ साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 42,
+    "dob_bs": "2036.11.28",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "राम स्वरुप साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "किरण देवी साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही ईश्वरपुर नगरपालिका श्रीनगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333707,
+    "party_id": 0,
+    "symbol_id": 2124,
+    "serial_no": 857,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "टि टेबुल",
+      "en": ""
+    },
+    "votes_received": 56
+  }
+}

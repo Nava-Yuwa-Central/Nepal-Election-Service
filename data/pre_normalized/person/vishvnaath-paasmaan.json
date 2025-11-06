@@ -1,0 +1,84 @@
+{
+  "slug": "vishvnaath-paasmaan",
+  "names": [
+    {
+      "ne": "विश्‍वनाथ पासमान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2033.01.02",
+    "district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "district_code": 21,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "father_name": {
+      "ne": "राम प्रसाद पासमान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जानकी  देवी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "महोत्तरी भँगाहा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339113,
+    "party_id": 0,
+    "symbol_id": 2052,
+    "serial_no": 783,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनजागरण पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "टर्च",
+      "en": ""
+    },
+    "votes_received": 237
+  }
+}

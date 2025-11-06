@@ -1,0 +1,84 @@
+{
+  "slug": "demn-miyaan",
+  "names": [
+    {
+      "ne": "देमन मियाँ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.10.19",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "father_name": {
+      "ne": "लाल मोहमद मियाँ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कविरा  खातुन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "१० कक्षा",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सप्तरी सुरुङ्गा नगरपालिका कडरबौना",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335924,
+    "party_id": 0,
+    "symbol_id": 2306,
+    "serial_no": 497,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नागरिक उन्मुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पिधँ भएको सादा ढकिया",
+      "en": ""
+    },
+    "votes_received": 1509
+  }
+}

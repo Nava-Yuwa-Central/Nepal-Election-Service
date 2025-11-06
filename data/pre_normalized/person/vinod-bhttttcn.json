@@ -1,0 +1,84 @@
+{
+  "slug": "vinod-bhttttcn",
+  "names": [
+    {
+      "ne": "विनोद भट्टचन",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 58,
+    "dob_bs": "2020.10.17",
+    "district": {
+      "ne": "म्याग्दी",
+      "en": "Myagdi",
+      "slug": "myagdi"
+    },
+    "district_code": 49,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "म्याग्दी",
+      "en": "Myagdi",
+      "slug": "myagdi"
+    },
+    "father_name": {
+      "ne": "मन प्रसाद भट्टचन",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लक्ष्मी  शेरचन (भट्टचन)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१५ वर्ष जापानमा रोजगार\nहाइड्रोपावर व्यवसाय र रेष्टुरेण्ट व्यवसाय",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "म्याग्दी अन्नपूर्ण गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336666,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 2021,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 112
+  }
+}

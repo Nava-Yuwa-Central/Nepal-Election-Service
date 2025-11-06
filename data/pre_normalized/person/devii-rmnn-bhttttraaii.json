@@ -1,0 +1,84 @@
+{
+  "slug": "devii-rmnn-bhttttraaii",
+  "names": [
+    {
+      "ne": "देवी  रमण भट्टराई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 68,
+    "dob_bs": "2010.09.04",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "मात्रीका प्रसाद भट्टराई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "डिल्ली माया भट्टराई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "दुई पटक अगाडी प्रतिनिधि सभा सदस्य उम्मेद्वार भएको",
+      "en": ""
+    },
+    "institute": {
+      "ne": "वनारस हिन्दु विश्‍व विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा कचनकवल गाउँपालिका देवरमण वस्ती",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334856,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 102,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 26
+  }
+}

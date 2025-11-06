@@ -1,0 +1,84 @@
+{
+  "slug": "saagr-ddhkaal",
+  "names": [
+    {
+      "ne": "सागर ढकाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 31,
+    "dob_bs": "2048.03.28",
+    "district": {
+      "ne": "डडेलधुरा",
+      "en": "Dadeldhura",
+      "slug": "dadeldhura"
+    },
+    "district_code": 74,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "टोपराज  ढकाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "MSF- Switzerland (सुडान, किर्गिस्थान, केन्या)\nअन्तराष्ट्रिय रेडक्रस- स्वीजरल्याण्ड, जेनेभा\nICSHP/UNIDO (Hangzhou, China)\nउर्जा, जलस्रोत तथा सिँचाइ मन्त्रालय, नेपाल",
+      "en": ""
+    },
+    "institute": {
+      "ne": "अक्सफोर्ड विश्वविद्यालय, बेलायत",
+      "en": ""
+    },
+    "address": {
+      "ne": "गुल्मी सत्यवती गाउँपालिका पिपलनेटा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333479,
+    "party_id": 0,
+    "symbol_id": 2092,
+    "serial_no": 2331,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सिरिन्ज",
+      "en": ""
+    },
+    "votes_received": 13042
+  }
+}

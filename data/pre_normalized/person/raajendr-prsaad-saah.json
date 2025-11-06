@@ -1,0 +1,84 @@
+{
+  "slug": "raajendr-prsaad-saah",
+  "names": [
+    {
+      "ne": "राजेन्द्र प्रसाद साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2016.09.06",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "मखन  साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सिमा  रानी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "MD.; Mphil; Ms.(Ortho)",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क) करीब 20 वर्ष सम्म प्राध्यापक\nख) स्वास्थ्य सेवामा 40 वर्षको अनुभव\nग) मधेश प्रदेशको नेपाल अर्थोपेडिक सँघको अध्यक्ष",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Institute of Medicine. IVan Petrorich Pavlov. Sairt. Pexoberg Russia Msxituch of",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट गौर नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335365,
+    "party_id": 0,
+    "symbol_id": 2289,
+    "serial_no": 1410,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनमत पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लाउड स्पिकर",
+      "en": ""
+    },
+    "votes_received": 1411
+  }
+}

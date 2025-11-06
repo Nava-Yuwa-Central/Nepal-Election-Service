@@ -1,0 +1,84 @@
+{
+  "slug": "shrii-ngiindr-shaahii",
+  "names": [
+    {
+      "ne": "श्री नगीन्द्र शाही",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 43,
+    "dob_bs": "2036.05.12",
+    "district": {
+      "ne": "कालिकोट",
+      "en": "Kalikot",
+      "slug": "kalikot"
+    },
+    "district_code": 60,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "कालिकोट",
+      "en": "Kalikot",
+      "slug": "kalikot"
+    },
+    "father_name": {
+      "ne": "धिरेन्द्र  शाही",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "टापिन्द्रा  सेन(शाही)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कालिकोट रास्कोट नगरपालिका विजयपुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337881,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 2134,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 16718
+  }
+}

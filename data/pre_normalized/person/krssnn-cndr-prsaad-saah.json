@@ -1,0 +1,84 @@
+{
+  "slug": "krssnn-cndr-prsaad-saah",
+  "names": [
+    {
+      "ne": "कृष्ण चन्द्र प्रसाद साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 60,
+    "dob_bs": "2019.05.04",
+    "district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "district_code": 20,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "father_name": {
+      "ne": "शिव चन्द्र प्रसाद साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Ph. D",
+      "en": ""
+    },
+    "experience": {
+      "ne": "३० वर्ष भन्दा बढीको पेशागत / राष्ट्रिय / अन्तराष्ट्रिय\n१५ वर्ष भन्दा बढी समाज सेवा\n१० वर्षको राजनैतिक",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Univercity of Colorado, Boulder, USA",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा जनकपुरधाम उपमहानगरपालिका मुजेलिया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333183,
+    "party_id": 0,
+    "symbol_id": 6,
+    "serial_no": 737,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल लोकतान्त्रिक पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दुई हात जोडेको नमस्कार",
+      "en": ""
+    },
+    "votes_received": 204
+  }
+}

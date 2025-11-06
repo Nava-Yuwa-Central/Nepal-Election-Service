@@ -1,0 +1,82 @@
+{
+  "slug": "rekh-kumaar-gurung",
+  "names": [
+    {
+      "ne": "रेख कुमार गुरुङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2017.06.15",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "प्रेम बहादुर गुरुङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "आस कुमारी गुरुङ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "स्याङ्जा अर्जुन चौपारी गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337110,
+    "party_id": 0,
+    "symbol_id": 2324,
+    "serial_no": 1176,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "8",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता प्रगतिशिल पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कोदालो बोकेको किसान",
+      "en": ""
+    },
+    "votes_received": 28
+  }
+}

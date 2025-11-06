@@ -1,0 +1,84 @@
+{
+  "slug": "jnyaan-bhaadur-gaahaa",
+  "names": [
+    {
+      "ne": "ज्ञान बहादुर गाहा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2029.10.07",
+    "district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "district_code": 43,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "father_name": {
+      "ne": "दिल बहादुर गाहा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रुक माया गाहा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "IA",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन बहुमुखी क्याम्पस पाल्पा",
+      "en": ""
+    },
+    "address": {
+      "ne": "पाल्पा रामपुर नगरपालिका बरभन्ज्याङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336888,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 1814,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 20256
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "ajy-kumaar-dvivedii",
+  "names": [
+    {
+      "ne": "अजय कुमार द्विवेदी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2020.06.15",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "राजेश्‍वर  दुबे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शुषमा  तिवारी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा बिरगंज महानगरपालिका छपकैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336371,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 1552,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 20917
+  }
+}

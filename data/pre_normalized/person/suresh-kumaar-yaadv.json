@@ -1,0 +1,84 @@
+{
+  "slug": "suresh-kumaar-yaadv",
+  "names": [
+    {
+      "ne": "सुरेश कुमार यादव",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 25,
+    "dob_bs": "2054.04.02",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "तेजनारायण  -",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "उच्च मा.वि. दुधियावा, रौतहट",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट कटहरिया नगरपालिका भसेडवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334631,
+    "party_id": 0,
+    "symbol_id": 2486,
+    "serial_no": 1449,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हाते आरा",
+      "en": ""
+    },
+    "votes_received": 67
+  }
+}

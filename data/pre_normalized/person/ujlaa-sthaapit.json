@@ -1,0 +1,82 @@
+{
+  "slug": "ujlaa-sthaapit",
+  "names": [
+    {
+      "ne": "उजला स्थापित",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 33,
+    "dob_bs": "2045.07.21",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "बेखारतन्न  स्थापित",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333195,
+    "party_id": 0,
+    "symbol_id": 13,
+    "serial_no": 1191,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "9",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घर",
+      "en": ""
+    },
+    "votes_received": 123
+  }
+}

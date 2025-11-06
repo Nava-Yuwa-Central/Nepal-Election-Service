@@ -1,0 +1,84 @@
+{
+  "slug": "ttikaa-raam-shaahii",
+  "names": [
+    {
+      "ne": "टिका राम शाही",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 79,
+    "dob_bs": "1999.07.22",
+    "district": {
+      "ne": "संखुवासभा",
+      "en": "Sankhuwasabha",
+      "slug": "sankhuwasabha"
+    },
+    "district_code": 5,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "संखुवासभा",
+      "en": "Sankhuwasabha",
+      "slug": "sankhuwasabha"
+    },
+    "father_name": {
+      "ne": "हस्त बहादुर शाही",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "चन्दीका देवी शाही",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "तेह्रथुम माध्यमिक विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "संखुवासभा चैनपुर नगरपालिका तेर्सो लाइन",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335397,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 153,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 152
+  }
+}

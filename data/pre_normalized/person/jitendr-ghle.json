@@ -1,0 +1,84 @@
+{
+  "slug": "jitendr-ghle",
+  "names": [
+    {
+      "ne": "जितेन्द्र घले",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2030.04.09",
+    "district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "district_code": 7,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "father_name": {
+      "ne": "सिताराम  घले",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कमला  घले",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "भोजपुर साल्पासिलिछो गाउँपालिका घलेगाँउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334882,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 174,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 297
+  }
+}

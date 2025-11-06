@@ -1,0 +1,84 @@
+{
+  "slug": "anitaa-bhurtyaal",
+  "names": [
+    {
+      "ne": "अनिता भुर्त्याल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 36,
+    "dob_bs": "2043.02.11",
+    "district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "district_code": 39,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "father_name": {
+      "ne": "राज विक्रम भुर्त्याल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कास्की पोखरा महानगरपालिका प्रस्याङ्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334638,
+    "party_id": 0,
+    "symbol_id": 1011,
+    "serial_no": 1734,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ग्यास सिलिन्डर",
+      "en": ""
+    },
+    "votes_received": 238
+  }
+}

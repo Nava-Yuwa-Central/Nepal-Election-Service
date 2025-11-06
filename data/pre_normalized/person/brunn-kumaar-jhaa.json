@@ -1,0 +1,84 @@
+{
+  "slug": "brunn-kumaar-jhaa",
+  "names": [
+    {
+      "ne": "बरुण कुमार झा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2043.04.03",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "father_name": {
+      "ne": "शिब शंकर झा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "स्मुति  झा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सप्तरी राजविराज नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335224,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 461,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 281
+  }
+}

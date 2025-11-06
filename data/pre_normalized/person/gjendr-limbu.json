@@ -1,0 +1,84 @@
+{
+  "slug": "gjendr-limbu",
+  "names": [
+    {
+      "ne": "गजेन्द्र लिम्बु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2045.06.01",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "ताप्लेजुंग",
+      "en": "Taplejung",
+      "slug": "taplejung"
+    },
+    "father_name": {
+      "ne": "खड्ग बहादुर लिम्बु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ताप्लेजुंग आठराई त्रिवेणी गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336514,
+    "party_id": 0,
+    "symbol_id": 13,
+    "serial_no": 98,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घर",
+      "en": ""
+    },
+    "votes_received": 61
+  }
+}

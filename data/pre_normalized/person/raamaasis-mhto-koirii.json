@@ -1,0 +1,84 @@
+{
+  "slug": "raamaasis-mhto-koirii",
+  "names": [
+    {
+      "ne": "रामासिस महतो कोइरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 66,
+    "dob_bs": "2013.02.12",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "शंकर  महतो",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "निर्मला  कोइरीन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "15 सालको राजनितिको अनुभव",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भारत बिहार",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा छिपहरमाई गाउँपालिका भुलवहिया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338741,
+    "party_id": 0,
+    "symbol_id": 17,
+    "serial_no": 1598,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली जनता दल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोरु गाडाको चक्का (पाङ्‌ग्रो)",
+      "en": ""
+    },
+    "votes_received": 682
+  }
+}

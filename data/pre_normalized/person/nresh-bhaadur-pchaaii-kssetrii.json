@@ -1,0 +1,84 @@
+{
+  "slug": "nresh-bhaadur-pchaaii-kssetrii",
+  "names": [
+    {
+      "ne": "नरेश बहादुर पछाई क्षेत्री",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2031.12.28",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "टेक बहादुर पछाई क्षेत्री",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बिपना  कार्की",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "एस.एल.सी.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही तिलोत्तमा नगरपालिका वेवरी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333653,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 1876,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 14145
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "gopaal-daahaal",
+  "names": [
+    {
+      "ne": "गोपाल दाहाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 55,
+    "dob_bs": "2023.11.12",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "त्रिलोचन  दाहाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बिनिता  (मुडभरी) दाहाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नाकोत्तर तह",
+      "en": ""
+    },
+    "experience": {
+      "ne": "समाज सेवा र व्यपार",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन वि.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग रतुवामाई नगरपालिका जोरिपैनी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339042,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 204,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 2745
+  }
+}

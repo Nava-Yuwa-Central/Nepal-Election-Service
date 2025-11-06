@@ -1,0 +1,84 @@
+{
+  "slug": "mnoj-jng-thaapaa",
+  "names": [
+    {
+      "ne": "मनोज जंग थापा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 54,
+    "dob_bs": "2025.06.25",
+    "district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "district_code": 19,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "father_name": {
+      "ne": "दिलिप जंग थापा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सोनालिसा  के.सी. (थापा)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Science",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुली कमलामाई नगरपालिका मधुटार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334293,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 651,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 21687
+  }
+}

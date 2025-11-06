@@ -1,0 +1,84 @@
+{
+  "slug": "ajy-kumaar-mhto",
+  "names": [
+    {
+      "ne": "अजय कुमार महतो",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 31,
+    "dob_bs": "2048.04.21",
+    "district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "district_code": 21,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "father_name": {
+      "ne": "उतिम लाल महतो",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्विवद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "महोत्तरी गौशाला नगरपालिका बटौवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333464,
+    "party_id": 0,
+    "symbol_id": 2317,
+    "serial_no": 788,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "खरायो",
+      "en": ""
+    },
+    "votes_received": 45
+  }
+}

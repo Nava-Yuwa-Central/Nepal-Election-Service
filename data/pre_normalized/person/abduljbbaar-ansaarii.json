@@ -1,0 +1,84 @@
+{
+  "slug": "abduljbbaar-ansaarii",
+  "names": [
+    {
+      "ne": "अब्दुलजब्बार अंसारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 42,
+    "dob_bs": "2036.12.05",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "father_name": {
+      "ne": "अहमद  अंसारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अफसाना  खातुन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी हरिनगर गाउँपालिका रामनगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336236,
+    "party_id": 0,
+    "symbol_id": 2344,
+    "serial_no": 383,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "अर्ना",
+      "en": ""
+    },
+    "votes_received": 9
+  }
+}

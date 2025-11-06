@@ -1,0 +1,84 @@
+{
+  "slug": "tilaa-khtrii",
+  "names": [
+    {
+      "ne": "तिला खत्री",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 41,
+    "dob_bs": "2037.07.13",
+    "district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "district_code": 50,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "father_name": {
+      "ne": "यम बहादुर खत्री",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कर्ण बहादुर खत्री",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बागलुङ गल्कोट नगरपालिका पचुवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336750,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 2033,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 2327
+  }
+}

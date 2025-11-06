@@ -1,0 +1,84 @@
+{
+  "slug": "bhup-bhaadur-bhnnddaarii",
+  "names": [
+    {
+      "ne": "भुप बहादुर भण्डारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 54,
+    "dob_bs": "2024.10.07",
+    "district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "district_code": 56,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "सल्यान",
+      "en": "Salyan",
+      "slug": "salyan"
+    },
+    "father_name": {
+      "ne": "कृतवीर  भण्डारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रुद्रा  भण्डारी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दाङ दंगीशरण गाउँपालिका गोलौरा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333703,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 2112,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 60
+  }
+}

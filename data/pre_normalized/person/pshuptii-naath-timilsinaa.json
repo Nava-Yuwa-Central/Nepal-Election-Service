@@ -1,0 +1,84 @@
+{
+  "slug": "pshuptii-naath-timilsinaa",
+  "names": [
+    {
+      "ne": "पशुपती नाथ तिमिल्सिना",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 84,
+    "dob_bs": "1994.12.13",
+    "district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "district_code": 39,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "father_name": {
+      "ne": "जीव नाथ तिमिल्सिना",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "खरिका  तिमिल्सिना",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "मध्यम स‌ंस्कृत",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कास्की पोखरा महानगरपालिका चखंपुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334845,
+    "party_id": 0,
+    "symbol_id": 2124,
+    "serial_no": 1739,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "टि टेबुल",
+      "en": ""
+    },
+    "votes_received": 16
+  }
+}

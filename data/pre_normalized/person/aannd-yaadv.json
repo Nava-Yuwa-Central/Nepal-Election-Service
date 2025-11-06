@@ -1,0 +1,84 @@
+{
+  "slug": "aannd-yaadv",
+  "names": [
+    {
+      "ne": "आनन्द यादव",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 73,
+    "dob_bs": "2006.04.09",
+    "district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "district_code": 20,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "father_name": {
+      "ne": "खेदन  यादव",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कमला रानी यादव",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "",
+      "en": ""
+    },
+    "experience": {
+      "ne": "जनकपुर अंचल अस्पतालको अध्यक्ष मै काम गरेको ।\nजानकी आखा अस्पतालको अध्यक्ष भै काम गरेको ।\nतपसी बाबा स्कूल/कलेजको संस्थापक तथा अध्यक्ष।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा हंसपुर नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334192,
+    "party_id": 0,
+    "symbol_id": 2278,
+    "serial_no": 687,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ढल्केको छाता",
+      "en": ""
+    },
+    "votes_received": 12901
+  }
+}

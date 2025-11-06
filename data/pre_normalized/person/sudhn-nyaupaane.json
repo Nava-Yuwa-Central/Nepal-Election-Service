@@ -1,0 +1,84 @@
+{
+  "slug": "sudhn-nyaupaane",
+  "names": [
+    {
+      "ne": "सुधन न्यौपाने",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 27,
+    "dob_bs": "2052.01.09",
+    "district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "district_code": 42,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "father_name": {
+      "ne": "हरि प्रसाद न्यौपाने",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "गुल्मी छत्रकोट गाउँपालिका पोखरी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336642,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 1799,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 2
+  }
+}

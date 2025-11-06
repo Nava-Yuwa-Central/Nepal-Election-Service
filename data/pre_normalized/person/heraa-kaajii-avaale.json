@@ -1,0 +1,84 @@
+{
+  "slug": "heraa-kaajii-avaale",
+  "names": [
+    {
+      "ne": "हेरा काजी अवाले",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2027.03.15",
+    "district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "district_code": 28,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "father_name": {
+      "ne": "नन्द लाल अवाले",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "नानी  अवाले",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ललितपुर ललितपुर महानगरपालिका भिन्द्योलाछी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335930,
+    "party_id": 0,
+    "symbol_id": 1006,
+    "serial_no": 1292,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्यामेरा",
+      "en": ""
+    },
+    "votes_received": 70
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "mn-bhaadur-drlaamii",
+  "names": [
+    {
+      "ne": "मन बहादुर दर्लामी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.01.14",
+    "district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "district_code": 43,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "father_name": {
+      "ne": "दिल बहादुर दर्लामी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रेखा  दर्लामी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "High School",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पाल्पा माथागढी गाउँपालिका खानीछाप",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334142,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 1826,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 1604
+  }
+}

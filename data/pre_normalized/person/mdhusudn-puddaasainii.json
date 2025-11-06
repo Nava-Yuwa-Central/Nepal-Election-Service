@@ -1,0 +1,82 @@
+{
+  "slug": "mdhusudn-puddaasainii",
+  "names": [
+    {
+      "ne": "मधुसुदन पुडासैनी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2033.02.12",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "भिम प्रसाद पुडासैनी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जानकी  मुडभरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. कृषि तथा पर्यटन व्यवसायी\n२. बैकिङ्ग तथा सहकारी क्षेत्रको सहभागिता\n३. रंगमञ्‍च तथा फिल्मी क्षेत्रको सहभागिता\n४. समाज सेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "श्री आदर्श उच्च मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं कागेश्वरी मनोहरा नगरपालिका सत्‍याटार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333937,
+    "party_id": 0,
+    "symbol_id": 92,
+    "serial_no": 1014,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "साइकल",
+      "en": ""
+    },
+    "votes_received": 43
+  }
+}

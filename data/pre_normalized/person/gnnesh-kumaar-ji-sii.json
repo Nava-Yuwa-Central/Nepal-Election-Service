@@ -1,0 +1,84 @@
+{
+  "slug": "gnnesh-kumaar-ji-sii",
+  "names": [
+    {
+      "ne": "गणेश कुमार जि सी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 57,
+    "dob_bs": "2022.05.03",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "गोपाल बहादुर जि सी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सिता  जि सी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु शिवराज नगरपालिका चन्द्रौटा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334658,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 2011,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 8
+  }
+}

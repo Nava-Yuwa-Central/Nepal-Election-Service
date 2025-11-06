@@ -1,0 +1,84 @@
+{
+  "slug": "snjit-kumaar-saah",
+  "names": [
+    {
+      "ne": "स‌ंजित कुमार साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 35,
+    "dob_bs": "2044.04.14",
+    "district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "district_code": 20,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "father_name": {
+      "ne": "इन्द्रदेव साह सुडी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Singapore",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा गणेशमान चारनाथ नगरपालिका गोदार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337692,
+    "party_id": 0,
+    "symbol_id": 1034,
+    "serial_no": 683,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "जोडी चप्पल",
+      "en": ""
+    },
+    "votes_received": 7
+  }
+}

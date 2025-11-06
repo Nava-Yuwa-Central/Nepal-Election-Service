@@ -1,0 +1,82 @@
+{
+  "slug": "vidyaa-dev-joshii",
+  "names": [
+    {
+      "ne": "विद्या देव जोशी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2030.11.19",
+    "district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "district_code": 75,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "चन्द्र देव जोशी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "हेमा  जोशी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका सूर्य विक्रम ज्ञवाली मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338039,
+    "party_id": 0,
+    "symbol_id": 2324,
+    "serial_no": 2356,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता प्रगतिशिल पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कोदालो बोकेको किसान",
+      "en": ""
+    },
+    "votes_received": 103
+  }
+}

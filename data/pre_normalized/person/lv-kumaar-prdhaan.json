@@ -1,0 +1,84 @@
+{
+  "slug": "lv-kumaar-prdhaan",
+  "names": [
+    {
+      "ne": "लव कुमार प्रधान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2045.06.01",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "नागेन्द्र  प्रधान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "व्यापारी र समाजिक अभिनता भएको।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जे.एस.म.ब.क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा लहान नगरपालिका मटियर्वा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335899,
+    "party_id": 0,
+    "symbol_id": 1006,
+    "serial_no": 528,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्यामेरा",
+      "en": ""
+    },
+    "votes_received": 12
+  }
+}

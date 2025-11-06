@@ -1,0 +1,84 @@
+{
+  "slug": "mojiib-ali-muslmaan",
+  "names": [
+    {
+      "ne": "मोजीब अलि मुसलमान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 38,
+    "dob_bs": "2040.07.13",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "सिपारस अली मुसलमान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "छबि प्रभा अर्याल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "रुपन्देही क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही सिद्धार्थनगर नगरपालिका कठौतिया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336539,
+    "party_id": 0,
+    "symbol_id": 13,
+    "serial_no": 1917,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घर",
+      "en": ""
+    },
+    "votes_received": 551
+  }
+}

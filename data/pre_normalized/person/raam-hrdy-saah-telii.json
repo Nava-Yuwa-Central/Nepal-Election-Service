@@ -1,0 +1,84 @@
+{
+  "slug": "raam-hrdy-saah-telii",
+  "names": [
+    {
+      "ne": "राम हृदय साह तेली",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2032.06.13",
+    "district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "district_code": 20,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "father_name": {
+      "ne": "राजेश्वर  साह तेली",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "निर्माला देवी साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "ICOM",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा जनकपुरधाम उपमहानगरपालिका मिथिला नगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333220,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 713,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 68
+  }
+}

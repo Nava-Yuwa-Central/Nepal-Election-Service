@@ -1,0 +1,84 @@
+{
+  "slug": "krssnn-bhaadur-sejuvaal",
+  "names": [
+    {
+      "ne": "कृष्‍ण बहादुर सेजुवाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 55,
+    "dob_bs": "2024.01.11",
+    "district": {
+      "ne": "मुगु",
+      "en": "Mugu",
+      "slug": "mugu"
+    },
+    "district_code": 58,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "मुगु",
+      "en": "Mugu",
+      "slug": "mugu"
+    },
+    "father_name": {
+      "ne": "राजमल  सेजुवाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "नन्दा देवी सेजुवाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मुगु छायाँनाथ रारा नगरपालिका रोकायावाडा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339160,
+    "party_id": 0,
+    "symbol_id": 1034,
+    "serial_no": 2126,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "जोडी चप्पल",
+      "en": ""
+    },
+    "votes_received": 67
+  }
+}

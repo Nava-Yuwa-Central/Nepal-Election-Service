@@ -1,0 +1,84 @@
+{
+  "slug": "krssnn-prsaad-gautm",
+  "names": [
+    {
+      "ne": "कृष्ण प्रसाद गौतम",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 31,
+    "dob_bs": "2047.11.15",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "गोबिन्द प्रसाद गौतम",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "तारा  थापा गौतम",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा अर्जुनधारा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338001,
+    "party_id": 0,
+    "symbol_id": 2292,
+    "serial_no": 81,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनसमाजवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पाँचकुने तारा",
+      "en": ""
+    },
+    "votes_received": 99
+  }
+}

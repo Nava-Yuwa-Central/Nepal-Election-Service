@@ -1,0 +1,82 @@
+{
+  "slug": "sroj-buddhaathokii",
+  "names": [
+    {
+      "ne": "सरोज बुढाथोकी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2044.11.14",
+    "district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "district_code": 24,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "इन्द्र बहादुर बुढाथोकी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "नानु  सिंखडा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धादिङ्ग गङ्गाजमुना गाउँपालिका दाङसिंङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338582,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 928,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 52
+  }
+}

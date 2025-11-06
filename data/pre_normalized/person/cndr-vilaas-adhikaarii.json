@@ -1,0 +1,83 @@
+{
+  "slug": "cndr-vilaas-adhikaarii",
+  "names": [
+    {
+      "ne": "चन्द्र विलास अधिकारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 32,
+    "dob_bs": "2047.06.28",
+    "district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "district_code": 35,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "लमजुंग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "श्रीभद्र  अधिकारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "HSEB",
+      "en": ""
+    },
+    "address": {
+      "ne": "चितवन भरतपुर महानगरपालिका रमाईलो चोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334539,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 1651,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 62
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "pnii-laal-saah",
+  "names": [
+    {
+      "ne": "पनी लाल साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2035.06.07",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "जंग बहादुर साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सिकिल देवी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट परोहा नगरपालिका भेडियाही",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337258,
+    "party_id": 0,
+    "symbol_id": 315,
+    "serial_no": 1435,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मुढा",
+      "en": ""
+    },
+    "votes_received": 12
+  }
+}

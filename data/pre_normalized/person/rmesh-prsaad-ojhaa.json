@@ -1,0 +1,84 @@
+{
+  "slug": "rmesh-prsaad-ojhaa",
+  "names": [
+    {
+      "ne": "रमेश प्रसाद ओझा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.01.06",
+    "district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "district_code": 7,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "father_name": {
+      "ne": "चन्द्र प्रसाद ओझा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पर्मिला कुमारी बराल (ओझा)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "भोजपुर भोजपुर नगरपालिका भुकुटी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335082,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 175,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 252
+  }
+}

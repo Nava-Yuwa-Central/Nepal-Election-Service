@@ -1,0 +1,83 @@
+{
+  "slug": "lvlii-thaapaa",
+  "names": [
+    {
+      "ne": "लवली थापा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 38,
+    "dob_bs": "2040.08.28",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "हरि बहादुर थापा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "नर्थ सिन्चुवान मेडिकल कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं टोखा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335839,
+    "party_id": 0,
+    "symbol_id": 1026,
+    "serial_no": 1100,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेश्नलिष्ट पिपल्स पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लाटोकोसेरो",
+      "en": ""
+    },
+    "votes_received": 29
+  }
+}

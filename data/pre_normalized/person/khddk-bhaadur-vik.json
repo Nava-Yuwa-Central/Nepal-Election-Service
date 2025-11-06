@@ -1,0 +1,84 @@
+{
+  "slug": "khddk-bhaadur-vik",
+  "names": [
+    {
+      "ne": "खड्क बहादुर वि.क",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 50,
+    "dob_bs": "2029.03.23",
+    "district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "district_code": 40,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "father_name": {
+      "ne": "छविलाल  वि.क",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "माया  वि.क",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "तनहुँ म्याग्दे गाउँपालिका माझिलाङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337627,
+    "party_id": 0,
+    "symbol_id": 2292,
+    "serial_no": 1763,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनसमाजवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पाँचकुने तारा",
+      "en": ""
+    },
+    "votes_received": 84
+  }
+}

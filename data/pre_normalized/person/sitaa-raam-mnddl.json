@@ -1,0 +1,84 @@
+{
+  "slug": "sitaa-raam-mnddl",
+  "names": [
+    {
+      "ne": "सिता राम मंडल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 55,
+    "dob_bs": "2024.04.15",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "father_name": {
+      "ne": "असर्फि मंडल खतवे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "फूलो देवी मंडल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सप्तरी शम्भुनाथ  नगरपालिका जीतपुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333222,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 487,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 69
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "sudiip-nrsinh-raannaa",
+  "names": [
+    {
+      "ne": "सुदीप नरसिंह राणा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 58,
+    "dob_bs": "2021.01.07",
+    "district": {
+      "ne": "बाँके",
+      "en": "Banke",
+      "slug": "banke"
+    },
+    "district_code": 65,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "बाँके",
+      "en": "Banke",
+      "slug": "banke"
+    },
+    "father_name": {
+      "ne": "सुदर्शन नरसिंह राणा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पुनम  राणा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "High School",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बाँके नेपालगंज उपमहानगरपालिका गगनगंज",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338073,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 2192,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 4403
+  }
+}

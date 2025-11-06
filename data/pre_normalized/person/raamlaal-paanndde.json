@@ -1,0 +1,83 @@
+{
+  "slug": "raamlaal-paanndde",
+  "names": [
+    {
+      "ne": "रामलाल पाण्डे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 50,
+    "dob_bs": "2029.02.15",
+    "district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "district_code": 42,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "अर्घाखांची",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "चन्द्रमणी  पाण्डे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सिता  पाण्डे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "शिक्षण, पत्रकारिता, सहकारी, योग तथा आयुर्वेद, सामाजिक अभियन्ता",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्व विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "गुल्मी रेसुङ्गा नगरपालिका हस्पिटल रोड",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333695,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 1805,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 173
+  }
+}

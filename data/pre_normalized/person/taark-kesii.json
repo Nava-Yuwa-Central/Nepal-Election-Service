@@ -1,0 +1,83 @@
+{
+  "slug": "taark-kesii",
+  "names": [
+    {
+      "ne": "तारक के.सी.",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 33,
+    "dob_bs": "2046.03.29",
+    "district": {
+      "ne": "रुकुम पश्चिम",
+      "en": "Western Rukum",
+      "slug": "western-rukum"
+    },
+    "district_code": 78,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "पूर्णबहादुर  के.सी.",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "T.U.",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुकुम पश्चिम बाँफिकोट गाउँपालिका नेपाने",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338146,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 2408,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 3567
+  }
+}

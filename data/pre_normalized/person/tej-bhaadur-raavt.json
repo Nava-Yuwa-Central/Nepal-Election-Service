@@ -1,0 +1,84 @@
+{
+  "slug": "tej-bhaadur-raavt",
+  "names": [
+    {
+      "ne": "तेज बहादुर रावत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 28,
+    "dob_bs": "2050.12.24",
+    "district": {
+      "ne": "हुम्ला",
+      "en": "Humla",
+      "slug": "humla"
+    },
+    "district_code": 61,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "हुम्ला",
+      "en": "Humla",
+      "slug": "humla"
+    },
+    "father_name": {
+      "ne": "देवजन  रावत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "हुम्ला सर्केगाड गाउँपालिका मिरागाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339172,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2142,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 378
+  }
+}

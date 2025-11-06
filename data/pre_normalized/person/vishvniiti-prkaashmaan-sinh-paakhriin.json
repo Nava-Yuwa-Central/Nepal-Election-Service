@@ -1,0 +1,84 @@
+{
+  "slug": "vishvniiti-prkaashmaan-sinh-paakhriin",
+  "names": [
+    {
+      "ne": "विश्‍वनीति प्रकाशमान सिंह पाख्रीन",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 51,
+    "dob_bs": "2028.06.28",
+    "district": {
+      "ne": "दोलखा",
+      "en": "Dolakha",
+      "slug": "dolakha"
+    },
+    "district_code": 17,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "दोलखा",
+      "en": "Dolakha",
+      "slug": "dolakha"
+    },
+    "father_name": {
+      "ne": "भक्त बहादुर तमाङग",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मसली  तमाङग",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "समाजसेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Jiri Uchha Ma. Vi.",
+      "en": ""
+    },
+    "address": {
+      "ne": "दोलखा जिरी  नगरपालिका होसिङ्गा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334995,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 601,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 317
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "kuntii-devii-pokhrelupaadhyaay",
+  "names": [
+    {
+      "ne": "कुन्ती देवी पोखरेल(उपाध्याय)",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 35,
+    "dob_bs": "2043.12.20",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "वालकृष्ण  पोखरेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राजेन्द्र प्रसाद पण्डित(उपाध्याय)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नाकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. समाजसेवी \n२. उद्यमी",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका वावुराम आचार्य सडक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336125,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 996,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 11024
+  }
+}

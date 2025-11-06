@@ -1,0 +1,83 @@
+{
+  "slug": "jgnnaath-devkottaa",
+  "names": [
+    {
+      "ne": "जगन्नाथ देवकोटा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 66,
+    "dob_bs": "2012.10.17",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "father_name": {
+      "ne": "बृहस्पति  देवकोटा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लक्ष्मी  देवकोटा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं गोकर्णेश्वर नगरपालिका दक्षिणढोका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333805,
+    "party_id": 0,
+    "symbol_id": 2317,
+    "serial_no": 1041,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "खरायो",
+      "en": ""
+    },
+    "votes_received": 17
+  }
+}

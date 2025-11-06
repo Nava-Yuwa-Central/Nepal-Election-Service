@@ -1,0 +1,84 @@
+{
+  "slug": "min-naath-debkottaa",
+  "names": [
+    {
+      "ne": "मिन नाथ देबकोटा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 57,
+    "dob_bs": "2022.01.06",
+    "district": {
+      "ne": "रसुवा",
+      "en": "Rasuwa",
+      "slug": "rasuwa"
+    },
+    "district_code": 23,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "रसुवा",
+      "en": "Rasuwa",
+      "slug": "rasuwa"
+    },
+    "father_name": {
+      "ne": "ठाकुर प्रसाद  देबकोटा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सरस्वती  न्यौपाने",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रसुवा कालिका गाउँपालिका धुसेनी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337440,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 899,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 165
+  }
+}

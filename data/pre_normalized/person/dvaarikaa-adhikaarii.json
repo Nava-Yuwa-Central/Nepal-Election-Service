@@ -1,0 +1,82 @@
+{
+  "slug": "dvaarikaa-adhikaarii",
+  "names": [
+    {
+      "ne": "द्वारिका अधिकारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.11.29",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "रामकृष्ण  अधिकारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं गोकर्णेश्वर नगरपालिका दक्षिणढोका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333538,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 1029,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 547
+  }
+}

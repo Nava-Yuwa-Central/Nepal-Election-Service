@@ -1,0 +1,84 @@
+{
+  "slug": "dev-bhaadur-hiskii",
+  "names": [
+    {
+      "ne": "देव बहादुर हिस्की",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2034.02.03",
+    "district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "district_code": 43,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "father_name": {
+      "ne": "देव बहादुर हिस्की",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "टोपाली कुमारी हिस्की",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका धुम्बाराही",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338451,
+    "party_id": 0,
+    "symbol_id": 2292,
+    "serial_no": 1830,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनसमाजवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पाँचकुने तारा",
+      "en": ""
+    },
+    "votes_received": 117
+  }
+}

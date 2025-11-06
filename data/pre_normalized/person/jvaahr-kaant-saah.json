@@ -1,0 +1,84 @@
+{
+  "slug": "jvaahr-kaant-saah",
+  "names": [
+    {
+      "ne": "जवाहर कान्त साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2020.02.02",
+    "district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "district_code": 21,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "father_name": {
+      "ne": "मुरत लाल साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मंजु देवी साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "विहार विश्वविद्यालय पटना भारत",
+      "en": ""
+    },
+    "address": {
+      "ne": "महोत्तरी लोहरपट्टी नगरपालिका लोहारपट्टी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333313,
+    "party_id": 0,
+    "symbol_id": 1011,
+    "serial_no": 786,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ग्यास सिलिन्डर",
+      "en": ""
+    },
+    "votes_received": 115
+  }
+}

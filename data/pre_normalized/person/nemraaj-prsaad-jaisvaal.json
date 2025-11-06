@@ -1,0 +1,84 @@
+{
+  "slug": "nemraaj-prsaad-jaisvaal",
+  "names": [
+    {
+      "ne": "नेमराज प्रसाद जैसवाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 56,
+    "dob_bs": "2022.10.17",
+    "district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "district_code": 33,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "सत्‍य देव प्रसाद जैसवाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विदयामुनी  पटेल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा प्रसौनी गाउँपालिक प्रसौनी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337539,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 1544,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 38
+  }
+}

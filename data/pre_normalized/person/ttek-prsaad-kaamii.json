@@ -1,0 +1,84 @@
+{
+  "slug": "ttek-prsaad-kaamii",
+  "names": [
+    {
+      "ne": "टेक प्रसाद कामी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 55,
+    "dob_bs": "2023.09.24",
+    "district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "district_code": 50,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "father_name": {
+      "ne": "अमरु  कामी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "फूलमता  कामी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बागलुङ ढोरपाटन नगरपालिका सुनारथोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339196,
+    "party_id": 0,
+    "symbol_id": 2147,
+    "serial_no": 2035,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल दलित पार्टी(एकल चुनाव चिन्ह)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गितार",
+      "en": ""
+    },
+    "votes_received": 223
+  }
+}

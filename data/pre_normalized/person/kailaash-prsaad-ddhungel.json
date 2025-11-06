@@ -1,0 +1,84 @@
+{
+  "slug": "kailaash-prsaad-ddhungel",
+  "names": [
+    {
+      "ne": "कैलाश प्रसाद ढुंगेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2017.06.11",
+    "district": {
+      "ne": "रामेछाप",
+      "en": "Ramechap",
+      "slug": "ramechap"
+    },
+    "district_code": 18,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "रामेछाप",
+      "en": "Ramechap",
+      "slug": "ramechap"
+    },
+    "father_name": {
+      "ne": "इन्द्र प्रसाद ढुंगेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राधा  ढुंगेल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क. दुग्द बिकाश वोर्डको कार्यकारि निर्देशक २०७२-चैत्र देखि ०७४ असोज सम्म।\nख. बागमति प्रदेश सरकारको आर्थिक मामिला तथा योजना मन्त्री\nग. जिबिस समितिको सभापति रामेछाप\nघ.सुकुम्वासी समस्या समाधान आयोग दोलखा रामेछाप",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रि.बि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "रामेछाप खाँडादेवी गाउँपालिका अमलवोटे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334251,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 617,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 30730
+  }
+}

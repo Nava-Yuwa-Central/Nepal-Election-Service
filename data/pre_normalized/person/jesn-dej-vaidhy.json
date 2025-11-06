@@ -1,0 +1,83 @@
+{
+  "slug": "jesn-dej-vaidhy",
+  "names": [
+    {
+      "ne": "जेसन देज वैध्य",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2032.02.10",
+    "district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "district_code": 28,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "जय देव वैध्य",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मेरिना  वैध्य",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ललितपुर ललितपुर महानगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333494,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 1308,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 360
+  }
+}

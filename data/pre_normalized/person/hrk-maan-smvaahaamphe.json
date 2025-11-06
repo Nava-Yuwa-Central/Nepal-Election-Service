@@ -1,0 +1,82 @@
+{
+  "slug": "hrk-maan-smvaahaamphe",
+  "names": [
+    {
+      "ne": "हर्क मान सम्वाहाम्फे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 65,
+    "dob_bs": "2013.08.13",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "पाँचथर",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "मटन ध्वज सम्वाहाम्फे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कृष्ण कुमारी लिङ्गदेन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग मिक्लाजुङ गाउँपालिका डाङडुङे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338688,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 192,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 711
+  }
+}

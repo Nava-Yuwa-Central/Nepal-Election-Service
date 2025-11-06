@@ -1,0 +1,84 @@
+{
+  "slug": "icchaa-vhaadur-vaagle",
+  "names": [
+    {
+      "ne": "इच्छा वहादुर वाग्ले",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 66,
+    "dob_bs": "2013.01.02",
+    "district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "district_code": 33,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "ओखलढुंगा",
+      "en": "Okhaldhunga",
+      "slug": "okhaldhunga"
+    },
+    "father_name": {
+      "ne": "चन्द्र वहादुर वाग्ले",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुसिला  वाग्ले",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा जीतपुरसिमरा उपमहानगरपालिका बजनी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338401,
+    "party_id": 0,
+    "symbol_id": 2347,
+    "serial_no": 1533,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "चापाकल",
+      "en": ""
+    },
+    "votes_received": 5542
+  }
+}

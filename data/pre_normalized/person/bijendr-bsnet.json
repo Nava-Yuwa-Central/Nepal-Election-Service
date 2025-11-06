@@ -1,0 +1,82 @@
+{
+  "slug": "bijendr-bsnet",
+  "names": [
+    {
+      "ne": "बिजेन्द्र बस्नेत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2043.04.03",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "राजेन्द्र  बस्नेत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C. पास",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. निर्माण व्यवसायी",
+      "en": ""
+    },
+    "institute": {
+      "ne": "मनकामना मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका सरस्वती माता मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338198,
+    "party_id": 0,
+    "symbol_id": 2448,
+    "serial_no": 1009,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "पुनर्जागरण पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "बलिरहेको मैनबत्ती",
+      "en": ""
+    },
+    "votes_received": 68
+  }
+}

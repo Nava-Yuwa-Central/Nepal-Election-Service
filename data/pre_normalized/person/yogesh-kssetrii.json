@@ -1,0 +1,84 @@
+{
+  "slug": "yogesh-kssetrii",
+  "names": [
+    {
+      "ne": "योगेश क्षेत्री",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 30,
+    "dob_bs": "2048.08.04",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "यम बहादुर भाट क्षेत्री",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "विभिन्न संघ सस्थामा काम गरेको",
+      "en": ""
+    },
+    "institute": {
+      "ne": "होराईजन उ.मा.वि. सिद्धिपुर क.ब.",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु बाणगंगा नगरपालिका चप्परगाँउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334128,
+    "party_id": 0,
+    "symbol_id": 1004,
+    "serial_no": 1981,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हेलमेट",
+      "en": ""
+    },
+    "votes_received": 19
+  }
+}

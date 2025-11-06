@@ -1,0 +1,84 @@
+{
+  "slug": "vissnnu-praajulii",
+  "names": [
+    {
+      "ne": "विष्णु पराजुली",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.10.16",
+    "district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "district_code": 40,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "father_name": {
+      "ne": "शालिक राम पराजुली",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शर्मीला  पराजुली",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "तनहुँ व्यास नगरपालिका वाहुनगाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333898,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 1760,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 582
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "vinod-mnnii-bhttttraaii",
+  "names": [
+    {
+      "ne": "विनोद मणी भट्टराई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.02.28",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "टंक प्रसाद भट्टराई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राधा  बस्नेत",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नाकोत्तर अंग्र्जी साहित्य,स्नाकोत्तर राजनितिक शास्त्र",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग रतुवामाई नगरपालिका सिवालय",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333794,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 205,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 1457
+  }
+}

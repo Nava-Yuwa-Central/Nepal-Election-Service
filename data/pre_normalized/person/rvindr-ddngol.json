@@ -1,0 +1,84 @@
+{
+  "slug": "rvindr-ddngol",
+  "names": [
+    {
+      "ne": "रविन्द्र डंगोल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 35,
+    "dob_bs": "2043.10.28",
+    "district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "district_code": 25,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "father_name": {
+      "ne": "शिव बहादुर डंगोल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "निता  श्रेष्ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Amrit Campus",
+      "en": ""
+    },
+    "address": {
+      "ne": "नुवाकोट लिखु गाउँपालिका थानसिङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336319,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 944,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 116
+  }
+}

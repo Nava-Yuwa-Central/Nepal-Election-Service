@@ -1,0 +1,94 @@
+{
+  "actor": {
+    "id": "actor:location-np-importer",
+    "name": "Location NP Importer",
+    "slug": "location-np-importer"
+  },
+  "change_description": "Imported from Nepal administrative map data",
+  "created_at": "2025-11-06 03:16:16.583930",
+  "entity_or_relationship_id": "entity:location/rural_municipality/dhaulagiri-rural-municipality",
+  "id": "version:entity:location/rural_municipality/dhaulagiri-rural-municipality:1",
+  "snapshot": {
+    "administrative_level": 3,
+    "area": null,
+    "attributes": {
+      "sys:area": 1037.0
+    },
+    "attributions": [
+      {
+        "details": {
+          "en": {
+            "provenance": "imported",
+            "value": "Imported on 2025-11-05"
+          },
+          "ne": null
+        },
+        "title": {
+          "en": {
+            "provenance": "imported",
+            "value": "GitHub.com/sagautam5/local-states-nepal"
+          },
+          "ne": null
+        }
+      }
+    ],
+    "contacts": null,
+    "created_at": "2025-11-06 03:16:16.583930",
+    "description": null,
+    "id": "entity:location/rural_municipality/dhaulagiri-rural-municipality",
+    "identifiers": [
+      {
+        "scheme": "website",
+        "url": null,
+        "value": "http://www.dhawalagirimun.gov.np/"
+      }
+    ],
+    "lat": null,
+    "lng": null,
+    "location_type": "rural_municipality",
+    "misspelled_names": null,
+    "names": [
+      {
+        "en": {
+          "first": null,
+          "full": "Dhaulagiri Rural Municipality",
+          "last": null,
+          "middle": null,
+          "prefix": null,
+          "suffix": null
+        },
+        "kind": "PRIMARY",
+        "ne": {
+          "first": null,
+          "full": "धवलागिरी गाउपालिका",
+          "last": null,
+          "middle": null,
+          "prefix": null,
+          "suffix": null
+        }
+      }
+    ],
+    "parent": "entity:location/district/myagdi",
+    "pictures": null,
+    "short_description": null,
+    "slug": "dhaulagiri-rural-municipality",
+    "sub_type": "rural_municipality",
+    "tags": null,
+    "type": "location",
+    "version_summary": {
+      "actor": {
+        "id": "actor:location-np-importer",
+        "name": "Location NP Importer",
+        "slug": "location-np-importer"
+      },
+      "change_description": "Imported from Nepal administrative map data",
+      "created_at": "2025-11-06 03:16:16.583930",
+      "entity_or_relationship_id": "entity:location/rural_municipality/dhaulagiri-rural-municipality",
+      "id": "version:entity:location/rural_municipality/dhaulagiri-rural-municipality:1",
+      "type": "ENTITY",
+      "version_number": 1
+    }
+  },
+  "type": "ENTITY",
+  "version_number": 1
+}

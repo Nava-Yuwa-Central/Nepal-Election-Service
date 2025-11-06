@@ -1,0 +1,84 @@
+{
+  "slug": "siitaa-paukhrel",
+  "names": [
+    {
+      "ne": "सीता पौखरेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 47,
+    "dob_bs": "2032.05.16",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "दिर्घ नारायण पोखरेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विश्वनाथ  साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "टि.यु.",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा गोलबजार नगरपालिका निपनियाँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335646,
+    "party_id": 0,
+    "symbol_id": 2454,
+    "serial_no": 571,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पोते सहितको तिलहरी",
+      "en": ""
+    },
+    "votes_received": 19
+  }
+}

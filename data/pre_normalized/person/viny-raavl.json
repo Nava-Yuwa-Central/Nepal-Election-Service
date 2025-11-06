@@ -1,0 +1,83 @@
+{
+  "slug": "viny-raavl",
+  "names": [
+    {
+      "ne": "विनय रावल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2033.10.16",
+    "district": {
+      "ne": "बर्दिया",
+      "en": "Bardiya",
+      "slug": "bardiya"
+    },
+    "district_code": 66,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "तिलक  रावल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सृष्‍टि  राणा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "बर्दियाको हरेक सामाजिक, राजनितिक उत्तरदायित्व बहन गरेको। बर्दियाको कला संस्कृतिको क्षेत्रमा सुधार तथा संरक्षणका लागी पहल गरेको । बर्दियाको विकास निर्माण शिक्षा स्वास्थ्य क्षेत्रमा सुधारका लागी प्रयास गरेको । बर्दियाको कृषि र पर्यटनलाई सुधारका लागी दशकौ देखि प्रयास गरेको ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "किलिरेण्डेन बिजनेश स्कुल सिड्नी अस्ट्रेलिया । स्वइस स्कुल अफ म्यानेजमेन्ट स्विट्जरल्या्ण्ड",
+      "en": ""
+    },
+    "address": {
+      "ne": "बर्दिया ठाकुरबाबा नगरपालिका सतघरवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333385,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2228,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 13292
+  }
+}

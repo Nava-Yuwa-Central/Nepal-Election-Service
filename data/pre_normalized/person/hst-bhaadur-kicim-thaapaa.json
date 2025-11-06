@@ -1,0 +1,84 @@
+{
+  "slug": "hst-bhaadur-kicim-thaapaa",
+  "names": [
+    {
+      "ne": "हस्त बहादुर किचिम थापा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 70,
+    "dob_bs": "2009.07.05",
+    "district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "district_code": 40,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "father_name": {
+      "ne": "बेन  किचिम थापा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विष्णु माया थापा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "प्राथमिक तह",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "लक्ष्मी मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "तनहुँ आँबुखैरेनी गाउँपालिका सत्रसय",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335390,
+    "party_id": 0,
+    "symbol_id": 13,
+    "serial_no": 1747,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घर",
+      "en": ""
+    },
+    "votes_received": 301
+  }
+}

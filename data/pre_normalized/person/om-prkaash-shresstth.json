@@ -1,0 +1,84 @@
+{
+  "slug": "om-prkaash-shresstth",
+  "names": [
+    {
+      "ne": "ओम प्रकाश श्रेष्ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2045.03.13",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "भरत बहादुर श्रेष्ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "सुष्मा कोईरला मेमोरियल ईन्जिनियरिङ्ग कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा गोलबजार नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334575,
+    "party_id": 0,
+    "symbol_id": 1006,
+    "serial_no": 562,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्यामेरा",
+      "en": ""
+    },
+    "votes_received": 158
+  }
+}

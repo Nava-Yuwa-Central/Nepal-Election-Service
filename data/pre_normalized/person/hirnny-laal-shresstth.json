@@ -1,0 +1,84 @@
+{
+  "slug": "hirnny-laal-shresstth",
+  "names": [
+    {
+      "ne": "हिरण्य लाल श्रेष्ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 64,
+    "dob_bs": "2014.10.21",
+    "district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "district_code": 19,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "father_name": {
+      "ne": "प्रेम लाल श्रेष्ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "चन्द्र कुमारी श्रेष्ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "श्री भवानी उ.मा.नि. भिमस्थान सिन्धुली",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुली तिनपाटन गाउँपालिका भारागाउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337268,
+    "party_id": 0,
+    "symbol_id": 2327,
+    "serial_no": 647,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी मार्क्सवादी (पुष्पलाल)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गैंती",
+      "en": ""
+    },
+    "votes_received": 77
+  }
+}

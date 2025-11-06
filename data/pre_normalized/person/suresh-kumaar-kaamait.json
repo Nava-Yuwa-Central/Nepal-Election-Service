@@ -1,0 +1,84 @@
+{
+  "slug": "suresh-kumaar-kaamait",
+  "names": [
+    {
+      "ne": "सुरेश कुमार कामैत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 28,
+    "dob_bs": "2051.02.27",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "राजेश्वर  कामैत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "- - -",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "ballb",
+      "en": ""
+    },
+    "experience": {
+      "ne": "टेकनिसियन",
+      "en": ""
+    },
+    "institute": {
+      "ne": "नेशनल ल कलेज।",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा लहान नगरपालिका लहान",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336807,
+    "party_id": 0,
+    "symbol_id": 2305,
+    "serial_no": 515,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मौलिक जरोकिलो पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "किबोर्ड सहितको कम्प्युटर",
+      "en": ""
+    },
+    "votes_received": 168
+  }
+}

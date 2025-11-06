@@ -1,0 +1,84 @@
+{
+  "slug": "rohit-kumaar-dulaal",
+  "names": [
+    {
+      "ne": "रोहित कुमार दुलाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.08.21",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "father_name": {
+      "ne": "दयाराम  दुलाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पुण्यकला  दुलाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी ईटहरी उपमहानगरपालिका लक्ष्मि नारायण",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338222,
+    "party_id": 0,
+    "symbol_id": 2305,
+    "serial_no": 326,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मौलिक जरोकिलो पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "किबोर्ड सहितको कम्प्युटर",
+      "en": ""
+    },
+    "votes_received": 141
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "viirendraa-kumaarii-cnd",
+  "names": [
+    {
+      "ne": "वीरेन्द्रा कुमारी चन्द",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 45,
+    "dob_bs": "2034.03.20",
+    "district": {
+      "ne": "सुर्खेत",
+      "en": "Surkhet",
+      "slug": "surkhet"
+    },
+    "district_code": 64,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "दैलेख",
+      "en": "Dailekh",
+      "slug": "dailekh"
+    },
+    "father_name": {
+      "ne": "केशर वहादुर चन्द",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "वीरेन्द्र वहादुर शाही",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुर्खेत बीरेन्द्रनगर नगरपालिका चिसापानी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338208,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 2176,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 264
+  }
+}

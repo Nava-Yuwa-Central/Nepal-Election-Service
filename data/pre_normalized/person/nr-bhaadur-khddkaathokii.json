@@ -1,0 +1,82 @@
+{
+  "slug": "nr-bhaadur-khddkaathokii",
+  "names": [
+    {
+      "ne": "नर बहादुर खड्काथोकी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 53,
+    "dob_bs": "2026.05.04",
+    "district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "district_code": 41,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "नन्दलाल  विश्वकर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जीत कुमारी खड्काथोकी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "12",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "स्याङ्जा वालिङ नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338586,
+    "party_id": 0,
+    "symbol_id": 2281,
+    "serial_no": 1784,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "एकीकृत शक्ति नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "त्रिशुल",
+      "en": ""
+    },
+    "votes_received": 154
+  }
+}

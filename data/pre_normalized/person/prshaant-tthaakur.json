@@ -1,0 +1,82 @@
+{
+  "slug": "prshaant-tthaakur",
+  "names": [
+    {
+      "ne": "प्रशान्त ठाकुर",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 38,
+    "dob_bs": "2040.11.21",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "विनोद कुमार ठाकुर",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "स्नातकोत्तर क्याम्पस दुई वर्ष अध्यापन\n८ वर्ष त्रि.वि.सम्बन्धन क्याम्पस प्रमुख भई कार्य गरेको ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग बुढीगंगा गाउँपालिका टंकी सिनवारी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335380,
+    "party_id": 0,
+    "symbol_id": 2324,
+    "serial_no": 287,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "6",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता प्रगतिशिल पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कोदालो बोकेको किसान",
+      "en": ""
+    },
+    "votes_received": 59
+  }
+}

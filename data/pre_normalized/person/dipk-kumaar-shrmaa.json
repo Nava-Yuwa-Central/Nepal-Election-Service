@@ -1,0 +1,82 @@
+{
+  "slug": "dipk-kumaar-shrmaa",
+  "names": [
+    {
+      "ne": "दिपक कुमार शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 55,
+    "dob_bs": "2024.05.22",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "ऋषि केशब शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मेनुका  शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "विभिन्न सामाजिक संघ संस्थाहरुमा नेतृत्वदायी भूमिकामा बसेर काम गरेको।\nयोगको प्रशिक्षक भै थुप्रै स्थान तथा व्यक्तिलाई योग ध्यान प्रशिक्षण गराएको।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका चण्डोल, वंशीधर मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337019,
+    "party_id": 0,
+    "symbol_id": 69,
+    "serial_no": 1095,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपालवाद",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तारापुञ्ज",
+      "en": ""
+    },
+    "votes_received": 68
+  }
+}

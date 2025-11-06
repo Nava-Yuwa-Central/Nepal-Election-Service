@@ -1,0 +1,84 @@
+{
+  "slug": "vidhyaannd-yaadv",
+  "names": [
+    {
+      "ne": "विध्यानन्द यादव",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 35,
+    "dob_bs": "2044.02.06",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "father_name": {
+      "ne": "लखन  यादव",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी गढी गाउँपालिका औरावनी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337751,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 363,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 3232
+  }
+}

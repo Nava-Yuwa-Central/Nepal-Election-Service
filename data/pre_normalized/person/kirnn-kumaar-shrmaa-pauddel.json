@@ -1,0 +1,83 @@
+{
+  "slug": "kirnn-kumaar-shrmaa-pauddel",
+  "names": [
+    {
+      "ne": "किरण कुमार शर्मा पौडेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 64,
+    "dob_bs": "2014.07.16",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "father_name": {
+      "ne": "काली प्रसाद शर्मा पौडेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जानुका शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं बुढानिलकण्ठ नगरपालिका जोरधारा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334269,
+    "party_id": 0,
+    "symbol_id": 69,
+    "serial_no": 978,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपालवाद",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तारापुञ्ज",
+      "en": ""
+    },
+    "votes_received": 19
+  }
+}

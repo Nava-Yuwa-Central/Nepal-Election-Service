@@ -1,0 +1,84 @@
+{
+  "slug": "hikmt-kuvnr",
+  "names": [
+    {
+      "ne": "हिकमत कुवँर",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 43,
+    "dob_bs": "2036.03.15",
+    "district": {
+      "ne": "अछाम",
+      "en": "Acham",
+      "slug": "acham"
+    },
+    "district_code": 68,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "अछाम",
+      "en": "Acham",
+      "slug": "acham"
+    },
+    "father_name": {
+      "ne": "हर्क बहादुर कुवँर",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लक्ष्मी कुमारी कुवँर",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "अछाम साफेबगर नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335954,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 2243,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 102
+  }
+}

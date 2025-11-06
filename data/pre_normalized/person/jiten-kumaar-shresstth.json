@@ -1,0 +1,84 @@
+{
+  "slug": "jiten-kumaar-shresstth",
+  "names": [
+    {
+      "ne": "जितेन कुमार श्रेष्ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 32,
+    "dob_bs": "2046.08.21",
+    "district": {
+      "ne": "रामेछाप",
+      "en": "Ramechap",
+      "slug": "ramechap"
+    },
+    "district_code": 18,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "रामेछाप",
+      "en": "Ramechap",
+      "slug": "ramechap"
+    },
+    "father_name": {
+      "ne": "तिर्च कुमार श्रेष्ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सोभा कुमारी श्रेष्ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सहकरी अनुभब",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रामेछाप मन्थली नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338798,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 627,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 138
+  }
+}

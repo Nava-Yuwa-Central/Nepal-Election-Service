@@ -1,0 +1,83 @@
+{
+  "slug": "suresh-kvaan",
+  "names": [
+    {
+      "ne": "सुरेश कवाँ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 33,
+    "dob_bs": "2045.07.06",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "विश्‍वराम  कवाँ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "MASTERS DEGREE",
+      "en": ""
+    },
+    "experience": {
+      "ne": "SOCIAL WORK",
+      "en": ""
+    },
+    "institute": {
+      "ne": "KATHMANDU UNIVERSITY",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर भक्तपुर नगरपालिका गोल्मढी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333208,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 211,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 38
+  }
+}

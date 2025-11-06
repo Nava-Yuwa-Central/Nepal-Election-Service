@@ -1,0 +1,83 @@
+{
+  "slug": "shibendr-kesii",
+  "names": [
+    {
+      "ne": "शिबेन्द्र के.सी.",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2027.05.04",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "केशर बहादुर के.सी.",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "प्रज्ञा  के.सी.",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही ईश्वरपुर नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334174,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 1052,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 231
+  }
+}

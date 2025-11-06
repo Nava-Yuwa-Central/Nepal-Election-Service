@@ -1,0 +1,83 @@
+{
+  "slug": "kul-bhaadur-limvu",
+  "names": [
+    {
+      "ne": "कुल बहादुर लिम्वु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 64,
+    "dob_bs": "2015.04.06",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "काजी मान लिम्वु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कुङगा डोमा लिम्वु",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "MBA",
+      "en": ""
+    },
+    "experience": {
+      "ne": "A. Commercial Pilot 43 yrs ATPL Licence\nB. Photography 48 yrs Diploma Photography\nC. (RNAC) NAC Managing Director 4 yrs\nD. NAC Director 6 yrs, NAPA President 10 yrs, NPS President 15 yrs etc.",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Kathmandu University",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका कैलाश मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335724,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 305,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 275
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "hit-kaajii-gurungg",
+  "names": [
+    {
+      "ne": "हित काजी गुरुङ्ग",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 58,
+    "dob_bs": "2021.04.29",
+    "district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "district_code": 39,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "father_name": {
+      "ne": "जक्‍त सिं गुरुङ्ग",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कास्की पोखरा महानगरपालिका घान्द्रुक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338546,
+    "party_id": 0,
+    "symbol_id": 2278,
+    "serial_no": 1731,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ढल्केको छाता",
+      "en": ""
+    },
+    "votes_received": 535
+  }
+}

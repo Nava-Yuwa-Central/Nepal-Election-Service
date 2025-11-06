@@ -1,17 +1,17 @@
 import asyncio
 import json
 import re
+import os
 from datetime import UTC, datetime
 from hashlib import md5
+from pathlib import Path
 
 import aiohttp
 from unidecode import unidecode
 
-from nes.core.models.base import Name
-from nes.core.models.entity import Person, PoliticalParty
-from nes.core.models.relationship import Relationship
-from nes.core.models.version import Actor, VersionSummary
-from nes.database.file_database import FileDatabase
+# Bilingual mapping utils
+from nes.core.utils.bilingual_attribute_lookup import map_bilingual_enum_value
+from nes.core.utils.location_lookup import map_bilingual_location
 
 ELECTION_URL = "https://result.election.gov.np/JSONFiles/ElectionResultCentral2079.txt"
 ATTRIBUTION = "Election Commission Nepal, २०७९ BS election results"
@@ -41,16 +41,16 @@ def slugify(name: str) -> str:
     slug = re.sub(r"[-\s]+", "-", slug).strip("-")
     return slug
 
-
 def make_slug_from(value: str, fallback_seed: str) -> str:
     s = slugify(value)
     return s if s else md5(fallback_seed.encode("utf-8")).hexdigest()[:12]
 
 
-async def ingest():
-    db = FileDatabase("entity-db")
-    actor = Actor(slug="election-importer", name="Election Results Importer")
-    await db.put_actor(actor)
+
+async def crawl_and_pre_normalize():
+    # Save to this directory
+    out_dir = Path("data/pre_normalized/person")
+    out_dir.mkdir(parents=True, exist_ok=True)
 
     # Fetch JSON with basic hardening
     async with aiohttp.ClientSession(
@@ -70,8 +70,6 @@ async def ingest():
             data = json.loads(text)
 
     created = 0
-    now = datetime.now(UTC)
-
     independent_aliases = {
         "",
         "स्वतन्त्र",
@@ -99,131 +97,112 @@ async def ingest():
             party_slug = make_slug_from(party_name_ne, f"party:{raw_party}")
 
         # Locations and misc
-        district = decode_nepali(clean_str(rec.get("DistrictName", "")))
-        state = decode_nepali(clean_str(rec.get("StateName", "")))
+        district_ne = decode_nepali(clean_str(rec.get("DistrictName", "")))
+        state_ne = decode_nepali(clean_str(rec.get("StateName", "")))
+        citizenship_district_ne = decode_nepali(clean_str(rec.get("CTZDIST", "")))
         votes = rec.get("TotalVoteReceived")
 
-        # Upsert Political Party
-        party_entity = PoliticalParty(
-            slug=party_slug,
-            names=[Name(kind="DEFAULT", value=party_name_ne, lang="ne")],
-            createdAt=now,
-            versionSummary=VersionSummary(
-                entityOrRelationshipId=f"entity:organization/political_party/{party_slug}",
-                type="ENTITY",
-                versionNumber=1,
-                actor=actor,
-                changeDescription="Imported from election results २०७९",
-                createdAt=now,
-            ),
-            attributes={
-                "sys:election_year": 2079,
-            },
-            attributions=[ATTRIBUTION],
-        )
-        await db.put_entity(party_entity)
-        version_party = VersionSummary.model_validate(
-            dict(
-                **party_entity.versionSummary.model_dump(),
-                snapshot=party_entity.model_dump(),
-                changes={},
-            ),
-            extra="ignore",
-        )
-        await db.put_version(version_party)
+        # Bilingual mappings
+        gender_ne = decode_nepali(clean_str(rec.get("Gender", "")))
+        gender_bi = map_bilingual_enum_value("gender", gender_ne)
+        # fallback if mapping fails
+        if not gender_bi:
+            gender_bi = {"ne": gender_ne, "en": ""}
 
-        # Build person attributes (rich set from commission file)
-        person_attrs = {
-            "sys:gender": decode_nepali(clean_str(rec.get("Gender", ""))),
-            "sys:age": rec.get("Age"),
-            "sys:political_party": party_name_ne,  # Nepali
-            "sys:political_party_slug": party_slug,  # ASCII key
-            "sys:symbol_id": rec.get("SymbolID"),
-            "sys:symbol_name": decode_nepali(clean_str(rec.get("SymbolName", ""))),
-            "sys:candidate_id": rec.get("CandidateID"),
-            "sys:district_code": rec.get("DistrictCd"),
-            "sys:district": district,
-            "sys:state_code": rec.get("State"),
-            "sys:state": state,
-            "sys:sc_constituency_id": rec.get("SCConstID"),
-            "sys:center_constituency_id": rec.get("CenterConstID"),
-            "sys:serial_no": rec.get("SerialNo"),
-            "sys:votes_received": votes,
-            "sys:rank": rec.get("Rank"),
-            "sys:remarks": decode_nepali(clean_str(rec.get("Remarks", ""))),
-            "sys:dob_bs": rec.get("DOB"),
-            "sys:citizenship_district": decode_nepali(
-                clean_str(rec.get("CTZDIST", ""))
-            ),
-            "sys:father_name": decode_nepali(clean_str(rec.get("FATHER_NAME", ""))),
-            "sys:spouse_name": decode_nepali(clean_str(rec.get("SPOUCE_NAME", ""))),
-            "sys:qualification": decode_nepali(clean_str(rec.get("QUALIFICATION", ""))),
-            "sys:experience": decode_nepali(clean_str(rec.get("EXPERIENCE", ""))),
-            "sys:institute": decode_nepali(clean_str(rec.get("NAMEOFINST", ""))),
-            "sys:address": decode_nepali(clean_str(rec.get("ADDRESS", ""))),
-            "sys:election_year": 2079,
+        # Locations (district, citizenship_district)
+        district_bi = map_bilingual_location(district_ne)
+        if not district_bi:
+            district_bi = {"ne": district_ne, "en": ""}
+        citizenship_district_bi = map_bilingual_location(citizenship_district_ne)
+        if not citizenship_district_bi:
+            citizenship_district_bi = {"ne": citizenship_district_ne, "en": ""}
+
+        # Party bilingual
+        party_bi = {"ne": party_name_ne, "en": ""}
+        # Symbol bilingual
+        symbol_name_ne = decode_nepali(clean_str(rec.get("SymbolName", "")))
+        symbol_bi = {"ne": symbol_name_ne, "en": ""}
+
+        # Extract lowest-level municipality or rural municipality from address
+        full_address_ne = decode_nepali(clean_str(rec.get("ADDRESS", "")))
+        # municipality_match = None
+        # for keyword in ["गाउँपालिका", "नगरपालिका"]:
+        #     idx = full_address_ne.find(keyword)
+        #     if idx != -1:
+        #         # Extract substring around keyword for mapping
+        #         # We extract up to 20 characters before and after keyword to get full name
+        #         start = max(0, idx - 20)
+        #         end = min(len(full_address_ne), idx + len(keyword) + 20)
+        #         candidate_substring = full_address_ne[start:end].strip()
+        #         # Try to map this substring
+        #         municipality_bi = map_bilingual_location(candidate_substring)
+        #         if municipality_bi:
+        #             municipality_match = municipality_bi
+        #             break
+        # if not municipality_match:
+        #     municipality_match = {"ne": "", "en": ""}
+        municipality_match = {"ne": full_address_ne, "en": ""}
+
+        # Build output structure with full mapping
+        # Updated state mapping to handle variants and store canonical Nepali name only
+        state_bi_raw = map_bilingual_enum_value("state", state_ne)
+        if state_bi_raw:
+            # Extract canonical Nepali name and English name
+            # If the mapping returns a list for 'ne', pick the first canonical name
+            ne_name = state_bi_raw.get("ne")
+            if isinstance(ne_name, list) and len(ne_name) > 0:
+                ne_name = ne_name[0]
+            state_bi = {"ne": ne_name, "en": state_bi_raw.get("en", "")}
+        else:
+            state_bi = {"ne": state_ne, "en": ""}
+
+        out_json = {
+            "slug": cand_slug,
+            "names": [{"ne": cand_name, "en": ""}],
+            "attributes": {
+                "gender": gender_bi,
+                "age": rec.get("Age"),
+                "dob_bs": decode_nepali(clean_str(rec.get("DOB", ""))),
+                "district": district_bi,
+                "district_code": rec.get("DistrictCd"),
+                "state": state_bi,
+                "state_code": rec.get("State"),
+                "citizenship_district": citizenship_district_bi,
+                "father_name": {"ne": decode_nepali(clean_str(rec.get("FATHER_NAME", ""))), "en": ""},
+                "spouse_name": {"ne": decode_nepali(clean_str(rec.get("SPOUCE_NAME", ""))), "en": ""},
+                "qualification": {"ne": decode_nepali(clean_str(rec.get("QUALIFICATION", ""))), "en": ""},
+                "experience": {"ne": decode_nepali(clean_str(rec.get("EXPERIENCE", ""))), "en": ""},
+                "institute": {"ne": decode_nepali(clean_str(rec.get("NAMEOFINST", ""))), "en": ""},
+                "address": municipality_match,
+                "ethnicity": {"ne": decode_nepali(clean_str(rec.get("Samudaya", ""))), "en": ""},
+            },
+            "candidacy": {
+                "candidate_id": rec.get("CandidateID"),
+                "party_id": rec.get("PartyID"),
+                "symbol_id": rec.get("SymbolID"),
+                "serial_no": rec.get("SerialNo"),
+                "election_year": 2079,
+                "rank": decode_nepali(clean_str(rec.get("Rank", ""))),
+                "remarks": {"ne": decode_nepali(clean_str(rec.get("Remarks", ""))), "en": ""},
+                "constituency_id": rec.get("SCConstID"),
+                "center_constituency_id": rec.get("CenterConstID"),
+                "party": party_bi,
+                "symbol_name": symbol_bi,
+                "votes_received": votes,
+            },
         }
 
-        # Create Person
-        person_entity = Person(
-            slug=cand_slug,
-            names=[Name(kind="DEFAULT", value=cand_name, lang="ne")],
-            createdAt=now,
-            versionSummary=VersionSummary(
-                entityOrRelationshipId=f"entity:person/{cand_slug}",
-                type="ENTITY",
-                versionNumber=1,
-                actor=actor,
-                changeDescription="Imported candidate result from election २०७९",
-                createdAt=now,
-            ),
-            attributes=person_attrs,
-            attributions=[ATTRIBUTION],
-        )
-        await db.put_entity(person_entity)
-        version_person = VersionSummary.model_validate(
-            dict(
-                **person_entity.versionSummary.model_dump(),
-                snapshot=person_entity.model_dump(),
-                changes={},
-            ),
-            extra="ignore",
-        )
-        await db.put_version(version_person)
-
-        # Person → Party Relationship
-        rel_entity = Relationship(
-            sourceEntityId=person_entity.id,
-            targetEntityId=party_entity.id,
-            type="MEMBER_OF",
-            createdAt=now,
-            versionSummary=VersionSummary(
-                entityOrRelationshipId=f"relationship/{cand_slug}-to-{party_slug}-member_of",
-                type="RELATIONSHIP",
-                versionNumber=1,
-                actor=actor,
-                changeDescription="Candidate → Party membership",
-                createdAt=now,
-            ),
-            attributions=[ATTRIBUTION],
-        )
-        await db.put_relationship(rel_entity)
-        version_rel = VersionSummary.model_validate(
-            dict(
-                **rel_entity.versionSummary.model_dump(),
-                snapshot=rel_entity.model_dump(),
-                changes={},
-            ),
-            extra="ignore",
-        )
-        await db.put_version(version_rel)
+        # Save to file
+        out_path = out_dir / f"{cand_slug}.json"
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(out_json, f, ensure_ascii=False, indent=2)
 
         created += 1
         if created % 100 == 0:
             print(f"{created} candidates processed")
 
-    print(f"Finished ingestion: {created} candidates")
+    print(f"Finished pre-normalization: {created} candidates")
 
 
 if __name__ == "__main__":
-    asyncio.run(ingest())
+    asyncio.run(crawl_and_pre_normalize())

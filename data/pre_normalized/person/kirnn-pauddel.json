@@ -1,0 +1,82 @@
+{
+  "slug": "kirnn-pauddel",
+  "names": [
+    {
+      "ne": "किरण पौडेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2038.05.10",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "श्री प्रकाश  पौडेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुलेष्मा  महर्जन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम) बर्दघाट नगरपालिका चिसापानी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334535,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 965,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 3532
+  }
+}

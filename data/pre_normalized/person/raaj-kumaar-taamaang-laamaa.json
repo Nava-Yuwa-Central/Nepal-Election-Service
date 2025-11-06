@@ -1,0 +1,83 @@
+{
+  "slug": "raaj-kumaar-taamaang-laamaa",
+  "names": [
+    {
+      "ne": "राज कुमार तामाङ लामा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2032.01.12",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "निमा  तामाङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "मेनेजर ट्राभल्स टुर्स एण्ड ट्राभल्स\nसुरक्षा सम्बन्धि\nसमाजसेवी अपाङ्ग सेवा समाज काठमाडौँ\nराजनैतिक",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रि चन्द्र क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं बुढानिलकण्ठ नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335423,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 76,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 283
+  }
+}

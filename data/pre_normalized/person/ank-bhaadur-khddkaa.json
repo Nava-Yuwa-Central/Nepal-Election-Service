@@ -1,0 +1,84 @@
+{
+  "slug": "ank-bhaadur-khddkaa",
+  "names": [
+    {
+      "ne": "अंक बहादुर खड्का",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 65,
+    "dob_bs": "2014.02.16",
+    "district": {
+      "ne": "डोटी",
+      "en": "Doti",
+      "slug": "doti"
+    },
+    "district_code": 70,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "डोटी",
+      "en": "Doti",
+      "slug": "doti"
+    },
+    "father_name": {
+      "ne": "लालबिर खड्का",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "टेक कुमारी खड्का",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "SLC pass",
+      "en": ""
+    },
+    "experience": {
+      "ne": "involve in political party",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Padma public Ma vi",
+      "en": ""
+    },
+    "address": {
+      "ne": "डोटी पूर्वीचौकी गाउँपालिका परीगडा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336500,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2259,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 802
+  }
+}

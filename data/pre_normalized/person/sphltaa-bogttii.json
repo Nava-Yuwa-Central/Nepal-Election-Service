@@ -1,0 +1,84 @@
+{
+  "slug": "sphltaa-bogttii",
+  "names": [
+    {
+      "ne": "सफलता बोगटी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 28,
+    "dob_bs": "2051.06.17",
+    "district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "district_code": 25,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "father_name": {
+      "ne": "केशव बहादुर बोगटी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जि.एम. कम्युनिटि कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "नुवाकोट लिखु गाउँपालिका भट्टथोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338891,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 941,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 184
+  }
+}

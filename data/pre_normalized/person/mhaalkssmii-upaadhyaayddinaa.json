@@ -1,0 +1,83 @@
+{
+  "slug": "mhaalkssmii-upaadhyaayddinaa",
+  "names": [
+    {
+      "ne": "महालक्ष्मी उपाध्याय(डिना)",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 58,
+    "dob_bs": "2021.06.22",
+    "district": {
+      "ne": "मकवानपुर",
+      "en": "Makwanpur",
+      "slug": "makwanpur"
+    },
+    "district_code": 31,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "ईश्‍वरी दत्त अर्याल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दिनेश  उपाध्याय",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मकवानपुर भीमफेदी गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334030,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 1383,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 25464
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "raajendr-psaad-paatthk",
+  "names": [
+    {
+      "ne": "राजेन्द्र पसाद पाठक",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2029.07.29",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "टिका चन्द्र पाठक",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विनिता  पाठक",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धादिङ्ग गजुरी गाउँपालिका राक्सिङ्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333442,
+    "party_id": 0,
+    "symbol_id": 2463,
+    "serial_no": 1192,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "9",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "खर्पन बोकेको मान्छे",
+      "en": ""
+    },
+    "votes_received": 94
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "devendr-kumaar-shrmaa",
+  "names": [
+    {
+      "ne": "देवेन्द्र कुमार शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 26,
+    "dob_bs": "2053.04.30",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "मोहन लाल शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "B.E.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "ईन्जिनियरिङ, निर्माण, शिक्षण",
+      "en": ""
+    },
+    "institute": {
+      "ne": "हिमालयन कलेज अफ ईन्जिनियरिङ",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु कपिलवस्तु नगरपालिका तेनुवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334669,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 1968,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 2508
+  }
+}

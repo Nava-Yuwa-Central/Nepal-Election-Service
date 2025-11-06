@@ -1,0 +1,84 @@
+{
+  "slug": "abdul-juber-muslmaan",
+  "names": [
+    {
+      "ne": "अब्दुल जुबेर मुसलमान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 69,
+    "dob_bs": "2009.10.02",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "समिदुल्ला  मुसलमान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "ताहेरा खातुन मुसलमान",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही सम्मरीमाई गाउँपालिका भैसागाहन",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335940,
+    "party_id": 0,
+    "symbol_id": 2488,
+    "serial_no": 1942,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पानीको तुमलेट",
+      "en": ""
+    },
+    "votes_received": 62
+  }
+}

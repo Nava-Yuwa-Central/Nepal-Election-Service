@@ -1,0 +1,82 @@
+{
+  "slug": "laamu-sherpaa",
+  "names": [
+    {
+      "ne": "लामु शेर्पा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 26,
+    "dob_bs": "2053.01.10",
+    "district": {
+      "ne": "सोलुखुम्बु",
+      "en": ""
+    },
+    "district_code": 11,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "सोलुखुम्बु",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "छोङा  शेर्पा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "पर्यटन व्यवसाय",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जनचेतना आधारभुत विद्यालय गोराखानी",
+      "en": ""
+    },
+    "address": {
+      "ne": "सोलुखुम्बु सोलु दुधकुण्ड नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334118,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 393,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 26
+  }
+}

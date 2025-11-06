@@ -1,0 +1,82 @@
+{
+  "slug": "om-bhaadur-thaapaa",
+  "names": [
+    {
+      "ne": "ओम बहादुर थापा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 65,
+    "dob_bs": "2014.05.13",
+    "district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "district_code": 41,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "लाल बहादुर थापा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विन्देश्वरी  थापा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "कक्षा ८ पास",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "पिताम्वर मावि क्याक्मी",
+      "en": ""
+    },
+    "address": {
+      "ne": "स्याङ्जा हरीनास गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333761,
+    "party_id": 0,
+    "symbol_id": 13,
+    "serial_no": 1776,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घर",
+      "en": ""
+    },
+    "votes_received": 26
+  }
+}

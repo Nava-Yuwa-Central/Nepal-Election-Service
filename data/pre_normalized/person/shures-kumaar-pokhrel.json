@@ -1,0 +1,84 @@
+{
+  "slug": "shures-kumaar-pokhrel",
+  "names": [
+    {
+      "ne": "शुरेस कुमार पोखरेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2030.01.01",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "लेखनाथ  पोखरेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शुशीला  मिश्र",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "लेक्चर 10 बर्ष सम्म विश्‍वविद्यालयमा अध्यापन\nअधिवक्ता समाजशास्त्री/मानवशास्त्री\nपरिवार नियोजन तथा मातृशिशु कल्याणको क्षेत्रमा काम गरेको \nTOT Counselling लगायत विभिन्‍न तालिमले सु्ुज्जित",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा दमक नगरपालिका वजार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335885,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 123,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 11759
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "cet-bhaadur-muktaan",
+  "names": [
+    {
+      "ne": "चेत बहादुर मुक्तान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 40,
+    "dob_bs": "2038.09.05",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "मकवानपुर",
+      "en": "Makwanpur",
+      "slug": "makwanpur"
+    },
+    "father_name": {
+      "ne": "टेक बहादुर मुक्तान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुकु माया मुक्तान",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मकवानपुर थाहा नगरपालिका नागछेडा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338040,
+    "party_id": 0,
+    "symbol_id": 66,
+    "serial_no": 1212,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "10",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "आमूल परिवर्तन मसिहा पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हृदय",
+      "en": ""
+    },
+    "votes_received": 170
+  }
+}

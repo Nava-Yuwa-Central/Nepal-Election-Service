@@ -1,0 +1,82 @@
+{
+  "slug": "vissnnu-prsaad-shrmaa",
+  "names": [
+    {
+      "ne": "विष्‍णु प्रसाद शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2017.01.17",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "district_code": 45,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "चक्रमणि  अधिकारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गीता कुमारी शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "साक्षर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जनता मा वि त्रिभुवनटार",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) मध्यविन्दु नगरपालिका कोल्हुवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335542,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1865,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 3246
+  }
+}

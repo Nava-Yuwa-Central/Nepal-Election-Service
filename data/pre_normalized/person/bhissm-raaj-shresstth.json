@@ -1,0 +1,84 @@
+{
+  "slug": "bhissm-raaj-shresstth",
+  "names": [
+    {
+      "ne": "भिष्म राज श्रेष्‍ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2027.05.13",
+    "district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "district_code": 19,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "father_name": {
+      "ne": "अमृत वहादुर श्रेष्‍ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "चेत कुमारी श्रेष्‍ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Degree",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुली कमलामाई नगरपालिका ढुङ्ग्रेवास",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336345,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 653,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 1340
+  }
+}

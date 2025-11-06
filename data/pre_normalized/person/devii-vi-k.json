@@ -1,0 +1,82 @@
+{
+  "slug": "devii-vi-k",
+  "names": [
+    {
+      "ne": "देवी वि .क",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 33,
+    "dob_bs": "2046.01.23",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "district_code": 77,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "जीत बहादुर वि .क",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) गैडाकोट नगरपालिका बेल्‍डिहा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338435,
+    "party_id": 0,
+    "symbol_id": 22,
+    "serial_no": 2387,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "उट",
+      "en": ""
+    },
+    "votes_received": 19
+  }
+}

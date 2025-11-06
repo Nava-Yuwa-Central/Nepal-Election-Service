@@ -1,0 +1,84 @@
+{
+  "slug": "citr-prsaad-gurung",
+  "names": [
+    {
+      "ne": "चित्र प्रसाद गुरुङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2019.10.04",
+    "district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "district_code": 50,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "father_name": {
+      "ne": "गंगा प्रसाद गुरुङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पुर्ण कुमारी गुरुङ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही तिलोत्तमा नगरपालिका करौजीया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337345,
+    "party_id": 0,
+    "symbol_id": 13,
+    "serial_no": 2036,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय जनमुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घर",
+      "en": ""
+    },
+    "votes_received": 109
+  }
+}

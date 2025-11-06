@@ -1,0 +1,84 @@
+{
+  "slug": "raam-shresstth-caudhrii",
+  "names": [
+    {
+      "ne": "राम श्रेष्‍ठ चौधरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2031.08.17",
+    "district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "district_code": 14,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "father_name": {
+      "ne": "आशा राम चौधरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रमा  अधिकारी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय काठमाडौ",
+      "en": ""
+    },
+    "address": {
+      "ne": "उदयपुर चौदण्डीगढी नगरपालिका देबधार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337158,
+    "party_id": 0,
+    "symbol_id": 1029,
+    "serial_no": 420,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कैँची",
+      "en": ""
+    },
+    "votes_received": 138
+  }
+}

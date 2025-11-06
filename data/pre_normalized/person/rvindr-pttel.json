@@ -1,0 +1,84 @@
+{
+  "slug": "rvindr-pttel",
+  "names": [
+    {
+      "ne": "रविन्‍द्र पटेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2034.10.07",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "विसुनदयाल राउत कुर्मी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "संगिता तिमिल्सना पटेल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "I.ed",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जन ज्योती उ.मा.वि. चन्द्रपुर रौतहट",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट मौलापुर नगरपालिका सोनरनिया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338653,
+    "party_id": 0,
+    "symbol_id": 3,
+    "serial_no": 1440,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (माओवादी केन्द्र)(एकल चुनाव चिन्ह)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकारभित्र हँसिया हथौडा",
+      "en": ""
+    },
+    "votes_received": 8558
+  }
+}

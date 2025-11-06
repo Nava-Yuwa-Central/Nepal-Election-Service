@@ -1,0 +1,84 @@
+{
+  "slug": "krssnn-bhaadur-cnd",
+  "names": [
+    {
+      "ne": "कृष्ण बहादुर चन्द",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 68,
+    "dob_bs": "2010.10.15",
+    "district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "district_code": 73,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "father_name": {
+      "ne": "हरि  चन्द",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कृष्णा  चन्द",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बैतडी पाटन नगरपालिका पाटन",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336350,
+    "party_id": 0,
+    "symbol_id": 1026,
+    "serial_no": 2328,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेश्नलिष्ट पिपल्स पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लाटोकोसेरो",
+      "en": ""
+    },
+    "votes_received": 127
+  }
+}

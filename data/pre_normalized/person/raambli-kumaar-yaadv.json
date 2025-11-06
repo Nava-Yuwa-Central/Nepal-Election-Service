@@ -1,0 +1,84 @@
+{
+  "slug": "raambli-kumaar-yaadv",
+  "names": [
+    {
+      "ne": "रामबलि कुमार यादव",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 37,
+    "dob_bs": "2041.08.11",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "भिखारी प्रसाद यादव",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अंजु  कुमारी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक सेवामा निरन्तर लागेको र लागि रहने छु ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "गौरीशंकर यादव क्याम्पस रौतहट",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट राजदेवी नगरपालिका मडवलवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338927,
+    "party_id": 0,
+    "symbol_id": 315,
+    "serial_no": 1422,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मुढा",
+      "en": ""
+    },
+    "votes_received": 20
+  }
+}

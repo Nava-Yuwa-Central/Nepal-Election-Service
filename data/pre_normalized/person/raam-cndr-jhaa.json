@@ -1,0 +1,84 @@
+{
+  "slug": "raam-cndr-jhaa",
+  "names": [
+    {
+      "ne": "राम चन्द्र झा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 68,
+    "dob_bs": "2011.01.31",
+    "district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "district_code": 20,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "धनुषा",
+      "en": "Dhanusha",
+      "slug": "dhanusha"
+    },
+    "father_name": {
+      "ne": "पुलकित  झा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शुषमा देवी झा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "प्रतिनिध सभा सदस्य २०५१\nसंविधान सभा सदस्य २०६४\nकन्द्रिय मन्त्री",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भागलपुर विश्व विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "धनुषा कमला नगरपालिका लगमा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335711,
+    "party_id": 0,
+    "symbol_id": 1020,
+    "serial_no": 686,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एकिकृत समाजबादी)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कलम",
+      "en": ""
+    },
+    "votes_received": 13605
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "prdip-kumaar-prsaad-saah-klvaar",
+  "names": [
+    {
+      "ne": "प्रदिप कुमार प्रसाद साह कलवार",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2016.09.02",
+    "district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "district_code": 33,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "तेजीलाल साह कलवार",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गिता देवी जयसवाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "विहार",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा सिम्रौनगढ नगरपालिका खजानी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337922,
+    "party_id": 0,
+    "symbol_id": 64,
+    "serial_no": 1485,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल जनता पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कमलको फूल",
+      "en": ""
+    },
+    "votes_received": 89
+  }
+}

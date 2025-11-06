@@ -1,0 +1,82 @@
+{
+  "slug": "niru-devii-paal",
+  "names": [
+    {
+      "ne": "निरु देवी पाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 51,
+    "dob_bs": "2028.05.09",
+    "district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "district_code": 75,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "हरि सिंह भण्‍डारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "श्री मोहन बहादुर पाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कन्चनपुर भीमदत्त नगरपालिका वाँसखेडा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334131,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 2359,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 18485
+  }
+}

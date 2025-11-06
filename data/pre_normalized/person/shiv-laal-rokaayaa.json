@@ -1,0 +1,84 @@
+{
+  "slug": "shiv-laal-rokaayaa",
+  "names": [
+    {
+      "ne": "शिव लाल रोकाया",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 51,
+    "dob_bs": "2028.01.01",
+    "district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "district_code": 27,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "कालिकोट",
+      "en": "Kalikot",
+      "slug": "kalikot"
+    },
+    "father_name": {
+      "ne": "मन सूर रोकाया",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सीता  रोकाया",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भैरव मा वि नराकोट",
+      "en": ""
+    },
+    "address": {
+      "ne": "कालिकोट पलाता गाउँपालिका धौलागोह",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338543,
+    "party_id": 0,
+    "symbol_id": 1026,
+    "serial_no": 1250,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेश्नलिष्ट पिपल्स पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लाटोकोसेरो",
+      "en": ""
+    },
+    "votes_received": 24
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "omkrssnn-thpliyaa",
+  "names": [
+    {
+      "ne": "ओमकृष्ण थपलिया",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 28,
+    "dob_bs": "2051.05.21",
+    "district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "district_code": 35,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "father_name": {
+      "ne": "छत्र प्रसाद  थपलिया",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "लामो समय सामाजिक सेवामा व्यतित गरेको ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भुवानीशंकर बहुमुखी कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "चितवन खैरहनी नगरपालिका गैडाहा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333231,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 1620,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 17
+  }
+}

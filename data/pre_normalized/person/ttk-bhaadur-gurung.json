@@ -1,0 +1,82 @@
+{
+  "slug": "ttk-bhaadur-gurung",
+  "names": [
+    {
+      "ne": "टक बहादुर गुरुङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 56,
+    "dob_bs": "2023.07.02",
+    "district": {
+      "ne": "लमजुंग",
+      "en": ""
+    },
+    "district_code": 38,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "लमजुंग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "तकार ध्वोज गुरुङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "आइत कुमारी गुरुङ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "लमजुंग दूधपोखरी गाउँपालिका भूम्लिचोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334278,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 1692,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 33
+  }
+}

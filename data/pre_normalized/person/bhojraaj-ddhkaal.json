@@ -1,0 +1,82 @@
+{
+  "slug": "bhojraaj-ddhkaal",
+  "names": [
+    {
+      "ne": "भोजराज ढकाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.07.20",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "district_code": 77,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "उमाकान्त  ढकाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "तारा देवी ढकाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक धार्मिक अभियन्ता टेलिभिजन सम्बन्धि अनुभवी",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम) बर्दघाट नगरपालिका लक्ष्मीनगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334022,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2374,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 4825
+  }
+}

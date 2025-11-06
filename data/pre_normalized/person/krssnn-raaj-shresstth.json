@@ -1,0 +1,82 @@
+{
+  "slug": "krssnn-raaj-shresstth",
+  "names": [
+    {
+      "ne": "कृष्ण राज श्रेष्ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2032.11.15",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "आइत नारायण श्रेष्ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कान्छी  श्रेष्ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भानु मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं टोखा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337057,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 1105,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 4
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "shbbiir-ahmd-khaan",
+  "names": [
+    {
+      "ne": "शब्बीर अहमद खाँ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2020.03.27",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "अब्दुल हमीद खाँ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सफिया बेगम खाँ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "MA",
+      "en": ""
+    },
+    "experience": {
+      "ne": "लुम्बिनी विकास कोषमा ३६ वर्ष जागिर",
+      "en": ""
+    },
+    "institute": {
+      "ne": "DR Ram Mahohar Lohia avadh university aizabad UP",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही लुम्बिनी सांस्कृतिक नगरपालिका पर्सा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333779,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 1949,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 536
+  }
+}

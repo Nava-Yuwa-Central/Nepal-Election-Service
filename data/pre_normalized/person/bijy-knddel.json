@@ -1,0 +1,82 @@
+{
+  "slug": "bijy-knddel",
+  "names": [
+    {
+      "ne": "बिजय कंडेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 38,
+    "dob_bs": "2041.06.18",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "हरि भक्त कंडेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुमित्रा  महर्जन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "आर.आर.क्याम्पस TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334874,
+    "party_id": 0,
+    "symbol_id": 1034,
+    "serial_no": 1089,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "जोडी चप्पल",
+      "en": ""
+    },
+    "votes_received": 167
+  }
+}

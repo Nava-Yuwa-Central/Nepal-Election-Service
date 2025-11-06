@@ -1,0 +1,84 @@
+{
+  "slug": "nresh-kumaar-saah",
+  "names": [
+    {
+      "ne": "नरेश कुमार साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2033.04.10",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "नरसिंह  साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "प्रतिभा  साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा बिरगंज महानगरपालिका रेशमकोठी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335834,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1574,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 2741
+  }
+}

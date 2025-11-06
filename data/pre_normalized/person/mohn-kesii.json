@@ -1,0 +1,84 @@
+{
+  "slug": "mohn-kesii",
+  "names": [
+    {
+      "ne": "मोहन के.सी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 65,
+    "dob_bs": "2014.04.14",
+    "district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "district_code": 27,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "धन बहादुर के.सी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मथुरा  के.सी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "शारदा मा.वि",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर सूर्यविनायक नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335482,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1237,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 2569
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "kvi-raaj-girii",
+  "names": [
+    {
+      "ne": "कवि राज गिरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 56,
+    "dob_bs": "2023.04.05",
+    "district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "district_code": 30,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "father_name": {
+      "ne": "कृपाल  गिरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सिता  गिरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुपाल्चोक हेलम्बु  गाउँपालिका पिपल चौर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338760,
+    "party_id": 0,
+    "symbol_id": 9,
+    "serial_no": 1373,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हँसिया र तारा",
+      "en": ""
+    },
+    "votes_received": 612
+  }
+}

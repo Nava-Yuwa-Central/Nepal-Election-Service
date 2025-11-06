@@ -1,0 +1,84 @@
+{
+  "slug": "prkaash-kumaar-naahaattaa",
+  "names": [
+    {
+      "ne": "प्रकाश कुमार नाहाटा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2037.08.15",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "father_name": {
+      "ne": "रतन लाल नाहाटा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "ज्योती देवी नाहाटा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सप्तरी हनुमाननगर कङ्कालिनी नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337327,
+    "party_id": 0,
+    "symbol_id": 75,
+    "serial_no": 454,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "महिला",
+      "en": ""
+    },
+    "votes_received": 40
+  }
+}

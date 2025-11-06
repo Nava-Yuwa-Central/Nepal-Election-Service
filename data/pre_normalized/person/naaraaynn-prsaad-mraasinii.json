@@ -1,0 +1,82 @@
+{
+  "slug": "naaraaynn-prsaad-mraasinii",
+  "names": [
+    {
+      "ne": "नारायण प्रसाद मरासिनी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 54,
+    "dob_bs": "2024.09.03",
+    "district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "district_code": 41,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "डण्डपाणी  उपाध्याय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रोशन कुमारी शर्मा मरासिनी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "प्रतिनिधि सभा सदस्य तथा पुतलीबजार नगरपालिका नगर उपप्रमुख",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "स्याङ्जा पुतलीबजार नगरपालिका नारायणस्थान",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334557,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 1767,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 28744
+  }
+}

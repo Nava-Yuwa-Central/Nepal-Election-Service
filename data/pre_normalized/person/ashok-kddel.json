@@ -1,0 +1,84 @@
+{
+  "slug": "ashok-kddel",
+  "names": [
+    {
+      "ne": "अशोक कडेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 29,
+    "dob_bs": "2049.11.26",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "धननाथ  कडेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा सखुवा प्रसौनी गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337947,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 1587,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 923
+  }
+}

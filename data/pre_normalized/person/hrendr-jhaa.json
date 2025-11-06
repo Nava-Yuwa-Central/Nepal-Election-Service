@@ -1,0 +1,84 @@
+{
+  "slug": "hrendr-jhaa",
+  "names": [
+    {
+      "ne": "हरेन्द्र झा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 39,
+    "dob_bs": "2040.04.25",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "सर्वजित  झा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बन्दना देवी झा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क.लिखापढी कानुनी\nख.पत्रकारिता",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जनकपुर क्यामपस धनुषा",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट वृन्दावन नगरपालिका हरसाहा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334675,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 1470,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 67
+  }
+}

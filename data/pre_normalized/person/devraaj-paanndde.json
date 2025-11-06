@@ -1,0 +1,84 @@
+{
+  "slug": "devraaj-paanndde",
+  "names": [
+    {
+      "ne": "देवराज पाण्डे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 30,
+    "dob_bs": "2048.12.21",
+    "district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "district_code": 42,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "father_name": {
+      "ne": "डण्डपानी  पाण्डे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अन्जना  पाण्डे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "व्यापार",
+      "en": ""
+    },
+    "institute": {
+      "ne": "+2",
+      "en": ""
+    },
+    "address": {
+      "ne": "गुल्मी रेसुङ्गा नगरपालिका खानिगाउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335360,
+    "party_id": 0,
+    "symbol_id": 1029,
+    "serial_no": 1810,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कैँची",
+      "en": ""
+    },
+    "votes_received": 8
+  }
+}

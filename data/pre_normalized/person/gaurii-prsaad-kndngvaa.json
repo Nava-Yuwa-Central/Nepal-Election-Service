@@ -1,0 +1,82 @@
+{
+  "slug": "gaurii-prsaad-kndngvaa",
+  "names": [
+    {
+      "ne": "गौरी प्रसाद कन्दङवा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 69,
+    "dob_bs": "2010.05.17",
+    "district": {
+      "ne": "तेर्हथुम",
+      "en": ""
+    },
+    "district_code": 6,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "तेर्हथुम",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "वल प्रसाद कन्दङवा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राजमती  चोङवाङ्ग",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "शिक्षकबाट अनिवार्य अवकास",
+      "en": ""
+    },
+    "institute": {
+      "ne": "धनकुटा बहुमुखी क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "तेर्हथुम आठराई  गाउँपालिका थोक्लुङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335607,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 163,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 83
+  }
+}

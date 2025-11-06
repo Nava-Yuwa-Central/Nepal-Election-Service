@@ -1,0 +1,84 @@
+{
+  "slug": "raajendr-mhto",
+  "names": [
+    {
+      "ne": "राजेन्द्र महतो",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 63,
+    "dob_bs": "2015.08.04",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "खोभारी  महतो",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शैल कुमारी देवी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "पूर्व उपप्रधानमन्त्री",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही चन्द्रनगर गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336274,
+    "party_id": 0,
+    "symbol_id": 92,
+    "serial_no": 847,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "साइकल",
+      "en": ""
+    },
+    "votes_received": 21518
+  }
+}

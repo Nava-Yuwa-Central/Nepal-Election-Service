@@ -1,0 +1,84 @@
+{
+  "slug": "yuv-raaj-ghimire",
+  "names": [
+    {
+      "ne": "युव राज घिमिरे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.03.28",
+    "district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "district_code": 42,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "father_name": {
+      "ne": "रेश्मा राज घिमिरे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "तुलसा  घिमिरे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक तथा राजनीतिक कार्य\nसहकारी सम्बन्धी \nगैर सरकारी संस्था",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "गुल्मी धुर्कोट गाउँपालिका अजिमिर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334207,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1803,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 434
+  }
+}

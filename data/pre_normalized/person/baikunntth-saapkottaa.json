@@ -1,0 +1,84 @@
+{
+  "slug": "baikunntth-saapkottaa",
+  "names": [
+    {
+      "ne": "बैकुण्ठ सापकोटा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2030.08.28",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिन्धुली",
+      "en": "Sindhuli",
+      "slug": "sindhuli"
+    },
+    "father_name": {
+      "ne": "डिल्ली प्रसाद सापकोटा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "निलम  सापकोटा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "कुशेश्वर उ.मा.वि., दुम्जा, सिन्धुली",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही लालबन्दी नगरपालिका लालबन्दी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338205,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 834,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 728
+  }
+}

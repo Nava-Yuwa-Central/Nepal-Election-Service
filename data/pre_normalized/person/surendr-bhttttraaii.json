@@ -1,0 +1,84 @@
+{
+  "slug": "surendr-bhttttraaii",
+  "names": [
+    {
+      "ne": "सुरेन्द्र भट्टराई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 43,
+    "dob_bs": "2035.09.14",
+    "district": {
+      "ne": "मकवानपुर",
+      "en": "Makwanpur",
+      "slug": "makwanpur"
+    },
+    "district_code": 31,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "मकवानपुर",
+      "en": "Makwanpur",
+      "slug": "makwanpur"
+    },
+    "father_name": {
+      "ne": "शम्भु प्रसाद भट्टराई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शुसिला  भट्टराई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मकवानपुर हेटौडा उपमहानगरपालिका मेनरोड",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334141,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 1391,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 174
+  }
+}

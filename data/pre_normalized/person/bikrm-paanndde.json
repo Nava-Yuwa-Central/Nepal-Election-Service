@@ -1,0 +1,84 @@
+{
+  "slug": "bikrm-paanndde",
+  "names": [
+    {
+      "ne": "बिक्रम पाण्डे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 68,
+    "dob_bs": "2010.09.24",
+    "district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "district_code": 3,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "father_name": {
+      "ne": "लाल बहादुर पाण्डे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "माला  पाण्डे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "इलाम सूर्योदय नगरपालिका बागबिरे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333688,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 32,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 1184
+  }
+}

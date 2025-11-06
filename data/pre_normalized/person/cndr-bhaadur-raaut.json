@@ -1,0 +1,84 @@
+{
+  "slug": "cndr-bhaadur-raaut",
+  "names": [
+    {
+      "ne": "चन्द्र बहादुर राउत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 61,
+    "dob_bs": "2017.07.24",
+    "district": {
+      "ne": "रामेछाप",
+      "en": "Ramechap",
+      "slug": "ramechap"
+    },
+    "district_code": 18,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "रामेछाप",
+      "en": "Ramechap",
+      "slug": "ramechap"
+    },
+    "father_name": {
+      "ne": "बल बहादुर राउत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सावित्रा  राउत",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "हिमगंगा मा बि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "रामेछाप लिखु तामाकोशी गाउँपालिका पोकु",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335558,
+    "party_id": 0,
+    "symbol_id": 1006,
+    "serial_no": 637,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्यामेरा",
+      "en": ""
+    },
+    "votes_received": 10
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "tej-prsaad-shrmaa",
+  "names": [
+    {
+      "ne": "तेज प्रसाद शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 60,
+    "dob_bs": "2018.07.13",
+    "district": {
+      "ne": "अछाम",
+      "en": "Acham",
+      "slug": "acham"
+    },
+    "district_code": 68,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "बाँके",
+      "en": "Banke",
+      "slug": "banke"
+    },
+    "father_name": {
+      "ne": "रुपा नन्द शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गंगा देवी शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर मध्यपुर थिमी नगरपालिका सानोठिमी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335772,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 2241,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 171
+  }
+}

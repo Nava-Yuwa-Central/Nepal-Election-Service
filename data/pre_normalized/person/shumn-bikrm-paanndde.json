@@ -1,0 +1,84 @@
+{
+  "slug": "shumn-bikrm-paanndde",
+  "names": [
+    {
+      "ne": "शुमन बिक्रम पाण्डे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 57,
+    "dob_bs": "2021.09.09",
+    "district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "district_code": 25,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "father_name": {
+      "ne": "बिष्णु बहादुर पाण्डे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "प्रज्ञा  कार्की",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ललितपुर ललितपुर महानगरपालिका सानेपा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333878,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 952,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 16477
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "rvindr-sinh-dhaamii",
+  "names": [
+    {
+      "ne": "रविन्द्र सिंह धामी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2045.03.04",
+    "district": {
+      "ne": "दार्चुला",
+      "en": "Darchula",
+      "slug": "darchula"
+    },
+    "district_code": 72,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "दार्चुला",
+      "en": "Darchula",
+      "slug": "darchula"
+    },
+    "father_name": {
+      "ne": "जय सिंह धामी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कलावती  धामी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दार्चुला मालिकार्जुन गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336449,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 2313,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 198
+  }
+}

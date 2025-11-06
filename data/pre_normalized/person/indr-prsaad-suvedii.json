@@ -1,0 +1,82 @@
+{
+  "slug": "indr-prsaad-suvedii",
+  "names": [
+    {
+      "ne": "इन्द्र प्रसाद सुवेदी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2020.03.01",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "बुद्धि नाथ सुवेदी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जानुका देवी भट्टराई सुवेदी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग पथरी शनिश्चरे नगरपालिका आइतवारे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333351,
+    "party_id": 0,
+    "symbol_id": 2347,
+    "serial_no": 225,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "चापाकल",
+      "en": ""
+    },
+    "votes_received": 63
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "rssii-khtivddaa",
+  "names": [
+    {
+      "ne": "ऋषी खतिवडा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 37,
+    "dob_bs": "2042.05.17",
+    "district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "district_code": 24,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "मुक्ति नाथ खतिवडा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सन्‍जु  रेग्‍मी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धादिङ्ग गल्छी गाउँपालिका भुत्‍याहा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336045,
+    "party_id": 0,
+    "symbol_id": 2124,
+    "serial_no": 918,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "टि टेबुल",
+      "en": ""
+    },
+    "votes_received": 8
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "kumaar-kaarkii",
+  "names": [
+    {
+      "ne": "कुमार कार्की",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2045.02.13",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "father_name": {
+      "ne": "वृख बहादुर कार्की",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "। । ।",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "महेन्द्र बहुमुखी क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी धरान उपमहानगरपालिका लक्ष्मी मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335327,
+    "party_id": 0,
+    "symbol_id": 2321,
+    "serial_no": 298,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "घण्टाघर",
+      "en": ""
+    },
+    "votes_received": 1864
+  }
+}

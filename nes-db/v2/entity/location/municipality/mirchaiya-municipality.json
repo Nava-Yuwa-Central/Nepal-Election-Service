@@ -1,0 +1,81 @@
+{
+  "administrative_level": 3,
+  "area": null,
+  "attributes": {
+    "sys:area": 91.97
+  },
+  "attributions": [
+    {
+      "details": {
+        "en": {
+          "provenance": "imported",
+          "value": "Imported on 2025-11-05"
+        },
+        "ne": null
+      },
+      "title": {
+        "en": {
+          "provenance": "imported",
+          "value": "GitHub.com/sagautam5/local-states-nepal"
+        },
+        "ne": null
+      }
+    }
+  ],
+  "contacts": null,
+  "created_at": "2025-11-06 03:16:15.750086",
+  "description": null,
+  "id": "entity:location/municipality/mirchaiya-municipality",
+  "identifiers": [
+    {
+      "scheme": "website",
+      "url": null,
+      "value": "http://www.mirchaiyamun.gov.np/"
+    }
+  ],
+  "lat": null,
+  "lng": null,
+  "location_type": "municipality",
+  "misspelled_names": null,
+  "names": [
+    {
+      "en": {
+        "first": null,
+        "full": "Mirchaiya Municipality",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "kind": "PRIMARY",
+      "ne": {
+        "first": null,
+        "full": "मिर्चैयाँ नगरपालिका",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      }
+    }
+  ],
+  "parent": "entity:location/district/siraha",
+  "pictures": null,
+  "short_description": null,
+  "slug": "mirchaiya-municipality",
+  "sub_type": "municipality",
+  "tags": null,
+  "type": "location",
+  "version_summary": {
+    "actor": {
+      "id": "actor:location-np-importer",
+      "name": "Location NP Importer",
+      "slug": "location-np-importer"
+    },
+    "change_description": "Imported from Nepal administrative map data",
+    "created_at": "2025-11-06 03:16:15.750086",
+    "entity_or_relationship_id": "entity:location/municipality/mirchaiya-municipality",
+    "id": "version:entity:location/municipality/mirchaiya-municipality:1",
+    "type": "ENTITY",
+    "version_number": 1
+  }
+}

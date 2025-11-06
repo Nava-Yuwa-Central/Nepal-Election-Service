@@ -1,0 +1,84 @@
+{
+  "slug": "tulsii-raam-aryaal",
+  "names": [
+    {
+      "ne": "तुल्सी राम अर्याल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 56,
+    "dob_bs": "2022.07.16",
+    "district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "district_code": 50,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "बागलुङ",
+      "en": "Baglung",
+      "slug": "baglung"
+    },
+    "father_name": {
+      "ne": "शिव लाल उपाध्याय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कमला  अर्याल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बागलुङ ढोरपाटन नगरपालिका सिनेमा रोड",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337213,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 2034,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 407
+  }
+}

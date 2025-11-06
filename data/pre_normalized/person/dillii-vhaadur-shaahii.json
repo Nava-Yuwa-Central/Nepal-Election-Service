@@ -1,0 +1,82 @@
+{
+  "slug": "dillii-vhaadur-shaahii",
+  "names": [
+    {
+      "ne": "दिल्ली वहादुर शाही",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 61,
+    "dob_bs": "2018.03.17",
+    "district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "district_code": 75,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "मोहन वहादुर शाही",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "भिम  शाही",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कन्चनपुर बेलौरी नगरपालिका वैशाखी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335866,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2341,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 3539
+  }
+}

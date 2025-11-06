@@ -1,0 +1,84 @@
+{
+  "slug": "hri-sundr-baasii",
+  "names": [
+    {
+      "ne": "हरि सुन्दर बासी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2037.09.09",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "लाल बहादुर बासी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "संगीता  श्रेष्‍ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही बुटवल उपमहानगरपालिका हाट बजार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339214,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 1901,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 263
+  }
+}

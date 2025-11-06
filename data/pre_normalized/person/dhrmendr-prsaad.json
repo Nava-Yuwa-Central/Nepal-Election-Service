@@ -1,0 +1,84 @@
+{
+  "slug": "dhrmendr-prsaad",
+  "names": [
+    {
+      "ne": "धर्मेन्‍द्र प्रसाद",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 58,
+    "dob_bs": "2021.05.29",
+    "district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "district_code": 33,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "रामनरायण  राय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मंजु सिता  यादव",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "आई ए",
+      "en": ""
+    },
+    "experience": {
+      "ne": "अध्यापन",
+      "en": ""
+    },
+    "institute": {
+      "ne": "विहार",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा सिम्रौनगढ नगरपालिका मौवाही",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338973,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 1483,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 133
+  }
+}

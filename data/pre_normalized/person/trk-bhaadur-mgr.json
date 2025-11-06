@@ -1,0 +1,84 @@
+{
+  "slug": "trk-bhaadur-mgr",
+  "names": [
+    {
+      "ne": "तर्क बहादुर मगर",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 53,
+    "dob_bs": "2026.02.21",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "धनकुटा",
+      "en": "Dhankuta",
+      "slug": "dhankuta"
+    },
+    "father_name": {
+      "ne": "चक्र बहादुर मगर",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "टोमा माया राना मगर",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Civil Engineering",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी धरान उपमहानगरपालिका अमर हाट",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335054,
+    "party_id": 0,
+    "symbol_id": 2475,
+    "serial_no": 297,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पानीको जार",
+      "en": ""
+    },
+    "votes_received": 3818
+  }
+}

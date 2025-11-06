@@ -1,0 +1,84 @@
+{
+  "slug": "mnorth-raajvnshii",
+  "names": [
+    {
+      "ne": "मनोरथ राजवंशी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2032.05.03",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "पुष्पलाल  राजवंशी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "चलचित्र (जातीय) निर्माण\nवैदेशिक रोजगार\nखेतिपाती",
+      "en": ""
+    },
+    "institute": {
+      "ne": "आदर्श मा.वि. घैलाडुब्बा",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा कन्काई नगरपालिका लकडगद्धी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337769,
+    "party_id": 0,
+    "symbol_id": 2347,
+    "serial_no": 96,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "चापाकल",
+      "en": ""
+    },
+    "votes_received": 82
+  }
+}

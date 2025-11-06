@@ -1,0 +1,84 @@
+{
+  "slug": "lokendrraaj-girii",
+  "names": [
+    {
+      "ne": "लोकेन्द्रराज गिरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 33,
+    "dob_bs": "2045.10.13",
+    "district": {
+      "ne": "दैलेख",
+      "en": "Dailekh",
+      "slug": "dailekh"
+    },
+    "district_code": 63,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "सुर्खेत",
+      "en": "Surkhet",
+      "slug": "surkhet"
+    },
+    "father_name": {
+      "ne": "लाल बहादुर गिरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पार्बती  गिरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "High School",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दैलेख दुल्लु नगरपालिका धामीगाउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337580,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2161,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 488
+  }
+}

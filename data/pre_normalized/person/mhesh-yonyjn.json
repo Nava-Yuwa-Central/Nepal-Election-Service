@@ -1,0 +1,84 @@
+{
+  "slug": "mhesh-yonyjn",
+  "names": [
+    {
+      "ne": "महेश योञ्जन",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 56,
+    "dob_bs": "2022.10.10",
+    "district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "district_code": 7,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "father_name": {
+      "ne": "नन्द बहादुर योञ्जन",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "भोजपुर भोजपुर नगरपालिका देविथान",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336310,
+    "party_id": 0,
+    "symbol_id": 1004,
+    "serial_no": 179,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हेलमेट",
+      "en": ""
+    },
+    "votes_received": 36
+  }
+}

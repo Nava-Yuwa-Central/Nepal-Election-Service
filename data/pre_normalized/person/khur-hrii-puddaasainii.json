@@ -1,0 +1,83 @@
+{
+  "slug": "khur-hrii-puddaasainii",
+  "names": [
+    {
+      "ne": "खुर हरी पुडासैनी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 43,
+    "dob_bs": "2035.11.27",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ओखलढुंगा",
+      "en": "Okhaldhunga",
+      "slug": "okhaldhunga"
+    },
+    "father_name": {
+      "ne": "दुर्गा देवी पुडासैनी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दाता देवी पुडासैनी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं बुढानिलकण्ठ नगरपालिका शिववस्ती",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336067,
+    "party_id": 0,
+    "symbol_id": 2292,
+    "serial_no": 1067,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनसमाजवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पाँचकुने तारा",
+      "en": ""
+    },
+    "votes_received": 22
+  }
+}

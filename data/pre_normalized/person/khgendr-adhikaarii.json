@@ -1,0 +1,84 @@
+{
+  "slug": "khgendr-adhikaarii",
+  "names": [
+    {
+      "ne": "खगेन्द्र अधिकारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.03.23",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "मकर बहादुर अधिकारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लिला देवी कार्की",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "विद्यावारिधि",
+      "en": ""
+    },
+    "experience": {
+      "ne": "शिक्षण पेशा 14 बर्ष\nप्राध्यापन 17 बर्ष\nसामाजिक सेवामा निरन्तर कृयाशिल",
+      "en": ""
+    },
+    "institute": {
+      "ne": "सौराष्ट्र विश्वविद्यालय भारत",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा गौरादह नगरपालिका धिमधिमे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334368,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 122,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 23743
+  }
+}

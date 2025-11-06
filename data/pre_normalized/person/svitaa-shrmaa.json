@@ -1,0 +1,84 @@
+{
+  "slug": "svitaa-shrmaa",
+  "names": [
+    {
+      "ne": "सविता शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 30,
+    "dob_bs": "2049.05.15",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "डिल्लीराम  शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "BBS",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनितिकमा सानो अनुभव",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु बाणगंगा नगरपालिका झण्डा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333879,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1985,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 1574
+  }
+}

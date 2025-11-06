@@ -1,0 +1,84 @@
+{
+  "slug": "tulsii-raam-dhukhvaa",
+  "names": [
+    {
+      "ne": "तुल्सी राम धुख्वा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 50,
+    "dob_bs": "2028.07.11",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "हर्ष वीर धुख्वा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "आस लक्ष्मी बोयजु",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "प्रमाण पत्र तह",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "नेपाल ल. क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर भक्तपुर नगरपालिका खौमा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333961,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 1891,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 80
+  }
+}

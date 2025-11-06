@@ -1,0 +1,84 @@
+{
+  "slug": "hriom-saah-kaanu",
+  "names": [
+    {
+      "ne": "हरिओम साह कानु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.11.05",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "स्व.  लक्ष्मण साह कानु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सन्ध्या देवी कनुइन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "साधारण लेखपढ",
+      "en": ""
+    },
+    "experience": {
+      "ne": "10 वर्ष सामाजिक सेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "छैन",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा छिपहरमाई गाउँपालिका जयमंगलापुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335062,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 1602,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 35
+  }
+}

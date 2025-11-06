@@ -1,0 +1,84 @@
+{
+  "slug": "raadhikaa-suvedii",
+  "names": [
+    {
+      "ne": "राधिका सुवेदी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 45,
+    "dob_bs": "2033.12.29",
+    "district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "district_code": 28,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "father_name": {
+      "ne": "सानुभक्त  सुवेदी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शम्भु प्रशाद लोहनी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ललितपुर महालक्ष्मी नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338025,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 1298,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 43
+  }
+}

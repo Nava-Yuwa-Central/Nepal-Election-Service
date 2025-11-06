@@ -1,0 +1,84 @@
+{
+  "slug": "bkht-bhaadur-bhnnddaarii",
+  "names": [
+    {
+      "ne": "बखत बहादुर भण्डारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.08.24",
+    "district": {
+      "ne": "दैलेख",
+      "en": "Dailekh",
+      "slug": "dailekh"
+    },
+    "district_code": 63,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "दैलेख",
+      "en": "Dailekh",
+      "slug": "dailekh"
+    },
+    "father_name": {
+      "ne": "लोक बहादुर भण्डारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "संन्ध्या  भण्डारी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दैलेख दुल्लु नगरपालिका विनायक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334853,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 2160,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 713
+  }
+}

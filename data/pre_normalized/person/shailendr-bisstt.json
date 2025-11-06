@@ -1,0 +1,84 @@
+{
+  "slug": "shailendr-bisstt",
+  "names": [
+    {
+      "ne": "शैलेन्द्र बिष्ट",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2038.05.07",
+    "district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "district_code": 28,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "father_name": {
+      "ne": "बालकृष्ण  बिष्ट",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जमुना  बिष्ट (चौलागाई)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "ललितपुर गोदावरी नगरपालिका बिष्टगाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333783,
+    "party_id": 0,
+    "symbol_id": 2455,
+    "serial_no": 1273,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मौरी",
+      "en": ""
+    },
+    "votes_received": 9
+  }
+}

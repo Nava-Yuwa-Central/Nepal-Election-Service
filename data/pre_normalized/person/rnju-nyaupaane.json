@@ -1,0 +1,82 @@
+{
+  "slug": "rnju-nyaupaane",
+  "names": [
+    {
+      "ne": "रन्‍जु न्‍यौपाने",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 27,
+    "dob_bs": "2052.01.20",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "बलि  न्‍यौपाने",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "विषय विज्ञ सामाजिक शिक्षा My Second Teacher Innovatetech Pvt.Ltd.\nBrand Development Consultant (Green Solution Pvt.Ltd.)\nCentral Committee Memeber (Bibeksheel Sajha Party)\nMedia Department Head Bibeksheel Nepal Dal",
+      "en": ""
+    },
+    "institute": {
+      "ne": "काठमाडौं विश्वविद्यालय (नेशनल कलेज)",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336528,
+    "party_id": 0,
+    "symbol_id": 2301,
+    "serial_no": 1086,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सेलरोटीको चाङ",
+      "en": ""
+    },
+    "votes_received": 600
+  }
+}

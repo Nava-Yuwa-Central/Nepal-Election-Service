@@ -1,0 +1,84 @@
+{
+  "slug": "dev-bhaadur-cnd",
+  "names": [
+    {
+      "ne": "देव बहादुर चन्द",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2029.08.10",
+    "district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "district_code": 73,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "बैतडी",
+      "en": "Baitadi",
+      "slug": "baitadi"
+    },
+    "father_name": {
+      "ne": "पृती बहादुर चन्द",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रतना  चन्द",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "उमावि शिक्षक १७ बर्ष",
+      "en": ""
+    },
+    "institute": {
+      "ne": "tu",
+      "en": ""
+    },
+    "address": {
+      "ne": "बैतडी सुर्नया गाउँपालिका लिस्किटा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335064,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2322,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 1759
+  }
+}

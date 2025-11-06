@@ -1,0 +1,84 @@
+{
+  "slug": "misttr-surydev-pr-koiiraalaa",
+  "names": [
+    {
+      "ne": "मिस्टर सुर्यदेव प्र कोईराला",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 29,
+    "dob_bs": "2050.01.02",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "अच्छेलाल  महतो",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मधु कुमारी शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क) कम्प्युटर अपरेटर\nख) शिक्षक तालिम",
+      "en": ""
+    },
+    "institute": {
+      "ne": "श्री जुद्ध मा.वि. गौर",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट गौर नगरपालिका कोईरी टोल",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338954,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 1417,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 163
+  }
+}

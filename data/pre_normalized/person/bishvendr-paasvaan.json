@@ -1,0 +1,84 @@
+{
+  "slug": "bishvendr-paasvaan",
+  "names": [
+    {
+      "ne": "बिश्‍वेन्द्र पासवान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 61,
+    "dob_bs": "2017.11.16",
+    "district": {
+      "ne": "सप्तरी",
+      "en": "Saptari",
+      "slug": "saptari"
+    },
+    "district_code": 15,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "विलट  पासवान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "रामकुमारी देवी पासवान",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor वि.एल",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा मिर्चैया नगरपालिका मटियर्वा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338169,
+    "party_id": 0,
+    "symbol_id": 15,
+    "serial_no": 495,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "बहुजन शक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "जग",
+      "en": ""
+    },
+    "votes_received": 3175
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "govind-raaj-joshii",
+  "names": [
+    {
+      "ne": "गोविन्द राज जोशी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 73,
+    "dob_bs": "2006.04.28",
+    "district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "district_code": 40,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "तनहुँ",
+      "en": "Tanahun",
+      "slug": "tanahun"
+    },
+    "father_name": {
+      "ne": "पद्य राज जोशी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "हिम कुमारी जोशी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "MA",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्व विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "तनहुँ भानु नगरपालिका खाल्टे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333345,
+    "party_id": 0,
+    "symbol_id": 1029,
+    "serial_no": 1743,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कैँची",
+      "en": ""
+    },
+    "votes_received": 6886
+  }
+}

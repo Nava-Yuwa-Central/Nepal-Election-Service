@@ -1,0 +1,83 @@
+{
+  "slug": "shaalik-raam-nyaupaane",
+  "names": [
+    {
+      "ne": "शालिक राम न्यौपाने",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.10.11",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "district_code": 45,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "पाल्पा",
+      "en": "Palpa",
+      "slug": "palpa"
+    },
+    "father_name": {
+      "ne": "चुडा मणी न्यौपाने",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "ठाकुराम मल्टीपल क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "बारा कोल्हवी नगरपालिका कोल्हवी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335169,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 1864,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 6449
+  }
+}

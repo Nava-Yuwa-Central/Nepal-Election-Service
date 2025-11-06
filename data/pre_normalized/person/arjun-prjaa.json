@@ -1,0 +1,84 @@
+{
+  "slug": "arjun-prjaa",
+  "names": [
+    {
+      "ne": "अर्जुन प्रजा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 26,
+    "dob_bs": "2053.04.15",
+    "district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "district_code": 35,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "father_name": {
+      "ne": "विजराम  प्रजा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "12",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "बालकुमारी कलेज नारायणगढ",
+      "en": ""
+    },
+    "address": {
+      "ne": "चितवन राप्ती नगरपालिका चप्लेटी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336032,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 1615,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 71
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "prmeshvr-dyaal-mishr",
+  "names": [
+    {
+      "ne": "परमेश्‍वर दयाल मिश्र",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 49,
+    "dob_bs": "2029.09.01",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "सहदेव  मिश्र",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "ममता  मिश्रा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "bachloar",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु कृष्णनगर नगरपालिका करमा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337889,
+    "party_id": 0,
+    "symbol_id": 1006,
+    "serial_no": 2005,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्यामेरा",
+      "en": ""
+    },
+    "votes_received": 46
+  }
+}

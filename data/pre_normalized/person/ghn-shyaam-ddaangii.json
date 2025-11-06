@@ -1,0 +1,84 @@
+{
+  "slug": "ghn-shyaam-ddaangii",
+  "names": [
+    {
+      "ne": "घन श्‍याम डांगी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.08.16",
+    "district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "district_code": 56,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "father_name": {
+      "ne": "हुर्मत बहादुर डांगी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दिपिका  डांगी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "I.A.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दाङ तुल्सिपुर उपमहानगरपालिका दोघरे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337518,
+    "party_id": 0,
+    "symbol_id": 2316,
+    "serial_no": 2116,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पुतली",
+      "en": ""
+    },
+    "votes_received": 8
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "bhissm-kumaar-raanaa",
+  "names": [
+    {
+      "ne": "भिष्म कुमार राना",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2033.03.27",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "चित्र बहादुर राना",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दिल माया राना",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "सिक्किम मनिपाल युनिभरसिटी",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही सैनामैना नगरपालिका भच्कैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336397,
+    "party_id": 0,
+    "symbol_id": 2319,
+    "serial_no": 1948,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "हाम्रो नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लौरो",
+      "en": ""
+    },
+    "votes_received": 5876
+  }
+}

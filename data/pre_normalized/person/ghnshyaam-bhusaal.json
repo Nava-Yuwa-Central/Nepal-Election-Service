@@ -1,0 +1,84 @@
+{
+  "slug": "ghnshyaam-bhusaal",
+  "names": [
+    {
+      "ne": "घनश्याम भुसाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 61,
+    "dob_bs": "2018.05.26",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "जयनाथ  भुसाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "माया  भुसाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नाकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क) सदस्य, प्रतिनिधि सभा 2053\nख) मन्त्री, प्रधानमन्त्री तथा मन्त्रीपरिषद कार्यालय 2067\nग) सदस्य, प्रतिनिधि सभा 2074\nघ) मन्त्री, कृषि तथा पशुपन्छी विकास 2076",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रि.वि.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही तिलोत्तमा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337200,
+    "party_id": 0,
+    "symbol_id": 2453,
+    "serial_no": 1875,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "त्रिभुज",
+      "en": ""
+    },
+    "votes_received": 21318
+  }
+}

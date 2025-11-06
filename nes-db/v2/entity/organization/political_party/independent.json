@@ -1,0 +1,80 @@
+{
+  "attributes": {
+    "sys:election_year": 2079
+  },
+  "attributions": [
+    {
+      "details": {
+        "en": {
+          "provenance": null,
+          "value": "Election Commission Nepal, २०७९ BS election results"
+        },
+        "ne": {
+          "provenance": null,
+          "value": "Election Commission Nepal, २०७९ BS election results"
+        }
+      },
+      "title": {
+        "en": {
+          "provenance": null,
+          "value": "Election Import"
+        },
+        "ne": {
+          "provenance": null,
+          "value": "Election Import"
+        }
+      }
+    }
+  ],
+  "contacts": null,
+  "created_at": "2025-11-06 14:40:30.720268+00:00",
+  "description": null,
+  "id": "entity:organization/political_party/independent",
+  "identifiers": null,
+  "misspelled_names": null,
+  "names": [
+    {
+      "en": null,
+      "kind": "PRIMARY",
+      "ne": {
+        "first": null,
+        "full": "स्वतन्त्र",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      }
+    },
+    {
+      "en": {
+        "first": null,
+        "full": "Independent",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "kind": "PRIMARY",
+      "ne": null
+    }
+  ],
+  "pictures": null,
+  "short_description": null,
+  "slug": "independent",
+  "sub_type": "political_party",
+  "tags": null,
+  "type": "organization",
+  "version_summary": {
+    "actor": {
+      "id": "actor:election-importer",
+      "name": "Election Results Importer",
+      "slug": "election-importer"
+    },
+    "change_description": "Imported from election results २०७९",
+    "created_at": "2025-11-06 14:40:30.720268+00:00",
+    "entity_or_relationship_id": "entity:organization/political_party/independent",
+    "id": "version:entity:organization/political_party/independent:1",
+    "type": "ENTITY",
+    "version_number": 1
+  }
+}

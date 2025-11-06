@@ -1,0 +1,83 @@
+{
+  "slug": "rmesh-kesii",
+  "names": [
+    {
+      "ne": "रमेश केसी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2035.04.23",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "father_name": {
+      "ne": "एक चन्द्र बहादुर खत्री क्षेत्री",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "निर्माण क्षेत्रमा कार्यरत २० वर्ष\nसामाजिक सेवा (नेपाल गरी) १० वर्ष",
+      "en": ""
+    },
+    "institute": {
+      "ne": "शंकरदेव क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "नुवाकोट शिवपुरी गाउँपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334636,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 1088,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 216
+  }
+}

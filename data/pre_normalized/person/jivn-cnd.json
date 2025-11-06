@@ -1,0 +1,84 @@
+{
+  "slug": "jivn-cnd",
+  "names": [
+    {
+      "ne": "जिवन चन्द",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 33,
+    "dob_bs": "2046.06.01",
+    "district": {
+      "ne": "सुर्खेत",
+      "en": "Surkhet",
+      "slug": "surkhet"
+    },
+    "district_code": 64,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "सुर्खेत",
+      "en": "Surkhet",
+      "slug": "surkhet"
+    },
+    "father_name": {
+      "ne": "भिमसेन  चन्द",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "MA",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिवि नेपाल",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुर्खेत गुर्भाकोट नगरपालिका मिलन चोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338964,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 2168,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 32
+  }
+}

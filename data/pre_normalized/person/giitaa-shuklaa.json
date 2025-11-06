@@ -1,0 +1,84 @@
+{
+  "slug": "giitaa-shuklaa",
+  "names": [
+    {
+      "ne": "गीता शुक्‍ला",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 58,
+    "dob_bs": "2021.04.15",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "राम सुरत पाण्‍डेय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लल्लन  शुक्‍ला",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु महाराजगंज नगरपालिका गंगौढी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338445,
+    "party_id": 0,
+    "symbol_id": 64,
+    "serial_no": 2003,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल जनता पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कमलको फूल",
+      "en": ""
+    },
+    "votes_received": 136
+  }
+}

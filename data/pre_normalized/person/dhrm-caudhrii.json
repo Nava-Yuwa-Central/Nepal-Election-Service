@@ -1,0 +1,82 @@
+{
+  "slug": "dhrm-caudhrii",
+  "names": [
+    {
+      "ne": "धर्म चौधरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2044.10.13",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "district_code": 77,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "रोहित  थारु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "कम्प्यूटर ग्राफिक्स डिजाइनिङ कोर्स",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम) प्रतापपुर गाउँपालिका सोनपर्षा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334680,
+    "party_id": 0,
+    "symbol_id": 6,
+    "serial_no": 2379,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल लोकतान्त्रिक पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दुई हात जोडेको नमस्कार",
+      "en": ""
+    },
+    "votes_received": 95
+  }
+}

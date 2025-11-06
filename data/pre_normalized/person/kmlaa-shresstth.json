@@ -1,0 +1,84 @@
+{
+  "slug": "kmlaa-shresstth",
+  "names": [
+    {
+      "ne": "कमला श्रेष्ठ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 36,
+    "dob_bs": "2043.06.03",
+    "district": {
+      "ne": "गुल्मी",
+      "en": "Gulmi",
+      "slug": "gulmi"
+    },
+    "district_code": 42,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "लिला प्रसाद श्रेष्ठ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "हिमाल  श्रेष्ठ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "१०+२",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक क्षेत्रमा काम गरेको",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "गुल्मी रुरुक्षेत्र गाउँपालिका धर्म पथ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336900,
+    "party_id": 0,
+    "symbol_id": 2036,
+    "serial_no": 1798,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "भङ्गेरा",
+      "en": ""
+    },
+    "votes_received": 5
+  }
+}

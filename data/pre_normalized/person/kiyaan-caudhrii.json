@@ -1,0 +1,84 @@
+{
+  "slug": "kiyaan-caudhrii",
+  "names": [
+    {
+      "ne": "कइयाँ चौधरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 64,
+    "dob_bs": "2015.06.03",
+    "district": {
+      "ne": "कैलाली",
+      "en": "Kailali",
+      "slug": "kailali"
+    },
+    "district_code": 71,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "कैलाली",
+      "en": "Kailali",
+      "slug": "kailali"
+    },
+    "father_name": {
+      "ne": "कृतिमान  चौधरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कश्‍मा  चौधरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कैलाली धनगढी उपमहानगरपालिका तारानगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334019,
+    "party_id": 0,
+    "symbol_id": 2306,
+    "serial_no": 2292,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नागरिक उन्मुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पिधँ भएको सादा ढकिया",
+      "en": ""
+    },
+    "votes_received": 6233
+  }
+}

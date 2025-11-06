@@ -1,0 +1,84 @@
+{
+  "slug": "ashok-khddkaa",
+  "names": [
+    {
+      "ne": "अशोक खड्का",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2035.06.12",
+    "district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "district_code": 56,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "प्यूठान नगरपालिका वडा नं.– 4",
+      "en": "Pyuthan Municipality - Ward 4",
+      "slug": "pyuthan-municipality-ward-4"
+    },
+    "father_name": {
+      "ne": "राम बहादुर खड्का",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "प्रकृति  बन्जाडे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दाङ लमही नगरपालिका मध्यनगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336268,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 2083,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 199
+  }
+}

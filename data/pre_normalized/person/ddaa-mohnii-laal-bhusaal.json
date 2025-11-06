@@ -1,0 +1,83 @@
+{
+  "slug": "ddaa-mohnii-laal-bhusaal",
+  "names": [
+    {
+      "ne": "डा. मोहनी लाल भुसाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 71,
+    "dob_bs": "2008.06.12",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "district_code": 45,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "पर्वत",
+      "en": "Parwat",
+      "slug": "parwat"
+    },
+    "father_name": {
+      "ne": "भवि श्वर भुसाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पुर्ण कला भुसाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) देवचुली नगरपालिका पृथ्वीनगर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335707,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1850,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 3469
+  }
+}

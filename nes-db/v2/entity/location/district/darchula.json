@@ -1,0 +1,91 @@
+{
+  "administrative_level": 2,
+  "area": null,
+  "attributes": {
+    "headquarter": {
+      "en": {
+        "provenance": "imported",
+        "value": "Darchula"
+      },
+      "ne": {
+        "provenance": "imported",
+        "value": "दार्चुला"
+      }
+    },
+    "sys:area": 2344.61
+  },
+  "attributions": [
+    {
+      "details": {
+        "en": {
+          "provenance": "imported",
+          "value": "Imported on 2025-11-05"
+        },
+        "ne": null
+      },
+      "title": {
+        "en": {
+          "provenance": "imported",
+          "value": "GitHub.com/sagautam5/local-states-nepal"
+        },
+        "ne": null
+      }
+    }
+  ],
+  "contacts": null,
+  "created_at": "2025-11-06 03:16:17.400317",
+  "description": null,
+  "id": "entity:location/district/darchula",
+  "identifiers": [
+    {
+      "scheme": "website",
+      "url": null,
+      "value": "https://ddcdarchula.gov.np/"
+    }
+  ],
+  "lat": null,
+  "lng": null,
+  "location_type": "district",
+  "misspelled_names": null,
+  "names": [
+    {
+      "en": {
+        "first": null,
+        "full": "Darchula",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "kind": "PRIMARY",
+      "ne": {
+        "first": null,
+        "full": "दार्चुला",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      }
+    }
+  ],
+  "parent": "entity:location/province/sudur-paschimanchal",
+  "pictures": null,
+  "short_description": null,
+  "slug": "darchula",
+  "sub_type": "district",
+  "tags": null,
+  "type": "location",
+  "version_summary": {
+    "actor": {
+      "id": "actor:location-np-importer",
+      "name": "Location NP Importer",
+      "slug": "location-np-importer"
+    },
+    "change_description": "Imported from Nepal administrative map data",
+    "created_at": "2025-11-06 03:16:17.400317",
+    "entity_or_relationship_id": "entity:location/district/darchula",
+    "id": "version:entity:location/district/darchula:1",
+    "type": "ENTITY",
+    "version_number": 1
+  }
+}

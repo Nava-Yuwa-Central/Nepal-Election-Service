@@ -1,0 +1,84 @@
+{
+  "slug": "nrendr-bhaadur-khddkaa",
+  "names": [
+    {
+      "ne": "नरेन्द्र बहादुर खडका",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 50,
+    "dob_bs": "2029.02.03",
+    "district": {
+      "ne": "डोटी",
+      "en": "Doti",
+      "slug": "doti"
+    },
+    "district_code": 70,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "डोटी",
+      "en": "Doti",
+      "slug": "doti"
+    },
+    "father_name": {
+      "ne": "प्रेम सिं खडका",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सारदा  खडका",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "प्रमाणपत्र तह",
+      "en": ""
+    },
+    "experience": {
+      "ne": "Teaching experience 9 years",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Ram Manohar lohya Junior College",
+      "en": ""
+    },
+    "address": {
+      "ne": "डोटी पूर्वीचौकी गाउँपालिका डुग्री",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335373,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 2258,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 6689
+  }
+}

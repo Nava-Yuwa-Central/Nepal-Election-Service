@@ -1,0 +1,84 @@
+{
+  "slug": "rtn-naath-yogii",
+  "names": [
+    {
+      "ne": "रतन नाथ योगी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2034.09.16",
+    "district": {
+      "ne": "जुम्ला",
+      "en": "Jumla",
+      "slug": "jumla"
+    },
+    "district_code": 59,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "जुम्ला",
+      "en": "Jumla",
+      "slug": "jumla"
+    },
+    "father_name": {
+      "ne": "दल नाथ योगी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "पार्वती  रोकाया (योगी)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "जुम्ला तिला गाउँपालिका रावतवाडा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339183,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 2130,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 6528
+  }
+}

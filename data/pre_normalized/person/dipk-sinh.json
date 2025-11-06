@@ -1,0 +1,82 @@
+{
+  "slug": "dipk-sinh",
+  "names": [
+    {
+      "ne": "दिपक सिंह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2033.02.01",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "कमल कुमार सिंह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "चेतना  सिंह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "प्रमाण तह",
+      "en": ""
+    },
+    "experience": {
+      "ne": "विशाल बजार व्यापार संघमा सचिव\nनक्साल यूवा मण्डलमा आवद्ध\nभगवति सुधार समितिमा आवद्ध\nनक्साल जस्ता व्यवस्थापन समितिमा आवद्ध",
+      "en": ""
+    },
+    "institute": {
+      "ne": "मारटेस लव कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका नोवल बस्ती",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337695,
+    "party_id": 0,
+    "symbol_id": 2281,
+    "serial_no": 1097,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "एकीकृत शक्ति नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "त्रिशुल",
+      "en": ""
+    },
+    "votes_received": 39
+  }
+}

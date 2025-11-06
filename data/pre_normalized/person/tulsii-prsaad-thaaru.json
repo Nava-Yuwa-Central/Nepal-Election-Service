@@ -1,0 +1,84 @@
+{
+  "slug": "tulsii-prsaad-thaaru",
+  "names": [
+    {
+      "ne": "तुल्‍सी प्रसाद थारु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 37,
+    "dob_bs": "2042.03.28",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "राम प्रसाद थारु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अनिता  चौधरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क) रेडियो पत्रकारिता\nख) शिक्षण\nग) व्यापार",
+      "en": ""
+    },
+    "institute": {
+      "ne": "बुटवल बहुमुखी क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही तिलोत्तमा नगरपालिका पुर्व पहुनि",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333702,
+    "party_id": 0,
+    "symbol_id": 2306,
+    "serial_no": 1913,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नागरिक उन्मुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पिधँ भएको सादा ढकिया",
+      "en": ""
+    },
+    "votes_received": 4751
+  }
+}

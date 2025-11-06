@@ -1,0 +1,83 @@
+{
+  "slug": "bhgvtii-ddhkaal",
+  "names": [
+    {
+      "ne": "भगवती ढकाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 36,
+    "dob_bs": "2042.09.09",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "father_name": {
+      "ne": "हेम लाल ढकाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "I.A. पास",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. व्यापार/व्यवसाय\n२. समाजसेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुपाल्चोक मेलम्ची नगरपालिका ढकालथोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335900,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 1019,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 25
+  }
+}

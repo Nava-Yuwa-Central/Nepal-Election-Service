@@ -1,0 +1,82 @@
+{
+  "slug": "khlil-miyaan",
+  "names": [
+    {
+      "ne": "खलिल मियाँ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2027.01.04",
+    "district": {
+      "ne": "अर्घाखांची",
+      "en": ""
+    },
+    "district_code": 44,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "अर्घाखांची",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "रोजे  मियाँ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "खुस्वीरन  मियाँ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "अर्घाखांची छत्रदेव गाउँपालिका अर्वुन",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334588,
+    "party_id": 0,
+    "symbol_id": 2332,
+    "serial_no": 1846,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "तीर",
+      "en": ""
+    },
+    "votes_received": 26
+  }
+}

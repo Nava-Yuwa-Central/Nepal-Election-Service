@@ -1,0 +1,84 @@
+{
+  "slug": "gaurii-kumaarii-olii",
+  "names": [
+    {
+      "ne": "गौरी कुमारी ओली",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 49,
+    "dob_bs": "2030.01.10",
+    "district": {
+      "ne": "डोटी",
+      "en": "Doti",
+      "slug": "doti"
+    },
+    "district_code": 70,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "डोटी",
+      "en": "Doti",
+      "slug": "doti"
+    },
+    "father_name": {
+      "ne": "बिर बहादुर ओली",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राम बहादुर ए‍ेर",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Master",
+      "en": ""
+    },
+    "experience": {
+      "ne": "३५ वर्ष राजनीतिज्ञ अनुभव",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "डोटी शिखर नगरपालिका कोटीगाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337315,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 2257,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 23004
+  }
+}

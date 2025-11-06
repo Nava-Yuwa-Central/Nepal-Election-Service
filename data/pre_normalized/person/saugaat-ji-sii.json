@@ -1,0 +1,84 @@
+{
+  "slug": "saugaat-ji-sii",
+  "names": [
+    {
+      "ne": "सौगात जि सी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 27,
+    "dob_bs": "2052.01.20",
+    "district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "district_code": 39,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "कास्की",
+      "en": "Kaski",
+      "slug": "kaski"
+    },
+    "father_name": {
+      "ne": "सप्त बहादुर जि सी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "पत्रकारिता\nसामाजिक सञ्जाल\nपर्यटक क्षेत्र",
+      "en": ""
+    },
+    "institute": {
+      "ne": "डायमण्ड बोर्डिङ्ग स्कुल",
+      "en": ""
+    },
+    "address": {
+      "ne": "कास्की पोखरा महानगरपालिका सुन्दरी बजार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334546,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 1701,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 301
+  }
+}

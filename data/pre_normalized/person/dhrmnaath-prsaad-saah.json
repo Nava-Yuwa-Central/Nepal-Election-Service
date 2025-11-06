@@ -1,0 +1,83 @@
+{
+  "slug": "dhrmnaath-prsaad-saah",
+  "names": [
+    {
+      "ne": "धर्मनाथ प्रसाद साह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 62,
+    "dob_bs": "2017.03.25",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "कस्तुरी  साह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राज कुमारी साह",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "BL",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनीति ४० वर्ष",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा मिर्चैया नगरपालिका बडहरा मिर्चैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335269,
+    "party_id": 0,
+    "symbol_id": 1020,
+    "serial_no": 578,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एकिकृत समाजबादी)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कलम",
+      "en": ""
+    },
+    "votes_received": 14653
+  }
+}

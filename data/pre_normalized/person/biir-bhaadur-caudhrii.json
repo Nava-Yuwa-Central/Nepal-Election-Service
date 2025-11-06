@@ -1,0 +1,84 @@
+{
+  "slug": "biir-bhaadur-caudhrii",
+  "names": [
+    {
+      "ne": "बीर बहादुर चौधरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 30,
+    "dob_bs": "2049.01.24",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "राम लाल कुर्मी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "वृहस्पती कलेज, रुपन्देही",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु कपिलवस्तु नगरपालिका मैनिहवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334804,
+    "party_id": 0,
+    "symbol_id": 29,
+    "serial_no": 1980,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल संघीय समाजवादी पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "बस",
+      "en": ""
+    },
+    "votes_received": 21
+  }
+}

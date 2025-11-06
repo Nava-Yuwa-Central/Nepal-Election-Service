@@ -1,0 +1,82 @@
+{
+  "slug": "shnkr-drjii",
+  "names": [
+    {
+      "ne": "शंकर दर्जी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 60,
+    "dob_bs": "2018.12.17",
+    "district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "district_code": 24,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "धादिङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "हर्के वहादुर दर्जी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कमला  परियार",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "धादिङ्ग निलकण्ठ नगरपालिका बीच बजार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338241,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 925,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 214
+  }
+}

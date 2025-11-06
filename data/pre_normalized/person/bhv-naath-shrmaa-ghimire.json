@@ -1,0 +1,84 @@
+{
+  "slug": "bhv-naath-shrmaa-ghimire",
+  "names": [
+    {
+      "ne": "भव नाथ शर्मा घिमिरे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 76,
+    "dob_bs": "2002.08.10",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "टिका राम शर्मा घिमिरे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "यदु कुमारी घिमिरे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "साधारण लेखपढ",
+      "en": ""
+    },
+    "experience": {
+      "ne": "समाज सेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट चन्द्रपुर नगरपालिका कपतान",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335074,
+    "party_id": 0,
+    "symbol_id": 2317,
+    "serial_no": 1474,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "खरायो",
+      "en": ""
+    },
+    "votes_received": 16
+  }
+}

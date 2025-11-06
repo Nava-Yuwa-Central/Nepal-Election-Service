@@ -1,0 +1,83 @@
+{
+  "slug": "vikrm-limvu",
+  "names": [
+    {
+      "ne": "विक्रम लिम्वु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 28,
+    "dob_bs": "2050.11.05",
+    "district": {
+      "ne": "ताप्लेजुंग",
+      "en": "Taplejung",
+      "slug": "taplejung"
+    },
+    "district_code": 1,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "खर्क वहादुर लिम्वु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "पंञ्चायत मा.वि. पथरी शनिश्चरे मोरङ",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग पथरी शनिश्चरे नगरपालिका त्रिवेणी चौक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337211,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 8,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 134
+  }
+}

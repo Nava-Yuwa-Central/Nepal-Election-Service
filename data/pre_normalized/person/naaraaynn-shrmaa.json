@@ -1,0 +1,83 @@
+{
+  "slug": "naaraaynn-shrmaa",
+  "names": [
+    {
+      "ne": "नारायण शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 54,
+    "dob_bs": "2024.12.22",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "लोक मणि शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कल्पना  शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "शास्त्री",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं चन्द्रागिरी नगरपालिका नैकाप",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333579,
+    "party_id": 0,
+    "symbol_id": 1026,
+    "serial_no": 232,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेश्नलिष्ट पिपल्स पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लाटोकोसेरो",
+      "en": ""
+    },
+    "votes_received": 21
+  }
+}

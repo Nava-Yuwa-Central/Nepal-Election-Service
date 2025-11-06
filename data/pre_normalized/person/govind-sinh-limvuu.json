@@ -1,0 +1,84 @@
+{
+  "slug": "govind-sinh-limvuu",
+  "names": [
+    {
+      "ne": "गोविन्द सिंह लिम्वू",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2035.04.07",
+    "district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "district_code": 3,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "father_name": {
+      "ne": "दल बहादुर लिम्वू",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कल्पना  लिम्वू",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "इलाम फाकफोकथुम गाउँपालिका पेलेव",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337420,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 44,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 684
+  }
+}

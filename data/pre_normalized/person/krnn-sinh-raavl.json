@@ -1,0 +1,84 @@
+{
+  "slug": "krnn-sinh-raavl",
+  "names": [
+    {
+      "ne": "कर्ण सिंह रावल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 84,
+    "dob_bs": "1994.08.05",
+    "district": {
+      "ne": "डडेलधुरा",
+      "en": "Dadeldhura",
+      "slug": "dadeldhura"
+    },
+    "district_code": 74,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "डडेलधुरा",
+      "en": "Dadeldhura",
+      "slug": "dadeldhura"
+    },
+    "father_name": {
+      "ne": "कालु सिँह रावल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बेलु देवी रावल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "साक्षर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "३० वर्षे सरकारी सेवाबाट निवृत्त का.स. पदमा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "अनौपचारिक शिक्षा",
+      "en": ""
+    },
+    "address": {
+      "ne": "डडेलधुरा अमरगढी नगरपालिका सोलपरी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333197,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 2334,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 442
+  }
+}

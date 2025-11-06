@@ -1,0 +1,84 @@
+{
+  "slug": "raajendr-prsaad-gauttm",
+  "names": [
+    {
+      "ne": "राजेन्द्र प्रसाद गौत्तम",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2019.09.05",
+    "district": {
+      "ne": "संखुवासभा",
+      "en": "Sankhuwasabha",
+      "slug": "sankhuwasabha"
+    },
+    "district_code": 5,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "संखुवासभा",
+      "en": "Sankhuwasabha",
+      "slug": "sankhuwasabha"
+    },
+    "father_name": {
+      "ne": "नेत्र प्रसाद गौत्तम",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बुद्धिमता  गौत्तम",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "एम.वि.ए.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "निवर्तमान प्रतिनिधि सभा सदस्य भई काम गरेको\nप्रतिनिधि सभाको सार्वजनिक लेखा समितिको सदस्य",
+      "en": ""
+    },
+    "institute": {
+      "ne": "पव्लिक युथ क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "संखुवासभा चैनपुर नगरपालिका फलाटे गाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335908,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 147,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 26721
+  }
+}

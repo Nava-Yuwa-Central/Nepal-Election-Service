@@ -1,0 +1,84 @@
+{
+  "slug": "avdhesh-prsaad-gauro",
+  "names": [
+    {
+      "ne": "अवधेश प्रसाद गौरो",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 65,
+    "dob_bs": "2014.06.02",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "बावु लाल गौरो",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सरस्वती देवी थरुनी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "I.A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "2043 साल देखिको राजनितिक अनुभव",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भारत मोतिहारी",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा जिराभवानी गाउँपालिका हरैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338502,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 1596,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 1283
+  }
+}

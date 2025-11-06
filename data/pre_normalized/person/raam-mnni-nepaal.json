@@ -1,0 +1,83 @@
+{
+  "slug": "raam-mnni-nepaal",
+  "names": [
+    {
+      "ne": "राम मणि नेपाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2032.07.13",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "विष्णु प्रसाद नेपाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. सामाजिक धार्मिक अभियन्तामा संलग्‍न \n२. आध्यात्मिक जागरणका कार्यहरु\n३. सेमिनार गोष्ठी आयोजनामा संलग्न\n४. शैक्षिक धार्मि पर्यटनमा सहयोग",
+      "en": ""
+    },
+    "institute": {
+      "ne": "श्री सरस्वती मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर चाँगुनारायण नगरपालिका गैराघर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336868,
+    "party_id": 0,
+    "symbol_id": 2329,
+    "serial_no": 1008,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपालका लागि नेपाली पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र शंख",
+      "en": ""
+    },
+    "votes_received": 73
+  }
+}

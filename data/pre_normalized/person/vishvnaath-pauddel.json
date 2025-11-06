@@ -1,0 +1,84 @@
+{
+  "slug": "vishvnaath-pauddel",
+  "names": [
+    {
+      "ne": "विश्‍वनाथ पौडेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 47,
+    "dob_bs": "2032.05.30",
+    "district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "district_code": 35,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "father_name": {
+      "ne": "साधुराम  पौडेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "प्रतिभा  शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Ph. D",
+      "en": ""
+    },
+    "experience": {
+      "ne": "उपाध्यक्ष राष्ट्रिय योजना आयोग\nअध्यक्ष संचालक समिति ICIMOD\nअध्यक्ष कोलम्बो ल्पान काउन्सिल\nCHAIR, 2nd RECL, UN-ESCAP",
+      "en": ""
+    },
+    "institute": {
+      "ne": "University of California, Brekeley USA",
+      "en": ""
+    },
+    "address": {
+      "ne": "चितवन रत्ननगर नगरपालिका शान्तिचोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336932,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 1606,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 25022
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "hemraaj-thaapaa",
+  "names": [
+    {
+      "ne": "हेमराज थापा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 30,
+    "dob_bs": "2049.02.06",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "बाजुरा",
+      "en": "Bajura",
+      "slug": "bajura"
+    },
+    "father_name": {
+      "ne": "भिम वहादुर थापा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सडक आन्दोलन\nसमाजसेवा\nपत्रकारिता",
+      "en": ""
+    },
+    "institute": {
+      "ne": "TU, FWU",
+      "en": ""
+    },
+    "address": {
+      "ne": "बाजुरा बुढीगंगा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334754,
+    "party_id": 0,
+    "symbol_id": 2092,
+    "serial_no": 1083,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सिरिन्ज",
+      "en": ""
+    },
+    "votes_received": 2446
+  }
+}

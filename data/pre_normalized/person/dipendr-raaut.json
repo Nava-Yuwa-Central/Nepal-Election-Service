@@ -1,0 +1,84 @@
+{
+  "slug": "dipendr-raaut",
+  "names": [
+    {
+      "ne": "दिपेन्‍द्र राउत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2045.01.09",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "जिवछ  राउत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विभा कुमारी राउत",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "समाजसेवी",
+      "en": ""
+    },
+    "institute": {
+      "ne": "गुरुकुल पाठशाला विराटनगर",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा कर्जन्हा नगरपालिका थल्‍हा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335964,
+    "party_id": 0,
+    "symbol_id": 315,
+    "serial_no": 593,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मुढा",
+      "en": ""
+    },
+    "votes_received": 48
+  }
+}

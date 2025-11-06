@@ -1,0 +1,83 @@
+{
+  "slug": "prem-chirii-sherpaa",
+  "names": [
+    {
+      "ne": "प्रेम छिरी शेर्पा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 40,
+    "dob_bs": "2039.01.01",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "district_code": 45,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "दोलखा",
+      "en": "Dolakha",
+      "slug": "dolakha"
+    },
+    "father_name": {
+      "ne": "साङ  शेर्पा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मनु  गुरुङ",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कास्की पोखरा महानगरपालिका अमरसिंह",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336302,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 1851,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 661
+  }
+}

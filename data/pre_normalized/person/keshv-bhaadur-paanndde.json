@@ -1,0 +1,84 @@
+{
+  "slug": "keshv-bhaadur-paanndde",
+  "names": [
+    {
+      "ne": "केशव बहादुर पाण्डे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 68,
+    "dob_bs": "2011.05.13",
+    "district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "district_code": 14,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "father_name": {
+      "ne": "रंग ध्वज पाण्डे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मेनुका  पाण्डे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क. विभिन्न संघ संस्थामा काम गरेको \nख. भलायडाँडा उच्च मावि ९ वर्ष सम्म सदस्य \nग. गा.पा. गढी मा पूर्व अध्यक्ष",
+      "en": ""
+    },
+    "institute": {
+      "ne": "श्री मावि उदयपुरगढी",
+      "en": ""
+    },
+    "address": {
+      "ne": "उदयपुर उदयपुरगढी गाउँपालिका कुसुमवोटे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333424,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 437,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 34
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "surendr-taamaang",
+  "names": [
+    {
+      "ne": "सुरेन्द्र तामाङ",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 28,
+    "dob_bs": "2050.11.17",
+    "district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "district_code": 25,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "father_name": {
+      "ne": "नैन बहादुर तामाङ",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "सेन्ट लरेन्स कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "नुवाकोट सुर्यगढी गाउँपालिका कान्थुम",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337921,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 939,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 246
+  }
+}

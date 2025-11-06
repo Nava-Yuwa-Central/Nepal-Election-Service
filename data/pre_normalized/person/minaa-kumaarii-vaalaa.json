@@ -1,0 +1,84 @@
+{
+  "slug": "minaa-kumaarii-vaalaa",
+  "names": [
+    {
+      "ne": "मिना कुमारी वाला",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 41,
+    "dob_bs": "2038.03.27",
+    "district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "district_code": 27,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "कृष्ण काजी वाला",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "असोक  नगरकोटी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "देवी मा वि ताथली",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर सूर्यविनायक नगरपालिका तिथली",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333722,
+    "party_id": 0,
+    "symbol_id": 1004,
+    "serial_no": 1253,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हेलमेट",
+      "en": ""
+    },
+    "votes_received": 16
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "administrative_level": 3,
+  "area": null,
+  "attributes": {
+    "sys:area": 123.07
+  },
+  "attributions": [
+    {
+      "details": {
+        "en": {
+          "provenance": "imported",
+          "value": "Imported on 2025-11-05"
+        },
+        "ne": null
+      },
+      "title": {
+        "en": {
+          "provenance": "imported",
+          "value": "GitHub.com/sagautam5/local-states-nepal"
+        },
+        "ne": null
+      }
+    }
+  ],
+  "contacts": null,
+  "created_at": "2025-11-06 03:16:17.193051",
+  "description": null,
+  "id": "entity:location/rural_municipality/she-phoksundo-rural-municipality",
+  "identifiers": [
+    {
+      "scheme": "website",
+      "url": null,
+      "value": "http://www.shephoksundomun.gov.np/"
+    }
+  ],
+  "lat": null,
+  "lng": null,
+  "location_type": "rural_municipality",
+  "misspelled_names": null,
+  "names": [
+    {
+      "en": {
+        "first": null,
+        "full": "She Phoksundo Rural Municipality",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "kind": "PRIMARY",
+      "ne": {
+        "first": null,
+        "full": "शे फोक्सुन्डो गाउपालिका",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      }
+    }
+  ],
+  "parent": "entity:location/district/dolpa",
+  "pictures": null,
+  "short_description": null,
+  "slug": "she-phoksundo-rural-municipality",
+  "sub_type": "rural_municipality",
+  "tags": null,
+  "type": "location",
+  "version_summary": {
+    "actor": {
+      "id": "actor:location-np-importer",
+      "name": "Location NP Importer",
+      "slug": "location-np-importer"
+    },
+    "change_description": "Imported from Nepal administrative map data",
+    "created_at": "2025-11-06 03:16:17.193051",
+    "entity_or_relationship_id": "entity:location/rural_municipality/she-phoksundo-rural-municipality",
+    "id": "version:entity:location/rural_municipality/she-phoksundo-rural-municipality:1",
+    "type": "ENTITY",
+    "version_number": 1
+  }
+}

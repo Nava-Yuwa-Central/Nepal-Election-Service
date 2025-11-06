@@ -1,0 +1,82 @@
+{
+  "slug": "raam-kumaar-tumrok",
+  "names": [
+    {
+      "ne": "राम कुमार तुम्रोक",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2035.02.12",
+    "district": {
+      "ne": "पाँचथर",
+      "en": ""
+    },
+    "district_code": 2,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "पाँचथर",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "विर्ख बहादुर तुम्रोक",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दिलु  राई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "सामान्य",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पाँचथर फिदिम नगरपालिका फेदायक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334325,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 19,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 522
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "bijy-kumaar-pjiyaar",
+  "names": [
+    {
+      "ne": "बिजय कुमार पजियार",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2034.09.28",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "योगेन्‍द्र  पजियार",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "ममता कुमारी पजियार",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Ied",
+      "en": ""
+    },
+    "experience": {
+      "ne": "समाजसेवी र व्यवसाय",
+      "en": ""
+    },
+    "institute": {
+      "ne": "मोहन उच्च मा.वि. रामनगर मिर्चैया",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा कल्याणपुर नगरपालिका अंरङ्ग मझौलिया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338926,
+    "party_id": 0,
+    "symbol_id": 9,
+    "serial_no": 581,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हँसिया र तारा",
+      "en": ""
+    },
+    "votes_received": 725
+  }
+}

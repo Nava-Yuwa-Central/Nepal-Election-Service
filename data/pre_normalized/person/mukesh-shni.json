@@ -1,0 +1,84 @@
+{
+  "slug": "mukesh-shni",
+  "names": [
+    {
+      "ne": "मुकेश सहनि",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 35,
+    "dob_bs": "2043.09.10",
+    "district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "district_code": 14,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "father_name": {
+      "ne": "शम्भु  सहनि",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सन्तोसि  सहनि",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "उदयपुर त्रियुगा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336840,
+    "party_id": 0,
+    "symbol_id": 2324,
+    "serial_no": 424,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता प्रगतिशिल पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कोदालो बोकेको किसान",
+      "en": ""
+    },
+    "votes_received": 38
+  }
+}

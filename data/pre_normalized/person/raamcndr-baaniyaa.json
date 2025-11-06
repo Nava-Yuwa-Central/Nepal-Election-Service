@@ -1,0 +1,84 @@
+{
+  "slug": "raamcndr-baaniyaa",
+  "names": [
+    {
+      "ne": "रामचन्द्र बानिया",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2027.06.21",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "चन्द्र बहादुर बानिया",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मैया  भट्टराई बानिया",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नातक",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक धार्मिक, राजनितिक कार्यहरु समेत",
+      "en": ""
+    },
+    "institute": {
+      "ne": "NBU",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा विर्तामोड नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333457,
+    "party_id": 0,
+    "symbol_id": 2472,
+    "serial_no": 138,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ट्राफिक प्रहरी",
+      "en": ""
+    },
+    "votes_received": 57
+  }
+}

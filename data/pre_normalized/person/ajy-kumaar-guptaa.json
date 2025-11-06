@@ -1,0 +1,84 @@
+{
+  "slug": "ajy-kumaar-guptaa",
+  "names": [
+    {
+      "ne": "अजय कुमार गुप्‍ता",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.04.06",
+    "district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "district_code": 32,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "रौतहट",
+      "en": "Rautahat",
+      "slug": "rautahat"
+    },
+    "father_name": {
+      "ne": "बाबुलाल प्रसाद गुप्‍ता",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विमल  गुप्‍ता",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "SLC Pass",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Judha ma. bi.",
+      "en": ""
+    },
+    "address": {
+      "ne": "रौतहट गौर नगरपालिका दोस्तीया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337542,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 1409,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 26922
+  }
+}

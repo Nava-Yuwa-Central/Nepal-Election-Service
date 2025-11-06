@@ -1,0 +1,84 @@
+{
+  "slug": "krssnn-bhkt-pokhrel",
+  "names": [
+    {
+      "ne": "कृष्ण भक्त पोख्रेल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 55,
+    "dob_bs": "2024.03.20",
+    "district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "district_code": 35,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "father_name": {
+      "ne": "विश्‍वनाथ  पोख्रेल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लक्ष्मी कुमारी पौडेल (पोख्रेल)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नातक कानून",
+      "en": ""
+    },
+    "experience": {
+      "ne": "अधिवक्ताको हैसियतले २० वर्ष हाल वरिष्ठ अधिवक्ता\nसंविधान सभा सदस्य २०७०\nप्रतिनिधि सभा सदस्य २०७४",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्व विद्यालय  ल क्याम्पस",
+      "en": ""
+    },
+    "address": {
+      "ne": "चितवन भरतपुर महानगरपालिका क्याम्पस रोड",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334604,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 1625,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 14652
+  }
+}

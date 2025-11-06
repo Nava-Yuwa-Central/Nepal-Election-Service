@@ -1,0 +1,82 @@
+{
+  "slug": "jyotindr-bhaadur-kunvr",
+  "names": [
+    {
+      "ne": "ज्योतिन्द्र बहादुर कुँवर",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.03.23",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "district_code": 77,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "लोक बहादुर कुँवर",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गीता देवी कुँवर",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पश्चिम) सुनवल नगरपालिका सुनवल",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337098,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 2404,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 23
+  }
+}

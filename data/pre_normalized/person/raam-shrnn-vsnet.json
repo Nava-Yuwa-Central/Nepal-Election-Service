@@ -1,0 +1,84 @@
+{
+  "slug": "raam-shrnn-vsnet",
+  "names": [
+    {
+      "ne": "राम शरण वस्नेत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 60,
+    "dob_bs": "2018.08.18",
+    "district": {
+      "ne": "गोरखा",
+      "en": "Gorkha",
+      "slug": "gorkha"
+    },
+    "district_code": 36,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "गोरखा",
+      "en": "Gorkha",
+      "slug": "gorkha"
+    },
+    "father_name": {
+      "ne": "लिला बहादुर वस्नेत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दुर्गा कुमारी वस्नेत",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "गोरखा गोरखा नगरपालिका घलाङ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333958,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 1660,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 16785
+  }
+}

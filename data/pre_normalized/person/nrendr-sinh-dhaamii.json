@@ -1,0 +1,84 @@
+{
+  "slug": "nrendr-sinh-dhaamii",
+  "names": [
+    {
+      "ne": "नरेन्द्र सिंह धामी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 31,
+    "dob_bs": "2047.10.10",
+    "district": {
+      "ne": "दार्चुला",
+      "en": "Darchula",
+      "slug": "darchula"
+    },
+    "district_code": 72,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "दार्चुला",
+      "en": "Darchula",
+      "slug": "darchula"
+    },
+    "father_name": {
+      "ne": "आल सिंह धामी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अंकिता  बिष्ट धामी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दार्चुला दुहुँ गाउँपालिका कम्दा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333901,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2312,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 380
+  }
+}

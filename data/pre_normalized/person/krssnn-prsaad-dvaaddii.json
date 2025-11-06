@@ -1,0 +1,83 @@
+{
+  "slug": "krssnn-prsaad-dvaaddii",
+  "names": [
+    {
+      "ne": "कृष्ण प्रसाद दवाडी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2027.03.24",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "चितवन",
+      "en": "Chitwan",
+      "slug": "chitwan"
+    },
+    "father_name": {
+      "ne": "टोक नाथ दवाडी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "लक्ष्मी देवी अर्याल (दवाडी)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "चितवन रत्ननगर नगरपालिका पञ्चकन्या",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337286,
+    "party_id": 0,
+    "symbol_id": 85,
+    "serial_no": 1147,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "7",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल आमा पार्टी(एकल चुनाव चिन्ह)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "बच्चा काखमा लिएकी आमा",
+      "en": ""
+    },
+    "votes_received": 77
+  }
+}

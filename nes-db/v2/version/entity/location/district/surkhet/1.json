@@ -1,0 +1,104 @@
+{
+  "actor": {
+    "id": "actor:location-np-importer",
+    "name": "Location NP Importer",
+    "slug": "location-np-importer"
+  },
+  "change_description": "Imported from Nepal administrative map data",
+  "created_at": "2025-11-06 03:16:17.300034",
+  "entity_or_relationship_id": "entity:location/district/surkhet",
+  "id": "version:entity:location/district/surkhet:1",
+  "snapshot": {
+    "administrative_level": 2,
+    "area": null,
+    "attributes": {
+      "headquarter": {
+        "en": {
+          "provenance": "imported",
+          "value": "Birendranagar"
+        },
+        "ne": {
+          "provenance": "imported",
+          "value": "बिरेन्द्रनगर"
+        }
+      },
+      "sys:area": 2451.0
+    },
+    "attributions": [
+      {
+        "details": {
+          "en": {
+            "provenance": "imported",
+            "value": "Imported on 2025-11-05"
+          },
+          "ne": null
+        },
+        "title": {
+          "en": {
+            "provenance": "imported",
+            "value": "GitHub.com/sagautam5/local-states-nepal"
+          },
+          "ne": null
+        }
+      }
+    ],
+    "contacts": null,
+    "created_at": "2025-11-06 03:16:17.300034",
+    "description": null,
+    "id": "entity:location/district/surkhet",
+    "identifiers": [
+      {
+        "scheme": "website",
+        "url": null,
+        "value": "https://dccsurkhet.gov.np/"
+      }
+    ],
+    "lat": null,
+    "lng": null,
+    "location_type": "district",
+    "misspelled_names": null,
+    "names": [
+      {
+        "en": {
+          "first": null,
+          "full": "Surkhet",
+          "last": null,
+          "middle": null,
+          "prefix": null,
+          "suffix": null
+        },
+        "kind": "PRIMARY",
+        "ne": {
+          "first": null,
+          "full": "सुर्खेत",
+          "last": null,
+          "middle": null,
+          "prefix": null,
+          "suffix": null
+        }
+      }
+    ],
+    "parent": "entity:location/province/karnali",
+    "pictures": null,
+    "short_description": null,
+    "slug": "surkhet",
+    "sub_type": "district",
+    "tags": null,
+    "type": "location",
+    "version_summary": {
+      "actor": {
+        "id": "actor:location-np-importer",
+        "name": "Location NP Importer",
+        "slug": "location-np-importer"
+      },
+      "change_description": "Imported from Nepal administrative map data",
+      "created_at": "2025-11-06 03:16:17.300034",
+      "entity_or_relationship_id": "entity:location/district/surkhet",
+      "id": "version:entity:location/district/surkhet:1",
+      "type": "ENTITY",
+      "version_number": 1
+    }
+  },
+  "type": "ENTITY",
+  "version_number": 1
+}

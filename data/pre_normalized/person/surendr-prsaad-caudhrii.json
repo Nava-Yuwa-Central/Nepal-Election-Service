@@ -1,0 +1,84 @@
+{
+  "slug": "surendr-prsaad-caudhrii",
+  "names": [
+    {
+      "ne": "सुरेन्‍द्र प्रसाद चौधरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 64,
+    "dob_bs": "2014.08.25",
+    "district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "district_code": 34,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "पर्सा",
+      "en": "Parsa",
+      "slug": "parsa"
+    },
+    "father_name": {
+      "ne": "रामदयाल महतो थारु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गिता देवी चौधरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "चार पटक प्रतिनिधी सभा सदस्य भएको\nवाणिज्य तथा उद्योग आपुर्ति मन्त्री विज्ञान तथा प्रविधि मन्त्री पार्टी सचेतक\nसविधान सभा सदस्यमा निर्वाचित भई संविधान निर्माण प्रकृयामा भाग लिएको \nजिल्ला सभापती तथा केन्द्रिय सदस्य",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्व विद्यालय किर्तिपुर काठमाडौं",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्सा पटेर्वा सुगौली गाउँपालिका पथरैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337792,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 1584,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 24152
+  }
+}

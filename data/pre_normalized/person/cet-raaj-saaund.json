@@ -1,0 +1,84 @@
+{
+  "slug": "cet-raaj-saaund",
+  "names": [
+    {
+      "ne": "चेत राज साउँद",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2034.02.28",
+    "district": {
+      "ne": "कैलाली",
+      "en": "Kailali",
+      "slug": "kailali"
+    },
+    "district_code": 71,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "अछाम",
+      "en": "Acham",
+      "slug": "acham"
+    },
+    "father_name": {
+      "ne": "पदम बहादुर साउँद",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "धना देवी साउँद",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कैलाली गौरीगंगा नगरपालिका अण्डैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336372,
+    "party_id": 0,
+    "symbol_id": 2305,
+    "serial_no": 2295,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "4",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मौलिक जरोकिलो पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "किबोर्ड सहितको कम्प्युटर",
+      "en": ""
+    },
+    "votes_received": 199
+  }
+}

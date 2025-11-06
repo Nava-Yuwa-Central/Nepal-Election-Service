@@ -1,0 +1,91 @@
+{
+  "administrative_level": 2,
+  "area": null,
+  "attributes": {
+    "headquarter": {
+      "en": {
+        "provenance": "imported",
+        "value": "Ghorahi"
+      },
+      "ne": {
+        "provenance": "imported",
+        "value": "घोराही"
+      }
+    },
+    "sys:area": 2955.0
+  },
+  "attributions": [
+    {
+      "details": {
+        "en": {
+          "provenance": "imported",
+          "value": "Imported on 2025-11-05"
+        },
+        "ne": null
+      },
+      "title": {
+        "en": {
+          "provenance": "imported",
+          "value": "GitHub.com/sagautam5/local-states-nepal"
+        },
+        "ne": null
+      }
+    }
+  ],
+  "contacts": null,
+  "created_at": "2025-11-06 03:16:16.958074",
+  "description": null,
+  "id": "entity:location/district/dang",
+  "identifiers": [
+    {
+      "scheme": "website",
+      "url": null,
+      "value": "https://dccdang.gov.np/"
+    }
+  ],
+  "lat": null,
+  "lng": null,
+  "location_type": "district",
+  "misspelled_names": null,
+  "names": [
+    {
+      "en": {
+        "first": null,
+        "full": "Dang",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "kind": "PRIMARY",
+      "ne": {
+        "first": null,
+        "full": "दाङ",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      }
+    }
+  ],
+  "parent": "entity:location/province/lumbini",
+  "pictures": null,
+  "short_description": null,
+  "slug": "dang",
+  "sub_type": "district",
+  "tags": null,
+  "type": "location",
+  "version_summary": {
+    "actor": {
+      "id": "actor:location-np-importer",
+      "name": "Location NP Importer",
+      "slug": "location-np-importer"
+    },
+    "change_description": "Imported from Nepal administrative map data",
+    "created_at": "2025-11-06 03:16:16.958074",
+    "entity_or_relationship_id": "entity:location/district/dang",
+    "id": "version:entity:location/district/dang:1",
+    "type": "ENTITY",
+    "version_number": 1
+  }
+}

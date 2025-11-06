@@ -1,0 +1,82 @@
+{
+  "slug": "bodhraaj-regmii",
+  "names": [
+    {
+      "ne": "बोधराज रेग्मी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 32,
+    "dob_bs": "2047.05.27",
+    "district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "district_code": 41,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "स्याङ्जा",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "नरेन्द्र प्रसद रेग्मी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "संगिता  पराजुली रेग्मी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "समाजसेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "P N Campus",
+      "en": ""
+    },
+    "address": {
+      "ne": "स्याङ्जा पुतलीबजार नगरपालिका नयाँबजार",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333649,
+    "party_id": 0,
+    "symbol_id": 2445,
+    "serial_no": 1768,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय स्वतन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "गोलाकार भित्र घण्टी",
+      "en": ""
+    },
+    "votes_received": 6065
+  }
+}

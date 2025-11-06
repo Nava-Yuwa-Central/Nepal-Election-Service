@@ -1,0 +1,84 @@
+{
+  "slug": "lilau-drjii",
+  "names": [
+    {
+      "ne": "लिलौ दर्जी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 73,
+    "dob_bs": "2005.09.05",
+    "district": {
+      "ne": "बाँके",
+      "en": "Banke",
+      "slug": "banke"
+    },
+    "district_code": 65,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "बाँके",
+      "en": "Banke",
+      "slug": "banke"
+    },
+    "father_name": {
+      "ne": "बहादुर  दर्जी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "खतुन  दर्जी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बाँके नेपालगंज उपमहानगरपालिका सल्यानी बाग सी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336109,
+    "party_id": 0,
+    "symbol_id": 2292,
+    "serial_no": 2200,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनसमाजवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पाँचकुने तारा",
+      "en": ""
+    },
+    "votes_received": 141
+  }
+}

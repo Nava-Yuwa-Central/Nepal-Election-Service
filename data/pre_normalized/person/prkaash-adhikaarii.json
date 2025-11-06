@@ -1,0 +1,83 @@
+{
+  "slug": "prkaash-adhikaarii",
+  "names": [
+    {
+      "ne": "प्रकाश अधिकारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.07.19",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "ललितपुर",
+      "en": "Lalitpur",
+      "slug": "lalitpur"
+    },
+    "father_name": {
+      "ne": "ध्रुब कुष्ण अधिकारी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुनिता  सापकोटा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "प्रविणता प्रमाण पत्र तह उत्तीर्ण",
+      "en": ""
+    },
+    "experience": {
+      "ne": "१. साहित्य क्षेत्रका विभिन्न विद्यामा सम्लग्न विगत 35 वर्षदेखि\n२. समाज सेवा विगत ३५ वर्ष देखि",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्‍वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं काठमाण्डौ महानगरपालिका दिब्यश्‍वरी मार्ग",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335809,
+    "party_id": 0,
+    "symbol_id": 2083,
+    "serial_no": 1021,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "चेसबोर्ड",
+      "en": ""
+    },
+    "votes_received": 12
+  }
+}

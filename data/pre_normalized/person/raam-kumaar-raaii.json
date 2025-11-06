@@ -1,0 +1,84 @@
+{
+  "slug": "raam-kumaar-raaii",
+  "names": [
+    {
+      "ne": "राम कुमार राई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 50,
+    "dob_bs": "2028.12.02",
+    "district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "district_code": 14,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "उदयपुर",
+      "en": "Udayapur",
+      "slug": "udayapur"
+    },
+    "father_name": {
+      "ne": "काशिाराज  राई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सीता कुमारी राई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क. प्रशासनको अनुभव \nख. सुभीसुधार अनुभव \nग. नापी अनुभव \nघ. स्थानीय सरकारको अनुभव",
+      "en": ""
+    },
+    "institute": {
+      "ne": "श्री त्रिवेणी उच्च मावि",
+      "en": ""
+    },
+    "address": {
+      "ne": "उदयपुर कटारी  नगरपालिका बलाहा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333474,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 428,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 10379
+  }
+}

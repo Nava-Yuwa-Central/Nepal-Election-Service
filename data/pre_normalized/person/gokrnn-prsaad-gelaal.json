@@ -1,0 +1,84 @@
+{
+  "slug": "gokrnn-prsaad-gelaal",
+  "names": [
+    {
+      "ne": "गोकर्ण प्रसाद गेलाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 39,
+    "dob_bs": "2040.05.08",
+    "district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "district_code": 27,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "शिव राम गेलाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सुभद्रा  गेलाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "slc",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "चाँगुनारायण मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर चाँगुनारायण नगरपालिका गेलाल गाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334013,
+    "party_id": 0,
+    "symbol_id": 2124,
+    "serial_no": 1229,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "टि टेबुल",
+      "en": ""
+    },
+    "votes_received": 140
+  }
+}

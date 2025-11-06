@@ -1,0 +1,84 @@
+{
+  "slug": "ym-naath-upaadhyaay",
+  "names": [
+    {
+      "ne": "यम नाथ उपाध्याय",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 32,
+    "dob_bs": "2046.11.08",
+    "district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "district_code": 47,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "कपिलवस्तु",
+      "en": "Kapilvastu",
+      "slug": "kapilvastu"
+    },
+    "father_name": {
+      "ne": "बिष्णु प्रसाद उपाध्याय",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नातकोत्तर राजनीतिशास्त्र",
+      "en": ""
+    },
+    "experience": {
+      "ne": "नीति अनुसन्धानको क्षेत्रमा २ वर्ष संस्थाको अध्यक्ष रही काम गरेको ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्‍वविद्यालय किर्तिपुर काठमाण्डौं",
+      "en": ""
+    },
+    "address": {
+      "ne": "कपिलवस्तु शिवराज नगरपालिका शिवपुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333221,
+    "party_id": 0,
+    "symbol_id": 2305,
+    "serial_no": 2002,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मौलिक जरोकिलो पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "किबोर्ड सहितको कम्प्युटर",
+      "en": ""
+    },
+    "votes_received": 169
+  }
+}

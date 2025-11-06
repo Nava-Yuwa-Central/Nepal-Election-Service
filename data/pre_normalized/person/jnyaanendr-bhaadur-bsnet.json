@@ -1,0 +1,83 @@
+{
+  "slug": "jnyaanendr-bhaadur-bsnet",
+  "names": [
+    {
+      "ne": "ज्ञानेन्द्र बहादुर बस्नेत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 59,
+    "dob_bs": "2020.01.15",
+    "district": {
+      "ne": "सोलुखुम्बु",
+      "en": ""
+    },
+    "district_code": 11,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "कैलाली",
+      "en": "Kailali",
+      "slug": "kailali"
+    },
+    "father_name": {
+      "ne": "पदम बहादुर बस्नेत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "टिकु कुमारी बस्नेत",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "नेपाली सेनामा सेवा गरी निवृत भएको\nसामाजिक सेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "रत्न राज्य क्याम्पस काठमाण्डौ",
+      "en": ""
+    },
+    "address": {
+      "ne": "सोलुखुम्बु थुलुङ दुधकोशी गाउँपालिका रुकुरा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334189,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 390,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 279
+  }
+}

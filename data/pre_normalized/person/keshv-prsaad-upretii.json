@@ -1,0 +1,84 @@
+{
+  "slug": "keshv-prsaad-upretii",
+  "names": [
+    {
+      "ne": "केशव प्रसाद उप्रेती",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 37,
+    "dob_bs": "2041.10.02",
+    "district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "district_code": 25,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "नुवाकोट",
+      "en": "Nuwakot",
+      "slug": "nuwakot"
+    },
+    "father_name": {
+      "ne": "राम प्रसाद उप्रेती",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अन्नपुर्ण  उप्रेती",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "८ पास",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "कुम्भेश्वर मा.वि.,सुनखानी",
+      "en": ""
+    },
+    "address": {
+      "ne": "नुवाकोट शिवपुरी गाउँपालिका गेरुवागाउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336879,
+    "party_id": 0,
+    "symbol_id": 9,
+    "serial_no": 938,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हँसिया र तारा",
+      "en": ""
+    },
+    "votes_received": 970
+  }
+}

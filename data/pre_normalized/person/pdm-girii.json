@@ -1,0 +1,84 @@
+{
+  "slug": "pdm-girii",
+  "names": [
+    {
+      "ne": "पदम गिरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2033.11.28",
+    "district": {
+      "ne": "पर्वत",
+      "en": "Parwat",
+      "slug": "parwat"
+    },
+    "district_code": 51,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "पर्वत",
+      "en": "Parwat",
+      "slug": "parwat"
+    },
+    "father_name": {
+      "ne": "बेले  गिरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जुनु कुमारी गिरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नाकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "पर्वत कुश्मा नगरपालिका चुत्रे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334558,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 2038,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "Elected",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 29872
+  }
+}

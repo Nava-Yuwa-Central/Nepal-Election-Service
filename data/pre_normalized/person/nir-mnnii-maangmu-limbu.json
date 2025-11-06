@@ -1,0 +1,84 @@
+{
+  "slug": "nir-mnnii-maangmu-limbu",
+  "names": [
+    {
+      "ne": "निर मणी माङमु लिम्बु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 43,
+    "dob_bs": "2036.04.07",
+    "district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "district_code": 3,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "father_name": {
+      "ne": "सनक लाल लिम्बु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "राज कुमारी इदिङगो लिम्बु",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "इलाम चुलाचुली गाउँपालिका पेल्टीमारि",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333727,
+    "party_id": 0,
+    "symbol_id": 92,
+    "serial_no": 47,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "लोकतान्त्रिक समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "साइकल",
+      "en": ""
+    },
+    "votes_received": 69
+  }
+}

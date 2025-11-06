@@ -1,0 +1,84 @@
+{
+  "slug": "vl-raam-prjaapti",
+  "names": [
+    {
+      "ne": "वल राम प्रजापति",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 36,
+    "dob_bs": "2042.11.15",
+    "district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "district_code": 27,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "लतं भक्त प्रजापति",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मिना  प्रजापति",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "मदन भण्डारी मेमोरियल कलेज",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर भक्तपुर नगरपालिका क्वाठण्डौ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333276,
+    "party_id": 0,
+    "symbol_id": 2305,
+    "serial_no": 1224,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मौलिक जरोकिलो पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "किबोर्ड सहितको कम्प्युटर",
+      "en": ""
+    },
+    "votes_received": 336
+  }
+}

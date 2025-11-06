@@ -1,0 +1,84 @@
+{
+  "slug": "om-sinh",
+  "names": [
+    {
+      "ne": "ओम सिंह",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 26,
+    "dob_bs": "2053.01.18",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "सगम लाल सिंह",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "- - -",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "ईन्जिनियर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "ईन्जिनियर",
+      "en": ""
+    },
+    "institute": {
+      "ne": "अन्ना विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा लहान नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333213,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 521,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 58
+  }
+}

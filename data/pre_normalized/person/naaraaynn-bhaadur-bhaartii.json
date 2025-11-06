@@ -1,0 +1,84 @@
+{
+  "slug": "naaraaynn-bhaadur-bhaartii",
+  "names": [
+    {
+      "ne": "नारायण बहादुर भारती",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.10.06",
+    "district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "district_code": 4,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "झापा",
+      "en": "Jhapa",
+      "slug": "jhapa"
+    },
+    "father_name": {
+      "ne": "डिग विर भारती",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "ने वि संघ केन्द्रिय सदस्य\nनेपाली कांग्रेस बि पि केन्द्रिय सदस्य",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रि वि वि",
+      "en": ""
+    },
+    "address": {
+      "ne": "झापा अर्जुनधारा नगरपालिका फुलवारी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336176,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 73,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 446
+  }
+}

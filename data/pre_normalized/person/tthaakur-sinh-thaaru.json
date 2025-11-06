@@ -1,0 +1,84 @@
+{
+  "slug": "tthaakur-sinh-thaaru",
+  "names": [
+    {
+      "ne": "ठाकुर सिंह थारु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.05.14",
+    "district": {
+      "ne": "बर्दिया",
+      "en": "Bardiya",
+      "slug": "bardiya"
+    },
+    "district_code": 66,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "बर्दिया",
+      "en": "Bardiya",
+      "slug": "bardiya"
+    },
+    "father_name": {
+      "ne": "भिखु  थारु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "जगरानी  चौधरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बर्दिया बढैयाताल गाउँपालिका बढैया",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335439,
+    "party_id": 0,
+    "symbol_id": 2306,
+    "serial_no": 2217,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नागरिक उन्मुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पिधँ भएको सादा ढकिया",
+      "en": ""
+    },
+    "votes_received": 23993
+  }
+}

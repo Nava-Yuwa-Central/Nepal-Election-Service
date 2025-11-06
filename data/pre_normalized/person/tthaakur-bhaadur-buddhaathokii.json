@@ -1,0 +1,84 @@
+{
+  "slug": "tthaakur-bhaadur-buddhaathokii",
+  "names": [
+    {
+      "ne": "ठाकुर बहादुर बुढाथोकी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2032.08.23",
+    "district": {
+      "ne": "दोलखा",
+      "en": "Dolakha",
+      "slug": "dolakha"
+    },
+    "district_code": 17,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "दोलखा",
+      "en": "Dolakha",
+      "slug": "dolakha"
+    },
+    "father_name": {
+      "ne": "जगत बहादुर बुढाथोकी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "निता  ठकुरी (बुढाथोकी)",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "सामान्य लेखपढ",
+      "en": ""
+    },
+    "experience": {
+      "ne": "कृषिमा सामान्य ज्ञान\nराजनीतिमा सामान्य",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "दोलखा गौरिशंकर  गाउँपालिका तिनेरु",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333793,
+    "party_id": 0,
+    "symbol_id": 2456,
+    "serial_no": 605,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "लोहोरो सिलौटो",
+      "en": ""
+    },
+    "votes_received": 118
+  }
+}

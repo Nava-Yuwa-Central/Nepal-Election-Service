@@ -1,0 +1,84 @@
+{
+  "slug": "laal-bhaadur-ktthaayt",
+  "names": [
+    {
+      "ne": "लाल बहादुर कठायत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 34,
+    "dob_bs": "2044.07.12",
+    "district": {
+      "ne": "डडेलधुरा",
+      "en": "Dadeldhura",
+      "slug": "dadeldhura"
+    },
+    "district_code": 74,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "दैलेख",
+      "en": "Dailekh",
+      "slug": "dailekh"
+    },
+    "father_name": {
+      "ne": "नर बहादुर कठायत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनैतिक क्षेत्रमा काम गरेको अनुभव\nकृषि क्षेत्रमा काम गरेको अनुभव\nसामाजिक क्षेत्रमा काम गरेको अनुभव",
+      "en": ""
+    },
+    "institute": {
+      "ne": "कालिका उमावि आठबिस दैलेख",
+      "en": ""
+    },
+    "address": {
+      "ne": "दैलेख ठाँटीकाँध गाउँपालिका वाजपानि",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338334,
+    "party_id": 0,
+    "symbol_id": 2462,
+    "serial_no": 2337,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "क्रस खुकुरी",
+      "en": ""
+    },
+    "votes_received": 85
+  }
+}

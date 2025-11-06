@@ -1,0 +1,84 @@
+{
+  "slug": "siriiyaa-paasmaan",
+  "names": [
+    {
+      "ne": "सिरीया पासमान",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 53,
+    "dob_bs": "2026.03.18",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "झवर  पासमान",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "फूलकेसरी देवी पासमान",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "कक्षा-8",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक कार्कर्ता भई काम गरेकाो",
+      "en": ""
+    },
+    "institute": {
+      "ne": "कन्याभुत विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा भगवानपुर गाउँपालिका ठाढी विशवासपद्ट्टी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333261,
+    "party_id": 0,
+    "symbol_id": 12,
+    "serial_no": 519,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल मजदुर किसान पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "मादल",
+      "en": ""
+    },
+    "votes_received": 94
+  }
+}

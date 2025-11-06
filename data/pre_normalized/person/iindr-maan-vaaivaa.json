@@ -1,0 +1,84 @@
+{
+  "slug": "iindr-maan-vaaivaa",
+  "names": [
+    {
+      "ne": "ईन्द्र मान वाइवा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 53,
+    "dob_bs": "2026.02.18",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "मंगल वहादुर वाइवा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "छोइसाङ्ग मायाँ स्याङ्गतान",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "६ कक्षाा",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनीति/कृषि",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जनता कल्याण प्रा वि",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही बागमती नगरपालिका धरहरा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339132,
+    "party_id": 0,
+    "symbol_id": 35,
+    "serial_no": 869,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "मंगोल नेशनल अर्गनाइजेसन",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "कुखुराको भाले",
+      "en": ""
+    },
+    "votes_received": 486
+  }
+}

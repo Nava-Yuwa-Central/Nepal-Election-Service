@@ -1,0 +1,84 @@
+{
+  "slug": "yaam-prsaad-limbuu",
+  "names": [
+    {
+      "ne": "याम प्रसाद लिम्ब‍ू",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.12.23",
+    "district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "district_code": 3,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "इलाम",
+      "en": "Ilam",
+      "slug": "ilam"
+    },
+    "father_name": {
+      "ne": "हर्क प्रसाद लिम्ब‍ू",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सानु  रिमाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "इलाम फाकफोकथुम गाउँपालिका नावु",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334599,
+    "party_id": 0,
+    "symbol_id": 2278,
+    "serial_no": 43,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ढल्केको छाता",
+      "en": ""
+    },
+    "votes_received": 724
+  }
+}

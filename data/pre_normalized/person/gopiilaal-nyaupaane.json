@@ -1,0 +1,83 @@
+{
+  "slug": "gopiilaal-nyaupaane",
+  "names": [
+    {
+      "ne": "गोपीलाल न्यौपाने",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 57,
+    "dob_bs": "2021.08.22",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "बारा",
+      "en": "Bara",
+      "slug": "bara"
+    },
+    "father_name": {
+      "ne": "यज्ञ प्रसाद न्यौपाने",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "हरि माया न्यौपाने",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Ph. D",
+      "en": ""
+    },
+    "experience": {
+      "ne": "२५ वर्ष क्याम्पस प्रमुख\n३३ वर्ष प्रधानाध्यापक पेशा\nमनोसामाजिक परामर्शदाता\nविभिन्न पुस्तकहरुू लेखेको।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रि.वि. काठमाडौं",
+      "en": ""
+    },
+    "address": {
+      "ne": "काठमाडौं टोखा नगरपालिका श्रीटोल",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333440,
+    "party_id": 0,
+    "symbol_id": 2482,
+    "serial_no": 1092,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्यमुखी फूल",
+      "en": ""
+    },
+    "votes_received": 93
+  }
+}

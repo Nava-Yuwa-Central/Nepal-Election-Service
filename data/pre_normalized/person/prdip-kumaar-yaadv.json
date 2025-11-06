@@ -1,0 +1,84 @@
+{
+  "slug": "prdip-kumaar-yaadv",
+  "names": [
+    {
+      "ne": "प्रदिप कुमार यादव",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 43,
+    "dob_bs": "2035.08.22",
+    "district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "district_code": 21,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "महोत्तरी",
+      "en": "Mahottari",
+      "slug": "mahottari"
+    },
+    "father_name": {
+      "ne": "जागेश्‍वर  यादव",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "मुर्ति देवी यादव",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "महोत्तरी भँगाहा नगरपालिका अजगेवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339108,
+    "party_id": 0,
+    "symbol_id": 29,
+    "serial_no": 779,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल संघीय समाजवादी पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "बस",
+      "en": ""
+    },
+    "votes_received": 818
+  }
+}

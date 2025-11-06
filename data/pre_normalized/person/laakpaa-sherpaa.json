@@ -1,0 +1,83 @@
+{
+  "slug": "laakpaa-sherpaa",
+  "names": [
+    {
+      "ne": "लाक्पा शेर्पा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 40,
+    "dob_bs": "2038.07.15",
+    "district": {
+      "ne": "सोलुखुम्बु",
+      "en": ""
+    },
+    "district_code": 11,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "भोजपुर",
+      "en": "Bhojpur",
+      "slug": "bhojpur"
+    },
+    "father_name": {
+      "ne": "पासाङ  शेर्पा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "उषा  दाहाल शेर्पा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्‍नातकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक अभियान्ता",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "सोलुखुम्बु सोलु दुधकुण्ड नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335579,
+    "party_id": 0,
+    "symbol_id": 2278,
+    "serial_no": 388,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनता समाजवादी पार्टी, नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ढल्केको छाता",
+      "en": ""
+    },
+    "votes_received": 901
+  }
+}

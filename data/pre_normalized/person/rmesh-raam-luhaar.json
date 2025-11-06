@@ -1,0 +1,84 @@
+{
+  "slug": "rmesh-raam-luhaar",
+  "names": [
+    {
+      "ne": "रमेश राम लुहार",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 42,
+    "dob_bs": "2037.05.10",
+    "district": {
+      "ne": "दार्चुला",
+      "en": "Darchula",
+      "slug": "darchula"
+    },
+    "district_code": 72,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "दार्चुला",
+      "en": "Darchula",
+      "slug": "darchula"
+    },
+    "father_name": {
+      "ne": "जयधन राम लुहार",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सारनी देवी लुहार",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कन्चनपुर भीमदत्त नगरपालिका गौरादेवी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335913,
+    "party_id": 0,
+    "symbol_id": 56,
+    "serial_no": 2317,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "संघीय लोकतान्त्रिक राष्ट्रिय मञ्च",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "दाप सहितको खुकुरी",
+      "en": ""
+    },
+    "votes_received": 46
+  }
+}

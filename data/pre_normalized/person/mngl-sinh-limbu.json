@@ -1,0 +1,84 @@
+{
+  "slug": "mngl-sinh-limbu",
+  "names": [
+    {
+      "ne": "मंगल सिंह लिम्बु",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 45,
+    "dob_bs": "2034.04.01",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "ताप्लेजुंग",
+      "en": "Taplejung",
+      "slug": "taplejung"
+    },
+    "father_name": {
+      "ne": "ठाकुर सिंह लिम्बु",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सोम कुमारी लिम्बु",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनीति, समाजसेवा, कृषि, पशुपालन",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी धरान उपमहानगरपालिका तिनधारे",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337941,
+    "party_id": 0,
+    "symbol_id": 2292,
+    "serial_no": 302,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "जनसमाजवादी पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पाँचकुने तारा",
+      "en": ""
+    },
+    "votes_received": 349
+  }
+}

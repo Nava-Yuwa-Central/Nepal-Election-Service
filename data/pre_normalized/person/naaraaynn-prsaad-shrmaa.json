@@ -1,0 +1,84 @@
+{
+  "slug": "naaraaynn-prsaad-shrmaa",
+  "names": [
+    {
+      "ne": "नारायण प्रसाद शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 53,
+    "dob_bs": "2025.08.18",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "कृष्ण प्रसाद शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "दुर्गा देवि भट्टराई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "भैरहवा मा.बि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही सिद्धार्थनगर नगरपालिका खजहना",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335480,
+    "party_id": 0,
+    "symbol_id": 2460,
+    "serial_no": 1929,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "अङ्गुरको झुप्पा",
+      "en": ""
+    },
+    "votes_received": 11
+  }
+}

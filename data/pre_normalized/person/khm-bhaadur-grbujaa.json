@@ -1,0 +1,84 @@
+{
+  "slug": "khm-bhaadur-grbujaa",
+  "names": [
+    {
+      "ne": "खम बहादुर गर्बुजा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 57,
+    "dob_bs": "2022.01.15",
+    "district": {
+      "ne": "म्याग्दी",
+      "en": "Myagdi",
+      "slug": "myagdi"
+    },
+    "district_code": 49,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "म्याग्दी",
+      "en": "Myagdi",
+      "slug": "myagdi"
+    },
+    "father_name": {
+      "ne": "चक्रविर  गर्बुजा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "विष्णु कुमारी गर्बुजा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "म्याग्दी रघुगंगा गाउँपालिका डाडाँगाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336585,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 2016,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "Elected",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 24021
+  }
+}

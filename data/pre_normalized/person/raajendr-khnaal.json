@@ -1,0 +1,83 @@
+{
+  "slug": "raajendr-khnaal",
+  "names": [
+    {
+      "ne": "राजेन्द्र खनाल",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2034.08.25",
+    "district": {
+      "ne": "काठमाडौं",
+      "en": ""
+    },
+    "district_code": 26,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "गोरखा",
+      "en": "Gorkha",
+      "slug": "gorkha"
+    },
+    "father_name": {
+      "ne": "जिवेन्द्र  खनाल",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "देवकी  खनाल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "गोरखा आरूघाट गाउँपालिका डाँडागाउँ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335044,
+    "party_id": 0,
+    "symbol_id": 85,
+    "serial_no": 1120,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "6",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल आमा पार्टी(एकल चुनाव चिन्ह)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "बच्चा काखमा लिएकी आमा",
+      "en": ""
+    },
+    "votes_received": 67
+  }
+}

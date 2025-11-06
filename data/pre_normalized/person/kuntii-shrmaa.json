@@ -1,0 +1,84 @@
+{
+  "slug": "kuntii-shrmaa",
+  "names": [
+    {
+      "ne": "कुन्ती शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 32,
+    "dob_bs": "2046.12.22",
+    "district": {
+      "ne": "बाँके",
+      "en": "Banke",
+      "slug": "banke"
+    },
+    "district_code": 65,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "दाङ",
+      "en": "Dang",
+      "slug": "dang"
+    },
+    "father_name": {
+      "ne": "लोक राज शर्मा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "भोला नाथ शर्मा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "बाँके कोहलपुर नगरपालिका विद्युत रोड",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333723,
+    "party_id": 0,
+    "symbol_id": 86,
+    "serial_no": 2188,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली कांग्रेस (बी.पी.)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "करुवा",
+      "en": ""
+    },
+    "votes_received": 134
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "bidyaaptii-jhaa",
+  "names": [
+    {
+      "ne": "बिद्यापती झा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2037.08.21",
+    "district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "district_code": 16,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सिराहा",
+      "en": "Siraha",
+      "slug": "siraha"
+    },
+    "father_name": {
+      "ne": "बौवेलाल  झा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "स‌ंजय  झा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "S.L.C.",
+      "en": ""
+    },
+    "experience": {
+      "ne": "राजनैतिक व्यावसाय कृषि",
+      "en": ""
+    },
+    "institute": {
+      "ne": "वस्तिपुर मा.वि.",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिराहा लहान नगरपालिका गणेशपुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334151,
+    "party_id": 0,
+    "symbol_id": 2057,
+    "serial_no": 522,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "ज्याबल",
+      "en": ""
+    },
+    "votes_received": 45
+  }
+}

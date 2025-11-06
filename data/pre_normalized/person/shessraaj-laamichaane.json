@@ -1,0 +1,82 @@
+{
+  "slug": "shessraaj-laamichaane",
+  "names": [
+    {
+      "ne": "शेषराज लामिछाने",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 39,
+    "dob_bs": "2040.06.05",
+    "district": {
+      "ne": "काभ्रेपलाञ्चोक",
+      "en": ""
+    },
+    "district_code": 29,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "काभ्रेपलाञ्चोक",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "ओम प्रकाश लामिछाने",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गौरी  लामिछाने",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "HSEB",
+      "en": ""
+    },
+    "address": {
+      "ne": "काभ्रेपलाञ्चोक पाँचखाल नगरपालिका जनताडिही",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333489,
+    "party_id": 0,
+    "symbol_id": 2453,
+    "serial_no": 1348,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "त्रिभुज",
+      "en": ""
+    },
+    "votes_received": 100
+  }
+}

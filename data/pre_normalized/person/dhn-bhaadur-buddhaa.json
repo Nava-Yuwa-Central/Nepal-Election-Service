@@ -1,0 +1,84 @@
+{
+  "slug": "dhn-bhaadur-buddhaa",
+  "names": [
+    {
+      "ne": "धन बहादुर बुढा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 48,
+    "dob_bs": "2031.01.27",
+    "district": {
+      "ne": "कालिकोट",
+      "en": "Kalikot",
+      "slug": "kalikot"
+    },
+    "district_code": 60,
+    "state": {
+      "ne": "कर्णाली प्रदेश",
+      "en": "Karnali Province"
+    },
+    "state_code": 6,
+    "citizenship_district": {
+      "ne": "कालिकोट",
+      "en": "Kalikot",
+      "slug": "kalikot"
+    },
+    "father_name": {
+      "ne": "सतल सिंह बुढा",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अप्‍सरा  बुढा",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Masters",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कालिकोट सान्नी त्रिवेणी गाउँपालिका रकु",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336271,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 2135,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 1593
+  }
+}

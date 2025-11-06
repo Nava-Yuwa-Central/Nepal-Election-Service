@@ -1,0 +1,82 @@
+{
+  "slug": "mdn-dmaaii",
+  "names": [
+    {
+      "ne": "मदन दमाई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 52,
+    "dob_bs": "2026.08.28",
+    "district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "district_code": 75,
+    "state": {
+      "ne": "सुदूरपश्चिम प्रदेश",
+      "en": "Sudurpashchim Province"
+    },
+    "state_code": 7,
+    "citizenship_district": {
+      "ne": "कन्चनपुर",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "रती  दमाई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "तुलसी  दमाई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Education N/A",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "कन्चनपुर भीमदत्त नगरपालिका शिवभक्त भगतपुर",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337175,
+    "party_id": 0,
+    "symbol_id": 54,
+    "serial_no": 2364,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "माछा",
+      "en": ""
+    },
+    "votes_received": 252
+  }
+}

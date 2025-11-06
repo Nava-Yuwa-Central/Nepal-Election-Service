@@ -1,0 +1,82 @@
+{
+  "slug": "budhdiraam-thnet",
+  "names": [
+    {
+      "ne": "बुध्दिराम थनेत",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 46,
+    "dob_bs": "2033.05.25",
+    "district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "district_code": 45,
+    "state": {
+      "ne": "गण्डकी प्रदेश",
+      "en": "Gandaki Province"
+    },
+    "state_code": 4,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "पुषराम  थनेत",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "अनिता  थनेत",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "टोल सुधार समितिमा कार्य गरेको",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व) कावासोती नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334975,
+    "party_id": 0,
+    "symbol_id": 2306,
+    "serial_no": 1868,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नागरिक उन्मुक्ति पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "पिधँ भएको सादा ढकिया",
+      "en": ""
+    },
+    "votes_received": 365
+  }
+}

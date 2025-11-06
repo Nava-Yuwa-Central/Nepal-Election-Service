@@ -1,0 +1,83 @@
+{
+  "slug": "ashok-kumaar-raaii",
+  "names": [
+    {
+      "ne": "अशोक कुमार राई",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 61,
+    "dob_bs": "2018.05.15",
+    "district": {
+      "ne": "सुनसरी",
+      "en": "Sunsari",
+      "slug": "sunsari"
+    },
+    "district_code": 10,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "खोटाङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "मोहन बहादुर राई",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "सपना  लिम्वु राई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "स्नाकोत्तर",
+      "en": ""
+    },
+    "experience": {
+      "ne": "शिक्षण पेसामा आबद्ध रही सेवा गरेको, समाज सेवामा सेवा गर्दै गरेको",
+      "en": ""
+    },
+    "institute": {
+      "ne": "त्रिभुवन विश्वविद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "सुनसरी धरान उपमहानगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 336592,
+    "party_id": 0,
+    "symbol_id": 2279,
+    "serial_no": 295,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "राष्ट्रिय प्रजातन्त्र पार्टी",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हलो",
+      "en": ""
+    },
+    "votes_received": 7884
+  }
+}

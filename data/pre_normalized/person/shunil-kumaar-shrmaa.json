@@ -1,0 +1,82 @@
+{
+  "slug": "shunil-kumaar-shrmaa",
+  "names": [
+    {
+      "ne": "शुनिल कुमार शर्मा",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 44,
+    "dob_bs": "2034.09.22",
+    "district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "district_code": 9,
+    "state": {
+      "ne": "प्रदेश १",
+      "en": ""
+    },
+    "state_code": 1,
+    "citizenship_district": {
+      "ne": "मोरङ्ग",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "लोकनाथ  न्यौपाने",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "ईन्दिरा  शर्मा बराल",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "mbbs",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "मोरङ्ग बेलवारी नगरपालिका प्रगतीटोल",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 334008,
+    "party_id": 0,
+    "symbol_id": 1,
+    "serial_no": 214,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "Elected",
+      "en": ""
+    },
+    "constituency_id": "3",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाली काँग्रेस",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "रुख",
+      "en": ""
+    },
+    "votes_received": 48631
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "baasu-dev-ghimire",
+  "names": [
+    {
+      "ne": "बासु देव घिमिरे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 54,
+    "dob_bs": "2024.10.13",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "father_name": {
+      "ne": "छाया दत्त घिमिरे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "शान्ति  घिमिरे",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Bachelor",
+      "en": ""
+    },
+    "experience": {
+      "ne": "२०७४ सालमा निर्वचित तिलोत्तमा नगरपालिकाको प्रमुख ।",
+      "en": ""
+    },
+    "institute": {
+      "ne": "Lumbini Banijya campus Butwal",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही तिलोत्तमा नगरपालिका",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 339163,
+    "party_id": 0,
+    "symbol_id": 2,
+    "serial_no": 1945,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "Elected",
+      "en": ""
+    },
+    "constituency_id": "5",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (एमाले)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सूर्य",
+      "en": ""
+    },
+    "votes_received": 36822
+  }
+}

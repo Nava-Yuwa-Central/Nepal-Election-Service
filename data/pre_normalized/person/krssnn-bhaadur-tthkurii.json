@@ -1,0 +1,84 @@
+{
+  "slug": "krssnn-bhaadur-tthkurii",
+  "names": [
+    {
+      "ne": "कृष्ण बहादुर ठकुरी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 70,
+    "dob_bs": "2009.02.20",
+    "district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "district_code": 30,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "सिन्धुपाल्चोक",
+      "en": "Sindhupalchok",
+      "slug": "sindhupalchok"
+    },
+    "father_name": {
+      "ne": "रण बहादुर ठकुरी",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "कृष्ण कुमारी ठकुरी",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "UNDER SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सिन्धुपाल्चोक चौतारा साँगाचोकगढी नगरपालिका नयाँचोक",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 337034,
+    "party_id": 0,
+    "symbol_id": 9,
+    "serial_no": 1359,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "नेपाल कम्युनिष्ट पार्टी (मार्क्सवादी लेनिनवादी)",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "हँसिया र तारा",
+      "en": ""
+    },
+    "votes_received": 1111
+  }
+}

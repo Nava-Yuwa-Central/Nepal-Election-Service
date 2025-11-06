@@ -1,0 +1,83 @@
+{
+  "slug": "durgaa-paanndde",
+  "names": [
+    {
+      "ne": "दुर्गा पाण्डे",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Female",
+      "ne": "महिला"
+    },
+    "age": 32,
+    "dob_bs": "2046.07.03",
+    "district": {
+      "ne": "रुपन्देही",
+      "en": "Rupandehi",
+      "slug": "rupandehi"
+    },
+    "district_code": 46,
+    "state": {
+      "ne": "लुम्बिनी प्रदेश",
+      "en": "Lumbini Province"
+    },
+    "state_code": 5,
+    "citizenship_district": {
+      "ne": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "en": ""
+    },
+    "father_name": {
+      "ne": "कृष्ण प्रसाद पाण्डे",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "होम नाथ भट्टराई",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "10+2",
+      "en": ""
+    },
+    "experience": {
+      "ne": "क) शिक्षण\nख)समाजसेवा\nग)व्यवसाय",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "रुपन्देही देवदह नगरपालिका खैरेनी",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 335905,
+    "party_id": 0,
+    "symbol_id": 2317,
+    "serial_no": 1893,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "1",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "खरायो",
+      "en": ""
+    },
+    "votes_received": 33
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "mohmmd-mnsriiph-ansaarii",
+  "names": [
+    {
+      "ne": "मोहम्मद मनसरीफ अंसारी",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 51,
+    "dob_bs": "2027.11.15",
+    "district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "district_code": 22,
+    "state": {
+      "ne": "मधेश प्रदेश",
+      "en": "Madhesh Province"
+    },
+    "state_code": 2,
+    "citizenship_district": {
+      "ne": "सर्लाही",
+      "en": "Sarlahi",
+      "slug": "sarlahi"
+    },
+    "father_name": {
+      "ne": "मोहमद जान मिया",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "गुलसन  खातुन",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "Proficiency Certificate",
+      "en": ""
+    },
+    "experience": {
+      "ne": "",
+      "en": ""
+    },
+    "institute": {
+      "ne": "",
+      "en": ""
+    },
+    "address": {
+      "ne": "सर्लाही मलंगवा नगरपालिका मलंगवा",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 338998,
+    "party_id": 0,
+    "symbol_id": 2028,
+    "serial_no": 854,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "बहुजन एकता पार्टी नेपाल",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "सातवटा खुडकिला भएको भर्‍याङ",
+      "en": ""
+    },
+    "votes_received": 412
+  }
+}

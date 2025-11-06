@@ -64,7 +64,9 @@ class PersonDetails(BaseModel):
     father_name: Optional[LangText] = Field(None, description="Father's name")
     mother_name: Optional[LangText] = Field(None, description="Mother's name")
     spouse_name: Optional[LangText] = Field(None, description="Spouse's name")
-
+    ethnicity: Optional[LangText] = Field(
+        None, description="Cultural or community identity (e.g., Janajati, Dalit, Brahmin, etc.)"
+    )
     education: Optional[List[Education]] = Field(
         None, description="Educational background"
     )
@@ -94,6 +96,10 @@ class Candidacy(BaseModel):
     party_id: Optional[str] = Field(None, description="Party entity ID")
     remarks: Optional[LangText] = Field(None, description="Additional remarks")
     votes_received: Optional[int] = Field(None, description="Number of votes received")
+    rank: Optional[str] = Field(None, description="Candidate rank or result position")
+    constituency_id: Optional[str] = Field(None, description="Constituency identifier")
+    center_constituency_id: Optional[str] = Field(None, description="Center constituency identifier")
+    district_id: Optional[str] = Field(None, description="District code or identifier")
     elected: Optional[bool] = Field(None, description="Whether candidate was elected")
 
     @field_validator("candidate_id", "party_id")

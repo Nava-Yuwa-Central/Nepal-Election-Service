@@ -1,0 +1,84 @@
+{
+  "slug": "sumn-kaarkii",
+  "names": [
+    {
+      "ne": "सुमन कार्की",
+      "en": ""
+    }
+  ],
+  "attributes": {
+    "gender": {
+      "en": "Male",
+      "ne": "पुरुष"
+    },
+    "age": 41,
+    "dob_bs": "2038.01.03",
+    "district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "district_code": 27,
+    "state": {
+      "ne": "बागमती प्रदेश",
+      "en": "Bagmati Province"
+    },
+    "state_code": 3,
+    "citizenship_district": {
+      "ne": "भक्तपुर",
+      "en": "Bhaktapur",
+      "slug": "bhaktapur"
+    },
+    "father_name": {
+      "ne": "भेष बहादुर कार्की",
+      "en": ""
+    },
+    "spouse_name": {
+      "ne": "बेली  कार्की",
+      "en": ""
+    },
+    "qualification": {
+      "ne": "SLC",
+      "en": ""
+    },
+    "experience": {
+      "ne": "सामाजिक सेवा",
+      "en": ""
+    },
+    "institute": {
+      "ne": "जोरपाटी मा विद्यालय",
+      "en": ""
+    },
+    "address": {
+      "ne": "भक्तपुर सूर्यविनायक नगरपालिका प्वांर गाँउ",
+      "en": ""
+    },
+    "ethnicity": {
+      "ne": "",
+      "en": ""
+    }
+  },
+  "candidacy": {
+    "candidate_id": 333613,
+    "party_id": 0,
+    "symbol_id": 2453,
+    "serial_no": 1254,
+    "election_year": 2079,
+    "rank": "1",
+    "remarks": {
+      "ne": "",
+      "en": ""
+    },
+    "constituency_id": "2",
+    "center_constituency_id": null,
+    "party": {
+      "ne": "स्वतन्त्र",
+      "en": ""
+    },
+    "symbol_name": {
+      "ne": "त्रिभुज",
+      "en": ""
+    },
+    "votes_received": 9
+  }
+}
