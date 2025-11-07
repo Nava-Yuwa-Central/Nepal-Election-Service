@@ -3,6 +3,11 @@ import json
 from datetime import datetime, UTC
 from pathlib import Path
 from pydantic import BaseModel
+import re
+
+def slugify(text: str) -> str:
+    """Simple slugify function: lowercases, replaces non-alphanumeric with dashes, trims leading/trailing dashes"""
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 from nes.core.models.base import Name, NameParts, LangText, LangTextValue
 from nes.core.models.person import Person
@@ -26,6 +31,23 @@ def mk_lang_text(en: str, ne: str) -> LangText:
     )
 
 
+def parse_lang_value(field: dict) -> LangText:
+    if not field:
+        return LangText()
+
+    def parse_value(val):
+        if isinstance(val, dict):
+            return LangTextValue(**val)
+        elif isinstance(val, str):
+            return LangTextValue(value=val)
+        return None
+
+    return LangText(
+        en=parse_value(field.get("en")),
+        ne=parse_value(field.get("ne")),
+    )
+
+
 async def ingest_translated():
     db = FileDatabase("nes-db/v2")
     actor = Actor(slug="election-importer", name="Election Results Importer")
@@ -41,34 +63,83 @@ async def ingest_translated():
         # Extract candidate info
         slug = data.get("slug")
         names = data.get("names", [])
-        attributes = data.get("attributes", {})
+        attributes_raw = data.get("attributes", {})
         candidacy = data.get("candidacy", {})
         provenance_llm = data.get("provenance_llm", {})
 
         if not slug or not names:
             continue
 
-        # Candidate name
-        primary_name = next((n for n in names if n.get("kind") == "DEFAULT"), names[0])
-        cand_name_ne = primary_name.get("ne", "")
-        cand_name_en = primary_name.get("en", "")
+        # Candidate name bilingual extraction (handles dict or string)
+        cand_name_ne_value = None
+        cand_name_en_value = None
+        if names:
+            primary_name = next((n for n in names if n.get("kind") == "DEFAULT"), names[0])
+            
+            ne_field = primary_name.get("ne")
+            if isinstance(ne_field, dict):
+                cand_name_ne_value = ne_field.get("value")
+            elif isinstance(ne_field, str):
+                cand_name_ne_value = ne_field
 
-        # Party info
-        party_info = candidacy.get("political_party", {})
-        party_name_ne = party_info.get("ne", "स्वतन्त्र")
-        party_name_en = party_info.get("en", "")
-        party_slug = candidacy.get("political_party_slug", "independent")
-        if party_name_ne in INDEPENDENT_ALIASES:
-            party_name_ne = "स्वतन्त्र"
+            en_field = primary_name.get("en")
+            if isinstance(en_field, dict):
+                cand_name_en_value = en_field.get("value")
+            elif isinstance(en_field, str):
+                cand_name_en_value = en_field
+
+        # Parse attributes keys dynamically, parsing bilingual entries
+        attributes = {}
+        for key, val in attributes_raw.items():
+            if isinstance(val, dict) and ("en" in val or "ne" in val):
+                attributes[key] = parse_lang_value(val)
+            else:
+                attributes[key] = val
+
+        # Candidacy fields
+        party_field = candidacy.get("party", {})
+        party_name_ne_value = None
+        party_name_en_value = None
+        if party_field:
+            ne_field = party_field.get("ne")
+            if isinstance(ne_field, dict):
+                party_name_ne_value = ne_field.get("value")
+            elif isinstance(ne_field, str):
+                party_name_ne_value = ne_field
+
+            en_field = party_field.get("en")
+            if isinstance(en_field, dict):
+                party_name_en_value = en_field.get("value")
+            elif isinstance(en_field, str):
+                party_name_en_value = en_field
+
+        symbol_name_field = candidacy.get("symbol_name", {})
+        symbol_name_lang = parse_lang_value(symbol_name_field)
+
+        # Determine party slug from English or Nepali party name value
+        party_slug = candidacy.get("political_party_slug")
+        if not party_slug:
+            # fallback slugification from English or Nepali party name
+            if party_name_en_value:
+                party_slug = slugify(party_name_en_value)
+            elif party_name_ne_value:
+                party_slug = slugify(party_name_ne_value)
+            else:
+                party_slug = "independent"
+
+        if party_name_ne_value in INDEPENDENT_ALIASES or not party_name_ne_value:
+            party_name_ne_value = "स्वतन्त्र"
             party_slug = "independent"
+
+        # Build names list safely
+        party_names_list = [Name(kind="PRIMARY", ne=NameParts(full=party_name_ne_value))]
+        if party_name_en_value:
+            party_names_list.append(Name(kind="PRIMARY", en=NameParts(full=party_name_en_value)))
 
         # Upsert Political Party
         party_entity = PoliticalParty(
             slug=party_slug,
-            names=[
-                Name(kind="PRIMARY", ne=NameParts(full=party_name_ne)),
-                Name(kind="PRIMARY", en=NameParts(full=party_name_en)) if party_name_en else None
-            ],
+            names=party_names_list,
             created_at=now,
             version_summary=VersionSummary(
                 entity_or_relationship_id=f"entity:organization/political_party/{party_slug}",
@@ -84,8 +155,6 @@ async def ingest_translated():
                 "details": mk_lang_text(ATTRIBUTION, ATTRIBUTION),
             }],
         )
-        # Remove None names
-        party_entity.names = [n for n in party_entity.names if n]
         await db.put_entity(party_entity)
         version_party = VersionSummary.model_validate(
             dict(
@@ -101,13 +170,15 @@ async def ingest_translated():
         if provenance_llm:
             attributes["_provenance_llm"] = provenance_llm
 
+        # Build names list safely
+        person_names_list = [Name(kind="PRIMARY", ne=NameParts(full=cand_name_ne_value))]
+        if cand_name_en_value:
+            person_names_list.append(Name(kind="PRIMARY", en=NameParts(full=cand_name_en_value)))
+
         # Create Person
         person_entity = Person(
             slug=slug,
-            names=[
-                Name(kind="PRIMARY", ne=NameParts(full=cand_name_ne)),
-                Name(kind="PRIMARY", en=NameParts(full=cand_name_en)) if cand_name_en else None
-            ],
+            names=person_names_list,
             created_at=now,
             version_summary=VersionSummary(
                 entity_or_relationship_id=f"entity:person/{slug}",
@@ -123,8 +194,6 @@ async def ingest_translated():
                 "details": mk_lang_text(ATTRIBUTION, ATTRIBUTION),
             }],
         )
-        # Remove None names
-        person_entity.names = [n for n in person_entity.names if n]
 
         await db.put_entity(person_entity)
         version_person = VersionSummary.model_validate(
