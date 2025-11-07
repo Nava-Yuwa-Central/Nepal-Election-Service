@@ -3,7 +3,7 @@
   "attributions": [
     "Election Import"
   ],
-  "created_at": "2025-11-06 14:40:30.720268+00:00",
+  "created_at": "2025-11-07 11:56:19.608148+00:00",
   "end_date": null,
   "id": "relationship:person/aitaram-tamang:organization/political_party/independent:MEMBER_OF",
   "source_entity_id": "entity:person/aitaram-tamang",
@@ -17,7 +17,7 @@
       "slug": "election-importer"
     },
     "change_description": "Candidate → Party membership",
-    "created_at": "2025-11-06 14:40:30.720268+00:00",
+    "created_at": "2025-11-07 11:56:19.608148+00:00",
     "entity_or_relationship_id": "relationship/aitaram-tamang-to-independent-member_of",
     "id": "version:relationship/aitaram-tamang-to-independent-member_of:1",
     "type": "RELATIONSHIP",

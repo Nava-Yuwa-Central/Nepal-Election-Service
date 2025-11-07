@@ -1,0 +1,195 @@
+{
+  "attributes": {
+    "address": {
+      "en": {
+        "provenance": "llm",
+        "value": "Gulmi Satyawati Rural Municipality, Pipalneta"
+      },
+      "ne": {
+        "provenance": "human",
+        "value": "गुल्मी सत्यवती गाउँपालिका पिपलनेटा"
+      }
+    },
+    "age": 31,
+    "citizenship_district": {
+      "en": {
+        "provenance": null,
+        "value": "Rupandehi"
+      },
+      "ne": {
+        "provenance": null,
+        "value": "रुपन्देही"
+      }
+    },
+    "district": {
+      "en": {
+        "provenance": null,
+        "value": "Dadeldhura"
+      },
+      "ne": {
+        "provenance": null,
+        "value": "डडेलधुरा"
+      }
+    },
+    "district_code": 74,
+    "dob_bs": "2048.03.28",
+    "ethnicity": {
+      "en": {
+        "provenance": null,
+        "value": ""
+      },
+      "ne": {
+        "provenance": null,
+        "value": ""
+      }
+    },
+    "experience": {
+      "en": {
+        "provenance": "llm",
+        "value": "MSF - Switzerland (Sudan, Kyrgyzstan, Kenya)\nInternational Red Cross - Geneva, Switzerland\nICSHP/UNIDO (Hangzhou, China)\nMinistry of Energy, Water Resources and Irrigation, Nepal"
+      },
+      "ne": {
+        "provenance": "human",
+        "value": "MSF- Switzerland (सुडान, किर्गिस्थान, केन्या)\nअन्तराष्ट्रिय रेडक्रस- स्वीजरल्याण्ड, जेनेभा\nICSHP/UNIDO (Hangzhou, China)\nउर्जा, जलस्रोत तथा सिँचाइ मन्त्रालय, नेपाल"
+      }
+    },
+    "father_name": {
+      "en": {
+        "provenance": "llm",
+        "value": "Toparaj Dhakal"
+      },
+      "ne": {
+        "provenance": "human",
+        "value": "टोपराज  ढकाल"
+      }
+    },
+    "gender": {
+      "en": {
+        "provenance": null,
+        "value": "Male"
+      },
+      "ne": {
+        "provenance": null,
+        "value": "पुरुष"
+      }
+    },
+    "institute": {
+      "en": {
+        "provenance": "llm",
+        "value": "University of Oxford, United Kingdom"
+      },
+      "ne": {
+        "provenance": "human",
+        "value": "अक्सफोर्ड विश्वविद्यालय, बेलायत"
+      }
+    },
+    "qualification": {
+      "en": {
+        "provenance": "llm",
+        "value": "Postgraduate"
+      },
+      "ne": {
+        "provenance": "human",
+        "value": "स्नातकोत्तर"
+      }
+    },
+    "spouse_name": {
+      "en": {
+        "provenance": null,
+        "value": ""
+      },
+      "ne": {
+        "provenance": null,
+        "value": ""
+      }
+    },
+    "state": {
+      "en": {
+        "provenance": null,
+        "value": "Sudurpashchim Province"
+      },
+      "ne": {
+        "provenance": null,
+        "value": "सुदूरपश्चिम प्रदेश"
+      }
+    },
+    "state_code": 7
+  },
+  "attributions": [
+    {
+      "details": {
+        "en": {
+          "provenance": null,
+          "value": "Election Commission Nepal, २०७९ BS election results"
+        },
+        "ne": {
+          "provenance": null,
+          "value": "Election Commission Nepal, २०७९ BS election results"
+        }
+      },
+      "title": {
+        "en": {
+          "provenance": null,
+          "value": "Election Import"
+        },
+        "ne": {
+          "provenance": null,
+          "value": "Election Import"
+        }
+      }
+    }
+  ],
+  "contacts": null,
+  "created_at": "2025-11-07 11:56:19.608148+00:00",
+  "description": null,
+  "electoral_details": null,
+  "id": "entity:person/sagar-dhakal",
+  "identifiers": null,
+  "misspelled_names": null,
+  "names": [
+    {
+      "en": null,
+      "kind": "PRIMARY",
+      "ne": {
+        "first": null,
+        "full": "सागर ढकाल",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      }
+    },
+    {
+      "en": {
+        "first": null,
+        "full": "Sagar Dhakal",
+        "last": null,
+        "middle": null,
+        "prefix": null,
+        "suffix": null
+      },
+      "kind": "PRIMARY",
+      "ne": null
+    }
+  ],
+  "personal_details": null,
+  "pictures": null,
+  "short_description": null,
+  "slug": "sagar-dhakal",
+  "sub_type": null,
+  "tags": null,
+  "type": "person",
+  "version_summary": {
+    "actor": {
+      "id": "actor:election-importer",
+      "name": "Election Results Importer",
+      "slug": "election-importer"
+    },
+    "change_description": "Imported candidate result from election २०७९",
+    "created_at": "2025-11-07 11:56:19.608148+00:00",
+    "entity_or_relationship_id": "entity:person/sagar-dhakal",
+    "id": "version:entity:person/sagar-dhakal:1",
+    "type": "ENTITY",
+    "version_number": 1
+  }
+}

@@ -27,7 +27,7 @@
     }
   ],
   "contacts": null,
-  "created_at": "2025-11-06 14:40:30.720268+00:00",
+  "created_at": "2025-11-07 11:56:19.608148+00:00",
   "description": null,
   "id": "entity:organization/political_party/independent",
   "identifiers": null,
@@ -71,7 +71,7 @@
       "slug": "election-importer"
     },
     "change_description": "Imported from election results २०७९",
-    "created_at": "2025-11-06 14:40:30.720268+00:00",
+    "created_at": "2025-11-07 11:56:19.608148+00:00",
     "entity_or_relationship_id": "entity:organization/political_party/independent",
     "id": "version:entity:organization/political_party/independent:1",
     "type": "ENTITY",

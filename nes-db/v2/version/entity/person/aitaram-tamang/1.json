@@ -5,7 +5,7 @@
     "slug": "election-importer"
   },
   "change_description": "Imported candidate result from election २०७९",
-  "created_at": "2025-11-06 14:40:30.720268+00:00",
+  "created_at": "2025-11-07 11:56:19.608148+00:00",
   "entity_or_relationship_id": "entity:person/aitaram-tamang",
   "id": "version:entity:person/aitaram-tamang:1",
   "type": "ENTITY",
